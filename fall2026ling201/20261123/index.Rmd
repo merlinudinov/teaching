@@ -1,0 +1,2193 @@
+---
+title: "**Phonology II**"
+author: "Merlin Balkhash"
+institute: "Department of Linguistics, Rutgers University"
+date: "2026/11/23 (updated: `r Sys.Date()`)"
+output:
+  xaringan::moon_reader:
+    css: ["rutgers", "rutgers-fonts"]
+    lib_dir: libs
+    includes:
+      after_body: [nav.html, header.html]
+    nature:
+      ratio: "16:9"
+      highlightStyle: github
+      highlightLines: true
+      countIncrementalSlides: false
+      
+---
+class: center, middle
+## Please pick up your **name card** from the front
+<br><br>
+## **office hours**: Mondays, 2:00-3:00 pm<br>
+## Basement, Room 003, **Linguistics Building**
+
+
+
+---
+## **Previously on 201: (Near)-Minimal Pairs**
+<br>
+- two words form a **minimal pair** if they <span style="color:deeppink"><b>differ in only and exactly one phone</b></span> at the <span style="color:blue"><b>same</b></span> position<br>
+
+.pull-left[
+<div style="text-align:center">
+<h3><b><span style="color:#CC0033">[ bown ]</span></b></h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<h3><b><span style="color:green">[ t<sup>h</sup>own ]</span></b></h3>
+</div>
+]<br><br>
+<ul>
+<li><b><span style="color:#CC0033">near-minimal pairs</span></b> are pairs of words that differ not only in the <b><span style="color:green">crucial position</span></b></li>
+</ul><br>
+
+.pull-left[
+<div style="text-align:center">
+<h3><b><span style="color:#CC0033">[ <span style="color:blue">b</span>æt ]</span></b></h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<h3><b><span style="color:green">[ <span style="color:blue">m</span>æd ]</span></b></h3>
+</div>
+]<br>
+
+<ul>
+<ul>
+<li><span style="color:#CC0033"><b>[b]</b></span> shows up at <u>the beginning of a word</u>, and <u>before [æ]</u> (<span style="color:blue"><b>#_æ</b></span>)</li>
+<li><span style="color:green"><b>[m]</b></span> shows up at <u>the beginning of a word</u>, and <u>before [æ]</u> (<span style="color:blue"><b>#_æ</b></span>)</li>
+</ul>
+<br><br>
+
+<li><span style="color:teal"><b>minimal pairs</b></span> can be found by identifying <span style="color:#cc0033"><b>phonological contexts</b></span> of diﬀerent phones</li></ul>
+<div style="text-align:center">
+<h3><b>[one preceding segment] __ [one following segment]
+</b></h3>
+(if there’s no preceding/following segment, use <b><span style="color:#CC0033">#</span></b> as a placeholder)
+</div>
+
+
+---
+### **Previously on 201: Contrastive/Complementary Distribution**
+<br>
+- <span style="color:green"><b>metaphorically, contrastive distribution:</b></span><br>
+
+.pull-left[
+<div style="text-align:center">
+<img src="../pic/1123/batman.png" width="60%">
+<h3>Batman</h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1123/superman.png" width="60%">
+<h3>Superman</h3>
+</div>
+]<br><br>
+
+<ul>
+<li><b><span style="color:deeppink">metaphorically, complementary distribution:</span></b></li>
+</ul>
+
+.pull-left[
+<div style="text-align:center">
+<img src="../pic/1123/clark.png" width="60%"><br>
+<h3>Clark Kent</h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1123/superman.png" width="60%"><br>
+<h3>Superman</h3>
+</div>
+]
+
+---
+class: center, middle
+### phones in <span style="color:blue">contrastive</span> distribution: **phonemes**<br><br>
+### phones in <span style="color:green">complementary</span> distribution: **allophones**<br>
+### of the same phoneme<br><br><br>
+
+### **phonemes** and **allophones** are phonological concepts<br>
+### **phones** are phonetic concepts
+
+---
+class:middle, center
+<div style="
+  background:#CC0033;
+  color:white;
+  font-size:48px;
+  font-weight:600;
+  padding:40px 0;
+  width:100%;
+  margin:200px auto;
+  text-align:center;
+">
+Phonemes and Allophones
+</div>
+
+---
+## **How Do We Find Phonemes?**
+<br>
+<div style="text-align:center; width: 50%; background:deeppink; padding:15px; color: white; margin: 0 auto">
+list the contexts for segments in questions<br>
+are there minimal pairs?
+</div>
+
+.pull-left[
+.pull-right[
+<div style="text-align:center; color:orange">
+⬇
+</div>
+<div style="text-align:center; width: 33%; background:blue; color: white; margin: 0 auto">
+yes
+</div>
+<div style="text-align:center; color:orange">
+⬇
+</div>
+]
+]
+.pull-right[
+.pull-left[
+<div style="text-align:center; color:orange">
+⬇
+</div>
+<div style="text-align:center; width: 33%; background:blue; color: white; margin: 0 auto">
+no<br>
+</div>
+<div style="text-align:center; color:orange">
+⬇
+</div>
+]
+]
+
+.pull-left[
+.pull-right[
+<div style="text-align:center; width: 100%; background:#CC0033; padding:20px; color: white; margin: 0 auto">
+<u><span style="color:#cc0033">contrastive</span></u> distribution
+</div><br>
+
+<div style="text-align:center; width: 100%; background:#CC0033; padding:20px; color: white; margin: 0 auto">
+<u><span style="color:#cc0033">contrastive</span></u> relation
+</div><br>
+
+<div style="text-align:center; width: 100%; background:#CC0033; padding:20px; color: white; margin: 0 auto">
+separate <u><span style="color:#cc0033">phonemes</span></u>
+</div>
+]
+]
+
+.pull-right[
+.pull-left[
+<div style="text-align:center; width: 100%; background:green; padding:20px; color: white; margin: 0 auto">
+<u><span style="color:green">comblementarb</span></u> distribution
+</div><br>
+
+<div style="text-align:center; width: 100%; background:green; padding:20px; color: white; margin: 0 auto">
+<u><span style="color:green">allobhonic</span></u><br>
+relation
+</div><br>
+
+<div style="text-align:center; width: 100%; background:green; padding:20px; color: white; margin: 0 auto">
+<u><span style="color:green">allobhones</span></u> of the same phonemes
+</div>
+]
+]
+
+---
+## **How Do We Find Phonemes?**
+<br>
+<div style="text-align:center; width: 50%; background:deeppink; padding:15px; color: white; margin: 0 auto">
+list the contexts for segments in questions<br>
+are there minimal pairs?
+</div>
+
+.pull-left[
+.pull-right[
+<div style="text-align:center; color:orange">
+⬇
+</div>
+<div style="text-align:center; width: 33%; background:blue; color: white; margin: 0 auto">
+yes
+</div>
+<div style="text-align:center; color:orange">
+⬇
+</div>
+]
+]
+.pull-right[
+.pull-left[
+<div style="text-align:center; color:orange">
+⬇
+</div>
+<div style="text-align:center; width: 33%; background:blue; color: white; margin: 0 auto">
+no<br>
+</div>
+<div style="text-align:center; color:orange">
+⬇
+</div>
+]
+]
+
+.pull-left[
+.pull-right[
+<div style="text-align:center; width: 100%; background:#CC0033; padding:20px; color: white; margin: 0 auto">
+<u>contrastive</u> distribution
+</div><br>
+
+<div style="text-align:center; width: 100%; background:#CC0033; padding:20px; color: white; margin: 0 auto">
+<u>contrastive</u> relation
+</div><br>
+
+<div style="text-align:center; width: 100%; background:#CC0033; padding:20px; color: white; margin: 0 auto">
+separate <u>phonemes</u>
+</div>
+]
+]
+
+.pull-right[
+.pull-left[
+<div style="text-align:center; width: 100%; background:green; padding:20px; color: white; margin: 0 auto">
+<u>complementary</u> distribution
+</div><br>
+
+<div style="text-align:center; width: 100%; background:green; padding:20px; color: white; margin: 0 auto">
+<u>allophonic</u><br>
+relation
+</div><br>
+
+<div style="text-align:center; width: 100%; background:green; padding:20px; color: white; margin: 0 auto">
+<u>allophones</u> of the same phonemes
+</div>
+]
+]
+
+---
+## **Phonemes vs. Allophones**
+<br>
+- are <b><span style="color:deeppink">[p]</span></b> and <b><span style="color:blue">[pʰ]</span></b> different **phonemes** in <b>English</b>?<br><br>
+  <span style="color:white">- <b>NO</b></span><br>
+  <span style="color:white">- (no <span style="color:white"><b>minimal pairs</b></span> → not <b><span style="color:white">contrastive</span></b> → <b><span style="color:white">allophones</span></b> of the same phoneme)</span><br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[p]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[p<sup>h</sup>]</span></b></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[s<b><span style="color:deeppink">p</span></b>ɪt]</td>
+    <td>spit</td>
+    <td style="background:#f5f3d5">s_ɪ</td>
+    <td>[<b><span style="color:blue">p<sup>h</sup></span></b>ɪt]</td>
+    <td>pit</td>
+    <td style="background:#f5f3d5">#_ɪ</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[s<b><span style="color:deeppink">p</span></b>id]</td>
+    <td>speed</td>
+    <td style="background:#f5f3d5">s_i</td>
+    <td>[<b><span style="color:blue">p<sup>h</sup></span></b>i]</td>
+    <td>pea</td>
+    <td style="background:#f5f3d5">#_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[dɪ<b><span style="color:deeppink">p</span></b>]</td>
+    <td>dip</td>
+    <td style="background:#f5f3d5">ɪ_#</td>
+    <td>[<b><span style="color:blue">p<sup>h</sup></span></b>ændə]</td>
+    <td>panda</td>
+    <td style="background:#f5f3d5">#_æ</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[meɪ<b><span style="color:deeppink">p</span></b>əl]</td>
+    <td>maple</td>
+    <td style="background:#f5f3d5">ɪ_ə</td>
+    <td>[<b><span style="color:blue">p<sup>h</sup></span></b>jʊə]</td>
+    <td>pure</td>
+    <td style="background:#f5f3d5">#_j</td>
+  </tr>
+								
+</table>
+
+---
+## **Phonemes vs. Allophones**
+<br>
+- are <b><span style="color:deeppink">[p]</span></b> and <b><span style="color:blue">[pʰ]</span></b> different **phonemes** in <b>English</b>?<br><br>
+  - <b>NO</b>
+  - (no **minimal pairs** → not <b><span style="color:green">contrastive</span></b> → <b><span style="color:blue">allophones</span></b> of the same phoneme)<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[p]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[p<sup>h</sup>]</span></b></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[s<b><span style="color:deeppink">p</span></b>ɪt]</td>
+    <td>spit</td>
+    <td style="background:#f5f3d5">s_ɪ</td>
+    <td>[<b><span style="color:blue">p<sup>h</sup></span></b>ɪt]</td>
+    <td>pit</td>
+    <td style="background:#f5f3d5">#_ɪ</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[s<b><span style="color:deeppink">p</span></b>id]</td>
+    <td>speed</td>
+    <td style="background:#f5f3d5">s_i</td>
+    <td>[<b><span style="color:blue">p<sup>h</sup></span></b>i]</td>
+    <td>pea</td>
+    <td style="background:#f5f3d5">#_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[dɪ<b><span style="color:deeppink">p</span></b>]</td>
+    <td>dip</td>
+    <td style="background:#f5f3d5">ɪ_#</td>
+    <td>[<b><span style="color:blue">p<sup>h</sup></span></b>ændə]</td>
+    <td>panda</td>
+    <td style="background:#f5f3d5">#_æ</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[meɪ<b><span style="color:deeppink">p</span></b>əl]</td>
+    <td>maple</td>
+    <td style="background:#f5f3d5">ɪ_ə</td>
+    <td>[<b><span style="color:blue">p<sup>h</sup></span></b>jʊə]</td>
+    <td>pure</td>
+    <td style="background:#f5f3d5">#_j</td>
+  </tr>
+								
+</table><br>
+
+<div style="text-align:center">
+<h3><b><span style="color:#cc0033">not contrastive</span><b></h3>
+<b><span style="color:deeppink">[p]</span></b> and <b><span style="color:blue">[p<sup>h</sup>]</span></b> are <b><span style="color:#cc0033">allophones</span><b> of the <b>same phonene</b>
+</div>
+
+---
+## **Phonemes vs. Allophones**
+<br>
+- are <b><span style="color:deeppink">[b]</span></b> and <b><span style="color:blue">[bʱ]</span></b> different **phonemes** in <b>Hindi</b>?<br><br>
+  <span style="color:white">- <b>yes</b></span><br>
+  <span style="color:white">- (there are <span style="color:white"><b>minimal pairs</b></span> → <b><span style="color:white">contrastive</span></b> → <b><span style="color:white">phonemes</span></b>)</span><br><br>
+  
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[b]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[bʱ]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ara]</td>
+    <td>large</td>
+    <td style="background:pink">#_a</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ir]</td>
+    <td>crowd</td>
+    <td style="background:#c2dbc1">#_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ori]</td>
+    <td>sackcloth</td>
+    <td style="background:#f5f3d5">#_o</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ari]</td>
+    <td>heavy</td>
+    <td style="background:pink">#_a</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ina]</td>
+    <td>without</td>
+    <td style="background:#c2dbc1">#_i</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ɛd]</td>
+    <td>disagreement</td>
+    <td style="background:#f5f3d5">#_ɛ</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ap]</td>
+    <td>father</td>
+    <td style="background:pink">#_a</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ag]</td>
+    <td>part</td>
+    <td style="background:pink">#_a</td>
+  </tr>
+								
+</table>
+
+---
+## **Phonemes vs. Allophones**
+<br>
+- are <b><span style="color:deeppink">[b]</span></b> and <b><span style="color:blue">[bʱ]</span></b> different **phonemes** in <b>Hindi</b>?<br><br>
+  - <b>yes</b><br>
+  - (there are <span style="color:#cc0033"><b>minimal pairs</b></span> → <b><span style="color:green">contrastive</span></b> → <b><span style="color:blue">phonemes</span></b>)<br><br>
+  
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[b]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[bʱ]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ara]</td>
+    <td>large</td>
+    <td style="background:pink">#_a</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ir]</td>
+    <td>crowd</td>
+    <td style="background:#c2dbc1">#_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ori]</td>
+    <td>sackcloth</td>
+    <td style="background:#f5f3d5">#_o</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ari]</td>
+    <td>heavy</td>
+    <td style="background:pink">#_a</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ina]</td>
+    <td>without</td>
+    <td style="background:#c2dbc1">#_i</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ɛd]</td>
+    <td>disagreement</td>
+    <td style="background:#f5f3d5">#_ɛ</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ap]</td>
+    <td>father</td>
+    <td style="background:pink">#_a</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ag]</td>
+    <td>part</td>
+    <td style="background:pink">#_a</td>
+  </tr>
+								
+</table><br>
+
+<div style="text-align:center">
+<h3><b><span style="color:#cc0033">contrastive</span><b></h3>
+<b><span style="color:deeppink">[b]</span></b> and <b><span style="color:blue">[bʱ]</span></b> are two separate <b><span style="color:#cc0033">phonemes</span><b>
+</div>
+
+---
+## **Phonemes vs. Allophones**
+<br>
+- are <b><span style="color:deeppink">[p]</span></b> and <b><span style="color:blue">[pʰ]</span></b> different **phonemes** in <b>Hindi</b>?<br><br>
+  - <b>yes</b><br>
+  - (there are <span style="color:#cc0033"><b>minimal pairs</b></span> → <b><span style="color:green">contrastive</span></b> → <b><span style="color:blue">phonemes</span></b>)<br><br>
+  
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[p]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[pʰ]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">p</span></b>əl]</td>
+    <td>moment</td>
+    <td style="background:pink">#_ə</td>
+    <td>[<b><span style="color:blue">pʰ</span></b>əl]</td>
+    <td>fruit</td>
+    <td style="background:pink">#_ə</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">p</span></b>al]</td>
+    <td>take care of</td>
+    <td style="background:pink">#_a</td>
+    <td>[<b><span style="color:blue">pʰ</span></b>al]</td>
+    <td>dib</td>
+    <td style="background:pink">#_a</td>
+  </tr>
+								
+</table><br>
+
+<div style="text-align:center">
+<h3><b><span style="color:#cc0033">contrastive</span><b></h3>
+<b><span style="color:deeppink">[p]</span></pʰ> and <b><span style="color:blue">[bʱ]</span></b> are two separate <b><span style="color:#cc0033">phonemes</span><b>
+</div>
+
+---
+## **Phonemes vs. Allophones**
+<br>
+.pull-left[
+- a **phoneme** is a phone in a language (language-specific) that <u><b>distinguishes one word from another</b></u><br><br>
+  - that is what is said to be **contrastive**<br><br><br>
+- <b><span style="color:deeppink">[p]</span></b> and <b><span style="color:blue">[pʰ]</span></b> are not different **phonemes** in English
+  - they are **allophones** of the same phoneme<br><br><br>
+- but <b><span style="color:deeppink">[b]</span></b> and <b><span style="color:blue">[bʱ]</span></b> are different **phonemes** in Hindi
+  - so as <b><span style="color:deeppink">[p]</span></b> and <b><span style="color:blue">[pʰ]</span></b> in Hindi
+]
+.pull-right[
+<br>
+<img src="../pic/1123/superman2.png" width="100%">
+]
+
+---
+## **Phonemes vs. Allophones**
+<br>
+.pull-left[
+- a **phoneme** is a phone in a language (language-specific) that <u><b>distinguishes one word from another</b></u><br><br>
+  - that is what is said to be **contrastive**<br><br><br>
+- <b><span style="color:black">[p]</span></b> and <b><span style="color:black">[pʰ]</span></b> are not different **phonemes** in English
+  - they are **allophones** of the same phoneme<br><br><br>
+- but <b><span style="color:black">[b]</span></b> and <b><span style="color:black">[bʱ]</span></b> are different **phonemes** in Hindi
+  - so as <b><span style="color:black">[p]</span></b> and <b><span style="color:black">[pʰ]</span></b> in Hindi
+]
+.pull-right[
+<div style="text-align:center">
+<b><span style="color:green">English</span></b><br>
+<img src="../pic/1123/eng.png" width="75%"><br>
+<hr style="width:100%; border:1px solid #d3d3d3;">
+<b><span style="color:blue">Hindi</span></b><br>
+<img src="../pic/1123/hind.png" width="75%"><br><br>
+</div>
+]
+
+---
+<br>
+<div style="text-align:center; width: 50%; background:deeppink; padding:15px; color: white; margin: 0 auto">
+list the contexts for segments in questions<br>
+are there minimal pairs?
+</div>
+
+.pull-left[
+.pull-right[
+<div style="text-align:center; color:orange">
+⬇
+</div>
+<div style="text-align:center; width: 33%; background:blue; color: white; margin: 0 auto">
+yes
+</div>
+<div style="text-align:center; color:orange">
+⬇
+</div>
+]
+]
+.pull-right[
+.pull-left[
+<div style="text-align:center; color:orange">
+⬇
+</div>
+<div style="text-align:center; width: 33%; background:blue; color: white; margin: 0 auto">
+no<br>
+</div>
+<div style="text-align:center; color:orange">
+⬇
+</div>
+]
+]
+
+.pull-left[
+.pull-right[
+<div style="text-align:center; width: 100%; background:#CC0033; padding:20px; color: white; margin: 0 auto">
+<u>contrastive</u> relation
+</div><br>
+
+<div style="text-align:center; width: 100%; background:#CC0033; padding:20px; color: white; margin: 0 auto">
+separate <u>phonemes</u>
+</div><br><br>
+
+<div style="text-align:center">
+<img src="../pic/1123/hind2.png" width="100%">
+</div>
+]
+]
+
+.pull-right[
+.pull-left[
+<div style="text-align:center; width: 100%; background:green; padding:20px; color: white; margin: 0 auto">
+<u>allophonic</u><br>
+relation
+</div><br>
+
+<div style="text-align:center; width: 100%; background:green; padding:20px; color: white; margin: 0 auto">
+<u>allophones</u> of the same phonemes
+</div><br><br>
+
+<div style="text-align:center">
+<img src="../pic/1123/eng2.png" width="100%">
+</div>
+]
+]
+
+---
+## **An Example: Tongan [t] and [s]**
+<br>
+list the **contexts** for <b><span style="color:deeppink">[t]</span></b> and <b><span style="color:blue">[s]</span></b><br>
+<div style="text-align:center">
+<h3><b>[one preceding segment] __ [one following segment]</b></h3>
+</div><br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[t]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[s]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[fa<b><span style="color:deeppink">t</span></b>a]</td>
+    <td>shelf</td>
+    <td style="color:#efefef; background:#f5f3d5">a_a</td>
+    <td>[<b><span style="color:blue">s</span></b>i<b><span style="color:blue">s</span></b>i]</td>
+    <td>grand</td>
+    <td style="color:#efefef; background:#f5f3d5">#_i, i_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>u]</td>
+    <td>island</td>
+    <td style="color:#efefef; background:#f5f3d5">o_u</td>
+    <td>[fe<b><span style="color:blue">s</span></b>i]</td>
+    <td>to break</td>
+    <td style="color:#efefef; background:#f5f3d5">e_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>omo<b><span style="color:deeppink">t</span></b>o]</td>
+    <td>unripe</td>
+    <td style="color:#efefef; background:#f5f3d5">o_o, o_o</td>
+    <td>[mo<b><span style="color:blue">s</span></b>imo<b><span style="color:blue">s</span></b>i]</td>
+    <td>to drizzle</td>
+    <td style="color:#efefef; background:#f5f3d5">o_i, o_i</td>
+  </tr>
+  
+   <tr>
+    <td style="padding:10px">[move<b><span style="color:deeppink">t</span></b>e]</td>
+    <td>to come apart</td>
+    <td style="color:#efefef; background:#f5f3d5">e_e</td>
+    <td></td>
+    <td></td>
+    <td style="color:#efefef; background:#f5f3d5"></td>
+  </tr>				
+</table>
+
+---
+## **An Example: Tongan [t] and [s]**
+<br>
+list the **contexts** for <b><span style="color:deeppink">[t]</span></b> and <b><span style="color:blue">[s]</span></b><br>
+<div style="text-align:center">
+<h3><b>[one preceding segment] __ [one following segment]</b></h3>
+</div><br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[t]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[s]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[fa<b><span style="color:deeppink">t</span></b>a]</td>
+    <td>shelf</td>
+    <td style="background:#f5f3d5">a_a</td>
+    <td>[<b><span style="color:blue">s</span></b>i<b><span style="color:blue">s</span></b>i]</td>
+    <td>grand</td>
+    <td style="background:#f5f3d5">#_i, i_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>u]</td>
+    <td>island</td>
+    <td style="background:#f5f3d5">o_u</td>
+    <td>[fe<b><span style="color:blue">s</span></b>i]</td>
+    <td>to break</td>
+    <td style="background:#f5f3d5">e_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>omo<b><span style="color:deeppink">t</span></b>o]</td>
+    <td>unripe</td>
+    <td style="background:#f5f3d5">o_o, o_o</td>
+    <td>[mo<b><span style="color:blue">s</span></b>imo<b><span style="color:blue">s</span></b>i]</td>
+    <td>to drizzle</td>
+    <td style="background:#f5f3d5">o_i, o_i</td>
+  </tr>
+  
+   <tr>
+    <td style="padding:10px">[move<b><span style="color:deeppink">t</span></b>e]</td>
+    <td>to come apart</td>
+    <td style="background:#f5f3d5">e_e</td>
+    <td></td>
+    <td></td>
+    <td style="color:#efefef; background:#f5f3d5"></td>
+  </tr>				
+</table>
+
+---
+## **An Example: Tongan [t] and [s]**
+<br><br>
+
+<div style="text-align:center">
+<h3><b>any minimal pairs that <span style="color:#CC0033">contrast</span> <span style="color:deeppink">[t]</span> and <span style="color:blue">[s]?</span></b></h3>
+</div><br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[t]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[s]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[fa<b><span style="color:deeppink">t</span></b>a]</td>
+    <td>shelf</td>
+    <td style="background:#f5f3d5">a_a</td>
+    <td>[<b><span style="color:blue">s</span></b>i<b><span style="color:blue">s</span></b>i]</td>
+    <td>grand</td>
+    <td style="background:#f5f3d5">#_i, i_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>u]</td>
+    <td>island</td>
+    <td style="background:#f5f3d5">o_u</td>
+    <td>[fe<b><span style="color:blue">s</span></b>i]</td>
+    <td>to break</td>
+    <td style="background:#f5f3d5">e_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>omo<b><span style="color:deeppink">t</span></b>o]</td>
+    <td>unripe</td>
+    <td style="background:#f5f3d5">o_o, o_o</td>
+    <td>[mo<b><span style="color:blue">s</span></b>imo<b><span style="color:blue">s</span></b>i]</td>
+    <td>to drizzle</td>
+    <td style="background:#f5f3d5">o_i, o_i</td>
+  </tr>
+  
+   <tr>
+    <td style="padding:10px">[move<b><span style="color:deeppink">t</span></b>e]</td>
+    <td>to come apart</td>
+    <td style="background:#f5f3d5">e_e</td>
+    <td></td>
+    <td></td>
+    <td style="color:#efefef; background:#f5f3d5"></td>
+  </tr>				
+</table>
+
+---
+## **An Example: Tongan [t] and [s]**
+<br><br>
+
+<div style="text-align:center">
+<h3><b>there is NO <span style="color:#CC0033">minimal pair</span> at all</b></h3>
+</div><br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[t]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[s]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[fa<b><span style="color:deeppink">t</span></b>a]</td>
+    <td>shelf</td>
+    <td style="background:#f5f3d5">a_a</td>
+    <td>[<b><span style="color:blue">s</span></b>i<b><span style="color:blue">s</span></b>i]</td>
+    <td>grand</td>
+    <td style="background:#f5f3d5">#_i, i_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>u]</td>
+    <td>island</td>
+    <td style="background:#f5f3d5">o_u</td>
+    <td>[fe<b><span style="color:blue">s</span></b>i]</td>
+    <td>to break</td>
+    <td style="background:#f5f3d5">e_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>omo<b><span style="color:deeppink">t</span></b>o]</td>
+    <td>unripe</td>
+    <td style="background:#f5f3d5">o_o, o_o</td>
+    <td>[mo<b><span style="color:blue">s</span></b>imo<b><span style="color:blue">s</span></b>i]</td>
+    <td>to drizzle</td>
+    <td style="background:#f5f3d5">o_i, o_i</td>
+  </tr>
+  
+   <tr>
+    <td style="padding:10px">[move<b><span style="color:deeppink">t</span></b>e]</td>
+    <td>to come apart</td>
+    <td style="background:#f5f3d5">e_e</td>
+    <td></td>
+    <td></td>
+    <td style="color:#efefef; background:#f5f3d5"></td>
+  </tr>				
+</table><br>
+
+<div style="text-align:center">
+<h3><b><span style="color:#cc0033">not contrastive</span><b></h3>
+<b><span style="color:deeppink">[t]</span></b> and <b><span style="color:blue">[s]</span></b> are <b><span style="color:#cc0033">allophones</span><b> of the <b>same phoneme</b>
+</div>
+
+---
+class:middle, center
+<div style="
+  background:#CC0033;
+  color:white;
+  font-size:48px;
+  font-weight:600;
+  padding:40px 0;
+  width:100%;
+  margin:200px auto;
+  text-align:center;
+">
+Natural Class
+</div>
+
+---
+## **Natural Class**
+<br>
+- phonological processes generally target <span style="color:blue"><b>similar</b></span> sounds<br><br>
+- <span style="color:blue"><b>similar</b></span> sounds form a **natural class**, if a description separates those sounds from others<br><br>
+- in other words, there is a <span style="color:green"><b>parameter</b></span> or a set of <span style="color:green"><b>parameters</b></span> that uniquely **characterises** those sounds to the exclusion of all others<br><br>
+- what are some **natural classes** you can find for <span style="color:deeppink"><b>consonants</b></span> or <span style="color:deeppink"><b>vowels</b></span>?<br><br>
+
+.pull-left[
+<br>
+<div style="text-align:center">
+<img src="../pic/1123/engcons.jpeg" width="100%">
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1123/engvowels.png" width="60%">
+</div>
+]
+
+---
+## **Natural Class**
+<br>
+- phonological processes generally target <span style="color:blue"><b>similar</b></span> sounds<br><br>
+- <span style="color:blue"><b>similar</b></span> sounds form a **natural class**, if a description separates those sounds from others<br><br>
+- in other words, there is a <span style="color:green"><b>parameter</b></span> or a set of <span style="color:green"><b>parameters</b></span> that uniquely **characterises** those sounds to the exclusion of all others<br><br>
+- what are some **natural classes** you can find for <span style="color:deeppink"><b>consonants</b></span> or <span style="color:deeppink"><b>vowels</b></span>?<br><br>
+
+.pull-left[
+<br>
+<div style="text-align:center">
+<img src="../pic/1123/engcons1.jpeg" width="100%"><br>
+<span style="color:orange"><i><b>voiced velar</b> consonants</i></span>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1123/engvowels1.png" width="60%">
+<br><br>
+<span style="color:orange"><i><b>back rounded non-low</b> vowels</i></span>
+</div>
+]
+
+---
+## **Natural Class**
+<br>
+- phonological processes generally target <span style="color:blue"><b>similar</b></span> sounds<br><br>
+- <span style="color:blue"><b>similar</b></span> sounds form a **natural class**, if a description separates those sounds from others<br><br><br>
+- examples in <span style="color:deeppink"><b>consonants</b></span><br><br>
+
+.pull-left[
+<ul>
+<ul>
+<li><span style="color:green">{p, t, k, f, s, ʃ, ʔ, θ, h}</span></li><br>
+<li><span style="color:blue">{b, d, g}</span></li><br>
+<li><span style="color:green">{d, n, ɾ, z, ɹ, l}</span></li><br>
+<li><span style="color:blue">{f, v, θ, ð, s, z, ʃ, ʒ, h}</span></li><br>
+</ul>
+<li>
+among them, <span style="color:#cc0033">[s, z, ʃ, ʒ]</span> can be subgrouped and called <span style="color:green">stridents</b></span> 
+</ul>
+]
+.pull-right[
+<br>
+<img src="../pic/1123/engcons.jpeg" width="100%">
+]
+
+---
+## **Natural Class**
+<br>
+- phonological processes generally target <span style="color:blue"><b>similar</b></span> sounds<br><br>
+- <span style="color:blue"><b>similar</b></span> sounds form a **natural class**, if a description separates those sounds from others<br><br><br>
+- examples in <span style="color:deeppink"><b>consonants</b></span><br><br>
+
+.pull-left[
+<ul>
+<ul>
+<li><span style="color:green">{p, t, k, f, s, ʃ, ʔ, θ, h}</span><span style="color:white">-----</span><b><span style="color:orange">voiceless</span></b></li><br>
+<li><span style="color:blue">{b, d, g}</span></span><span style="color:white">-----</span><b><span style="color:orange">voiced</span></b> stops</li><br>
+<li><span style="color:green">{d, n, ɾ, z, ɹ, l}</span></span><span style="color:white">-----</span><b><span style="color:orange">voiced</span></b> alveolars</li><br>
+<li><span style="color:blue">{f, v, θ, ð, s, z, ʃ, ʒ, h}</span></span><span style="color:white">-----</span><b><span style="color:orange">fricatives</span></b></li><br>
+</ul>
+<li>
+among them, <span style="color:#cc0033">[s, z, ʃ, ʒ]</span> can be subgrouped and called <span style="color:green">stridents</b></span> 
+</ul>
+]
+.pull-right[
+<br>
+<img src="../pic/1123/engcons.jpeg" width="100%">
+]
+
+---
+## **Natural Class**
+<br>
+- phonological processes generally target <span style="color:blue"><b>similar</b></span> sounds<br><br>
+- <span style="color:blue"><b>similar</b></span> sounds form a **natural class**, if a description separates those sounds from others<br><br><br>
+- examples in <span style="color:deeppink"><b>vowels</b></span><br><br>
+
+.pull-left[
+<ul>
+<ul>
+<li><span style="color:green">{i, ɪ, e, ɛ, æ}</span></li><br>
+<li><span style="color:blue">{u, ʊ, o, ɔ}</span></li><br>
+<li><span style="color:green">{i, ʊ, e, ə, o}</li>
+</ul>
+</ul>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1123/engvowels.png" width="75%">
+</div>
+]
+
+---
+## **Natural Class**
+<br>
+- phonological processes generally target <span style="color:blue"><b>similar</b></span> sounds<br><br>
+- <span style="color:blue"><b>similar</b></span> sounds form a **natural class**, if a description separates those sounds from others<br><br><br>
+- examples in <span style="color:deeppink"><b>vowels</b></span><br><br>
+
+.pull-left[
+<ul>
+<ul>
+<li><span style="color:green">{i, ɪ, e, ɛ, æ}</span><span style="color:white">-----</span><b><span style="color:orange">front</span></b> vowels</li><br>
+<li><span style="color:blue">{u, ʊ, o, ɔ}</span></span><span style="color:white">-----</span><b><span style="color:orange">back rounded</span></b> vowels</li><br>
+<li><span style="color:green">{i, ʊ, e, ə, o}</li><br>no set of parameters describe exactly these sounds<br>
+</ul>
+</ul>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1123/engvowels.png" width="75%">
+</div>
+]
+
+---
+## **Exercise I: Natural Class**
+<br>
+**true** or **false** for the natural class of <span style="color:deeppink"><b>consonants</b></span> or <span style="color:deeppink"><b>vowels</b></span>?<br><br>
+
+.pull-left[
+- voiced alveolar consonants: <span style="color:green">{d, n, ɾ, ɹ, l}</span><br>
+  <span style="color:white"><b>false</b>, <span style="color:white">z</span> is missing</span><br><br>
+- voiceless glottal consonants: <span style="color:blue">{h}</span><br>
+  <span style="color:white"><b>false</b>, <span style="color:white">ʔ</span> is missing</span><br><br>
+- voiceless fricatives: <span style="color:deeppink">{f, θ, s, ʃ}</span><br>
+  <span style="color:white"><b>false</b>, <span style="color:white">h</span> is missing</span><br><br><br>
+<div style="text-align:center">
+<img src="../pic/1123/engcons.jpeg" width="100%">
+</div>
+]
+.pull-right[
+- back vowels: <span style="color:green">{u, ʊ, o, ɔ}</span><br>
+  <span style="color:white"><b>false</b>, <span style="color:white">ɑ</span> is missing</span><br><br>
+- unrounded high vowels: <span style="color:blue">{i, ɪ}</span><br>
+  <span style="color:white"><b>true</b>, nothing is missing</span><br><br><br>
+<div style="text-align:center">
+<img src="../pic/1123/engvowels.png" width="85%">
+</div>
+]
+
+---
+## **Exercise I: Natural Class**
+<br>
+**true** or **false** for the natural class of <span style="color:deeppink"><b>consonants</b></span> or <span style="color:deeppink"><b>vowels</b></span>?<br><br>
+
+.pull-left[
+- voiced alveolar consonants: <span style="color:green">{d, n, ɾ, ɹ, l}</span><br>
+  **false**, <span style="color:green">z</span> is missing<br><br>
+- voiceless glottal consonants: <span style="color:blue">{h}</span><br>
+  **false**, <span style="color:blue">ʔ</span> is missing<br><br>
+- voiceless fricatives: <span style="color:deeppink">{f, θ, s, ʃ}</span><br>
+  **false**, <span style="color:deeppink">h</span> is missing<br><br><br>
+<div style="text-align:center">
+<img src="../pic/1123/engcons.jpeg" width="100%">
+</div>
+]
+.pull-right[
+- back vowels: <span style="color:green">{u, ʊ, o, ɔ}</span><br>
+  **false**, <span style="color:green">ɑ</span> is missing<br><br>
+- unrounded high vowels: <span style="color:blue">{i, ɪ}</span><br>
+  **true**, nothing is missing<br><br><br>
+<div style="text-align:center">
+<img src="../pic/1123/engvowels.png" width="85%">
+</div>
+]
+
+---
+class:middle, center
+<div style="
+  background:#CC0033;
+  color:white;
+  font-size:48px;
+  font-weight:600;
+  padding:40px 0;
+  width:100%;
+  margin:200px auto;
+  text-align:center;
+">
+Underlying Phoneme
+</div>
+
+---
+## **What is this Chinese "Poem" about?**
+<br><br>
+.pull-left[
+<div style="text-align:center">
+<i>
+mountains share the same color<br><br>
+only the well shows a black hole<br><br>
+yellow dogs become white<br><br>
+white dogs become fat<br><br><br>
+</i>
+
+<b><span style="color:grey">江山一笼统<br>
+井上黑窟窿<br>
+黄狗身上白<br>
+白狗身上肿</span></b><br><br><br>
+
+a poem of <u><span style="color:white">snow</span></u>, by <b>Dayou Zhang</b>
+</div>
+]
+
+---
+## **What is this Chinese "Poem" about?**
+<br><br>
+.pull-left[
+<div style="text-align:center">
+<i>
+mountains share the same color<br><br>
+only the well shows a black hole<br><br>
+yellow dogs become white<br><br>
+white dogs become fat<br><br><br>
+</i>
+
+<b><span style="color:grey">江山一笼统<br>
+井上黑窟窿<br>
+黄狗身上白<br>
+白狗身上肿</span></b><br><br><br>
+
+a poem of <u>snow</u>, by <b>Dayou Zhang</b>
+</div>
+]
+.pull-right[
+.pull-left[
+<div style="text-align:center"><img src="../pic/1123/poem1.jpg" width="90%"></div>
+]
+.pull-right[]
+.pull-left[]
+.pull-right[<div style="text-align:center"><img src="../pic/1123/poem2.jpg" width="90%"></div>]
+.pull-left[<div style="text-align:center"><img src="../pic/1123/poem3.png" width="90%"></div>]
+.pull-right[]
+.pull-left[]
+.pull-right[<div style="text-align:center"><img src="../pic/1123/poem4.jpg" width="90%"></div>]
+]
+
+---
+## **Consider a Scenario:**
+<br>
+.pull-left[
+<div style="text-align:center">
+<img src="../pic/1123/arctic1.png" width="60%"><br>
+<h3><b><span style="color:green">spring</span></b></h3><br>
+<img src="../pic/1123/arctic1.png" width="60%"><br>
+<h3><b><span style="color:green">autumn</span></b></h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1123/arctic1.png" width="60%"><br>
+<h3><b><span style="color:green">summer</span></b></h3><br>
+<img src="../pic/1123/arctic2.png" width="60%"><br>
+<h3><b><span style="color:blue">winter</span></b></h3>
+</div>
+]
+
+---
+## **Consider a Scenario:**
+<br>
+<div style="text-align:center">
+<h2><b><span style="color:deeppink">arctic fox</span></b></h2>
+<img src="../pic/1123/arrow.png" width="57.25%">
+</div><br>
+.pull-left[
+<div style="text-align:center">
+<img src="../pic/1123/arctic1.png" width="60%"><br>
+<h3><b><span style="color:green">spring, summer, autumn</span></b></h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1123/arctic2.png" width="60%"><br>
+<h3><b><span style="color:blue">winter</span></b></h3>
+</div>
+]
+
+---
+## **Consider a Scenario:**
+<br>
+<div style="text-align:center">
+<h2><b><span style="color:deeppink">generalisation</span></b></h2><br><br>
+<h3><b>(1) arctic foxes are grey in <span style="color:green">spring</span>, <span style="color:green">summer</span> and <span style="color:green">autumn</span>, and white in <span style="color:#cc0033">other seasons</span></span></b></h3><br><br>
+<h3><b>(2) arctic foxes are white in <span style="color:blue">winter</span> and grey in <span style="color:#cc0033">other seasons</span></span></b></h3><br><br>
+<h3><b>which one do you <span style="color:#cc0033">prefer</span>?</b></h3>
+</div>
+
+---
+## **Consider a Scenario:**
+<br>
+<div style="text-align:center">
+<h2><b><span style="color:deeppink">arctic fox</span></b></h2>
+<img src="../pic/1123/arrow.png" width="57.25%">
+</div><br>
+.pull-left[
+<div style="text-align:center">
+<img src="../pic/1123/arctic1.png" width="60%"><br>
+<h3><b><span style="color:#cc0033">ELSEWHERE</span></b></h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1123/arctic2.png" width="60%"><br>
+<h3><b><span style="color:blue">winter</span></b></h3>
+</div>
+]
+
+
+---
+## **Consider a Scenario:**
+<br>
+<div style="text-align:center">
+<img src="../pic/1123/arctic1.png" width="27%"><br>
+<img src="../pic/1123/arrow2.png" width="42.4%">
+</div><br>
+.pull-left[
+<div style="text-align:center">
+<img src="../pic/1123/arctic1.png" width="60%"><br>
+<h3><b><span style="color:#cc0033">ELSEWHERE</span></b></h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1123/arctic2.png" width="60%"><br>
+<h3><b><span style="color:blue">winter</span></b></h3>
+</div>
+]
+
+---
+## **Consider a Scenario:**
+<br>
+<div style="text-align:center">
+<h2><b><span style="color:deeppink">generalisation</span></b></h2><br><br><br>
+<h3><b>arctic foxes are grey (in <span style="color:green">all seasons</span>),<br><br>
+unless it is in <span style="color:blue">winter</span>,<br><br>
+where they are <span style="color:#cc0033">white</span></span></b></h3>
+</div>
+
+---
+## **Underlying Form: to Decide the /?/ Phoneme**
+<br><br>
+<div style="text-align:center; font-size:30px">
+the allophone <u><b>that shows up in <span style="color:blue">elsewhere</span> conditions</b></u> is the <span style="color:#CC0033"><b>phoneme</b></span><br><br>
+<span style="color:grey">the allophone <u><b>whose context is hardest to pin down</b></u> is the <span style="color:#CC0033"><b>phoneme</b></span></span><br><br>
+<span style="color:grey">the allophone <u><b>with the most complex environments</b></u> is the <span style="color:#CC0033"><b>phoneme</b></span></span><br><br>
+<span style="color:grey">the allophone <u><b>with the most types of environments</b></u> is the <span style="color:#CC0033"><b>phoneme</b></span></span>
+</div>
+
+<br><br>
+<img src="../pic/1123/cat1.png" width="24%">
+<img src="../pic/1123/cat2.png" width="24%">
+<img src="../pic/1123/cat3.png" width="24%">
+<img src="../pic/1123/cat4.png" width="24%">
+
+---
+.pull-left[
+## **Phonological Rules**
+<br>
+we want to convert these diagrams into **rules**<br><br>
+**phonological rules** provide a much more general way of describing phonological **patterns**
+]
+.pull-right[
+<br>
+<div style="text-align:center">
+<img src="../pic/1123/rule.png" width="65%">
+</div>
+]<br><br>
+
+--
+
+a <b><span style="color:#cc0033">phonological rule</span></b> looks like this: <u>A becomes B between C and D</u><br>
+<div style="text-align:center">
+<h3><b><span style="color:green">/A/</span> → <span style="color:blue">[B]</span> / <span style="color:deeppink">C__D</span></b></h3><br>
+<b>for arctic foxes: <span style="color:blue"><img src="../pic/1123/arctic1.png" width="10%"> → <img src="../pic/1123/arctic2.png" width="10%"> / in winter</span></b>
+</div><br>
+
+- <b><span style="color:blue">A: target</span></b>, the <b><span style="color:#cc0033"underlying</span></b> phoneme<br><br>
+- <b><span style="color:green">B: change</span></b>, the allophone that is <b><span style="color:#cc0033">different</span></b> from the underlying form<br><br>
+- <b><span style="color:deeppink">C\_D: context</span></b>, contextual description (e.g. <i><u>before [i]</u></i>, <i><u>in winter</u></i>)<br>
+  - (<b><span style="color:deeppink">C</span></b> = <b><span style="color:#cc0033">preceding</span></b> segment, <b><span style="color:deeppink">D</span></b> = <b><span style="color:#cc0033">following</span></b> segment, <b><span style="color:deeppink">_contextual__</span></b> = where <b><span style="color:blue">A</span></b> shows up)
+
+
+---
+class:middle, center
+<div style="
+  background:#CC0033;
+  color:white;
+  font-size:48px;
+  font-weight:600;
+  padding:40px 0;
+  width:100%;
+  margin:200px auto;
+  text-align:center;
+">
+Exercise II: Phonemic Analysis<br>
+Revisiting Tongan and English Data
+</div>
+
+
+---
+## **Revisit Tongan [t] and [s]**
+<br><br>
+
+<div style="text-align:center">
+<h3><b>there is NO <span style="color:#CC0033">minimal pair</span></b></h3>
+</div><br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[t]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[s]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[fa<b><span style="color:deeppink">t</span></b>a]</td>
+    <td>shelf</td>
+    <td style="background:#f5f3d5">a_a</td>
+    <td>[<b><span style="color:blue">s</span></b>i<b><span style="color:blue">s</span></b>i]</td>
+    <td>grand</td>
+    <td style="background:#f5f3d5">#_i, i_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>u]</td>
+    <td>island</td>
+    <td style="background:#f5f3d5">o_u</td>
+    <td>[fe<b><span style="color:blue">s</span></b>i]</td>
+    <td>to break</td>
+    <td style="background:#f5f3d5">e_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>omo<b><span style="color:deeppink">t</span></b>o]</td>
+    <td>unripe</td>
+    <td style="background:#f5f3d5">o_o, o_o</td>
+    <td>[mo<b><span style="color:blue">s</span></b>imo<b><span style="color:blue">s</span></b>i]</td>
+    <td>to drizzle</td>
+    <td style="background:#f5f3d5">o_i, o_i</td>
+  </tr>
+  
+   <tr>
+    <td style="padding:10px">[move<b><span style="color:deeppink">t</span></b>e]</td>
+    <td>to come apart</td>
+    <td style="background:#f5f3d5">e_e</td>
+    <td></td>
+    <td></td>
+    <td style="color:#efefef; background:#f5f3d5"></td>
+  </tr>				
+</table><br>
+
+<div style="text-align:center">
+<h3><b><span style="color:#cc0033">not contrastive</span><b></h3>
+<b><span style="color:deeppink">[t]</span></b> and <b><span style="color:blue">[s]</span></b> are <b><span style="color:#cc0033">allophones</span><b> of the <b>same phonene</b>
+</div>
+
+---
+## **Revisit Tongan [t] and [s]**
+<br>
+.pull-left[
+- since <b><span style="color:deeppink">[t]</span></b> and <b><span style="color:blue">[s]</span></b> are <b><span style="color:#cc0033">allophones</span></b> of the same phonene<br><br>
+- draw their relation using **diagram** on the right
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1123/tongan1.png" width="80%">
+</div>
+]<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[t]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[s]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[fa<b><span style="color:deeppink">t</span></b>a]</td>
+    <td>shelf</td>
+    <td style="background:#f5f3d5">a_a</td>
+    <td>[<b><span style="color:blue">s</span></b>i<b><span style="color:blue">s</span></b>i]</td>
+    <td>grand</td>
+    <td style="background:#f5f3d5">#_i, i_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>u]</td>
+    <td>island</td>
+    <td style="background:#f5f3d5">o_u</td>
+    <td>[fe<b><span style="color:blue">s</span></b>i]</td>
+    <td>to break</td>
+    <td style="background:#f5f3d5">e_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>omo<b><span style="color:deeppink">t</span></b>o]</td>
+    <td>unripe</td>
+    <td style="background:#f5f3d5">o_o, o_o</td>
+    <td>[mo<b><span style="color:blue">s</span></b>imo<b><span style="color:blue">s</span></b>i]</td>
+    <td>to drizzle</td>
+    <td style="background:#f5f3d5">o_i, o_i</td>
+  </tr>
+  
+   <tr>
+    <td style="padding:10px">[move<b><span style="color:deeppink">t</span></b>e]</td>
+    <td>to come apart</td>
+    <td style="background:#f5f3d5">e_e</td>
+    <td></td>
+    <td></td>
+    <td style="color:#efefef; background:#f5f3d5"></td>
+  </tr>				
+</table>
+
+---
+## **Revisit Tongan [t] and [s]**
+<br>
+.pull-left[
+- **detail** the context<br><br>
+- <span style="color:green"><b>preceding</b></span> contexts<br><br>
+  - <b><span style="color:deeppink">[t]</span></b>: {a, o, e}<br><br>
+  - <b><span style="color:blue">[s]</span></b>: {#, i, o, e}
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1123/tongan1.png" width="80%">
+</div>
+]<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[t]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[s]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[fa<b><span style="color:deeppink">t</span></b>a]</td>
+    <td>shelf</td>
+    <td style="background:#f5f3d5"><span style="color:green"><b>a</b></span>_a</td>
+    <td>[<b><span style="color:blue">s</span></b>i<b><span style="color:blue">s</span></b>i]</td>
+    <td>grand</td>
+    <td style="background:#f5f3d5"><span style="color:green"><b>#</b></span>_i, <span style="color:green"><b>i</b></span>_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>u]</td>
+    <td>island</td>
+    <td style="background:#f5f3d5"><span style="color:green"><b>o</b></span>_u</td>
+    <td>[fe<b><span style="color:blue">s</span></b>i]</td>
+    <td>to break</td>
+    <td style="background:#f5f3d5"><span style="color:green"><b>e</b></span>_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>omo<b><span style="color:deeppink">t</span></b>o]</td>
+    <td>unripe</td>
+    <td style="background:#f5f3d5"><span style="color:green"><b>o</b></span>_o, <span style="color:green"><b>o</b></span>_o</td>
+    <td>[mo<b><span style="color:blue">s</span></b>imo<b><span style="color:blue">s</span></b>i]</td>
+    <td>to drizzle</td>
+    <td style="background:#f5f3d5"><span style="color:green"><b>o</b></span>_i, <span style="color:green"><b>o</b></span>_i</td>
+  </tr>
+  
+   <tr>
+    <td style="padding:10px">[move<b><span style="color:deeppink">t</span></b>e]</td>
+    <td>to come apart</td>
+    <td style="background:#f5f3d5"><span style="color:green"><b>e</b></span>_e</td>
+    <td></td>
+    <td></td>
+    <td style="color:#efefef; background:#f5f3d5"></td>
+  </tr>				
+</table>
+
+---
+## **Revisit Tongan [t] and [s]**
+<br>
+.pull-left[
+- **detail** the context<br><br>
+- <span style="color:green"><b>preceding</b></span> contexts - <b>there is **OVERLAP**</b><br><br>
+  - <b><span style="color:deeppink">[t]</span></b>: {a, o, e}<br><br>
+  - <b><span style="color:blue">[s]</span></b>: {#, i, o, e}
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1123/tongan1.png" width="80%">
+</div>
+]<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[t]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[s]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[fa<b><span style="color:deeppink">t</span></b>a]</td>
+    <td>shelf</td>
+    <td style="background:#f5f3d5"><span style="color:green"><b>a</b></span>_a</td>
+    <td>[<b><span style="color:blue">s</span></b>i<b><span style="color:blue">s</span></b>i]</td>
+    <td>grand</td>
+    <td style="background:#f5f3d5"><span style="color:green"><b>#</b></span>_i, <span style="color:green"><b>i</b></span>_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>u]</td>
+    <td>island</td>
+    <td style="background:#f5f3d5"><span style="color:green"><b>o</b></span>_u</td>
+    <td>[fe<b><span style="color:blue">s</span></b>i]</td>
+    <td>to break</td>
+    <td style="background:#f5f3d5"><span style="color:green"><b>e</b></span>_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>omo<b><span style="color:deeppink">t</span></b>o]</td>
+    <td>unripe</td>
+    <td style="background:#f5f3d5"><span style="color:green"><b>o</b></span>_o, <span style="color:green"><b>o</b></span>_o</td>
+    <td>[mo<b><span style="color:blue">s</span></b>imo<b><span style="color:blue">s</span></b>i]</td>
+    <td>to drizzle</td>
+    <td style="background:#f5f3d5"><span style="color:green"><b>o</b></span>_i, <span style="color:green"><b>o</b></span>_i</td>
+  </tr>
+  
+   <tr>
+    <td style="padding:10px">[move<b><span style="color:deeppink">t</span></b>e]</td>
+    <td>to come apart</td>
+    <td style="background:#f5f3d5"><span style="color:green"><b>e</b></span>_e</td>
+    <td></td>
+    <td></td>
+    <td style="color:#efefef; background:#f5f3d5"></td>
+  </tr>				
+</table>
+
+---
+## **Revisit Tongan [t] and [s]**
+<br>
+.pull-left[
+- **detail** the context<br><br>
+- <span style="color:green"><b>following</b></span> contexts<br><br>
+  - <b><span style="color:deeppink">[t]</span></b>: {a, u, o, e}<br><br>
+  - <b><span style="color:blue">[s]</span></b>: {i}
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1123/tongan1.png" width="80%">
+</div>
+]<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[t]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[s]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[fa<b><span style="color:deeppink">t</span></b>a]</td>
+    <td>shelf</td>
+    <td style="background:#f5f3d5">a_<b><span style="color:green">a</span></b></td>
+    <td>[<b><span style="color:blue">s</span></b>i<b><span style="color:blue">s</span></b>i]</td>
+    <td>grand</td>
+    <td style="background:#f5f3d5">#_<b><span style="color:green">i</span></b>, i_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>u]</td>
+    <td>island</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">u</span></b></td>
+    <td>[fe<b><span style="color:blue">s</span></b>i]</td>
+    <td>to break</td>
+    <td style="background:#f5f3d5">e_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>omo<b><span style="color:deeppink">t</span></b>o]</td>
+    <td>unripe</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">o</span></b>, o_<b><span style="color:green">o</span></b></td>
+    <td>[mo<b><span style="color:blue">s</span></b>imo<b><span style="color:blue">s</span></b>i]</td>
+    <td>to drizzle</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">i</span></b>, o_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+   <tr>
+    <td style="padding:10px">[move<b><span style="color:deeppink">t</span></b>e]</td>
+    <td>to come apart</td>
+    <td style="background:#f5f3d5">e_<b><span style="color:green">e</span></b></td>
+    <td></td>
+    <td></td>
+    <td style="color:#efefef; background:#f5f3d5"></td>
+  </tr>				
+</table>
+
+---
+## **Revisit Tongan [t] and [s]**
+<br>
+.pull-left[
+- **detail** the context<br><br>
+- <span style="color:green"><b>following</b></span> contexts - <b>there is NO **OVERLAP**</b><br><br>
+  - <b><span style="color:deeppink">[t]</span></b>: {a, u, o, e}<br><br>
+  - <b><span style="color:blue">[s]</span></b>: {i}
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1123/tongan1.png" width="80%">
+</div>
+]<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[t]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[s]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[fa<b><span style="color:deeppink">t</span></b>a]</td>
+    <td>shelf</td>
+    <td style="background:#f5f3d5">a_<b><span style="color:green">a</span></b></td>
+    <td>[<b><span style="color:blue">s</span></b>i<b><span style="color:blue">s</span></b>i]</td>
+    <td>grand</td>
+    <td style="background:#f5f3d5">#_<b><span style="color:green">i</span></b>, i_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>u]</td>
+    <td>island</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">u</span></b></td>
+    <td>[fe<b><span style="color:blue">s</span></b>i]</td>
+    <td>to break</td>
+    <td style="background:#f5f3d5">e_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>omo<b><span style="color:deeppink">t</span></b>o]</td>
+    <td>unripe</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">o</span></b>, o_<b><span style="color:green">o</span></b></td>
+    <td>[mo<b><span style="color:blue">s</span></b>imo<b><span style="color:blue">s</span></b>i]</td>
+    <td>to drizzle</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">i</span></b>, o_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+   <tr>
+    <td style="padding:10px">[move<b><span style="color:deeppink">t</span></b>e]</td>
+    <td>to come apart</td>
+    <td style="background:#f5f3d5">e_<b><span style="color:green">e</span></b></td>
+    <td></td>
+    <td></td>
+    <td style="color:#efefef; background:#f5f3d5"></td>
+  </tr>				
+</table>
+
+---
+## **Revisit Tongan [t] and [s]**
+<br>
+.pull-left[
+- **detail** the context<br><br>
+- the <span style="color:green"><b>following</b></span> **context** determines the **realisation** of the <b>phoneme</b>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1123/tongan1.png" width="80%">
+</div>
+]<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[t]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[s]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[fa<b><span style="color:deeppink">t</span></b>a]</td>
+    <td>shelf</td>
+    <td style="background:#f5f3d5">a_<b><span style="color:green">a</span></b></td>
+    <td>[<b><span style="color:blue">s</span></b>i<b><span style="color:blue">s</span></b>i]</td>
+    <td>grand</td>
+    <td style="background:#f5f3d5">#_<b><span style="color:green">i</span></b>, i_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>u]</td>
+    <td>island</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">u</span></b></td>
+    <td>[fe<b><span style="color:blue">s</span></b>i]</td>
+    <td>to break</td>
+    <td style="background:#f5f3d5">e_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>omo<b><span style="color:deeppink">t</span></b>o]</td>
+    <td>unripe</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">o</span></b>, o_<b><span style="color:green">o</span></b></td>
+    <td>[mo<b><span style="color:blue">s</span></b>imo<b><span style="color:blue">s</span></b>i]</td>
+    <td>to drizzle</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">i</span></b>, o_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+   <tr>
+    <td style="padding:10px">[move<b><span style="color:deeppink">t</span></b>e]</td>
+    <td>to come apart</td>
+    <td style="background:#f5f3d5">e_<b><span style="color:green">e</span></b></td>
+    <td></td>
+    <td></td>
+    <td style="color:#efefef; background:#f5f3d5"></td>
+  </tr>				
+</table>
+
+---
+## **Revisit Tongan [t] and [s]**
+<br>
+.pull-left[
+- **detail** the context<br><br>
+- the <span style="color:green"><b>following</b></span> **context** determines the **realisation** of the <b>phoneme</b>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1123/tongan2.png" width="80%">
+</div>
+]<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[t]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[s]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[fa<b><span style="color:deeppink">t</span></b>a]</td>
+    <td>shelf</td>
+    <td style="background:#f5f3d5">a_<b><span style="color:green">a</span></b></td>
+    <td>[<b><span style="color:blue">s</span></b>i<b><span style="color:blue">s</span></b>i]</td>
+    <td>grand</td>
+    <td style="background:#f5f3d5">#_<b><span style="color:green">i</span></b>, i_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>u]</td>
+    <td>island</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">u</span></b></td>
+    <td>[fe<b><span style="color:blue">s</span></b>i]</td>
+    <td>to break</td>
+    <td style="background:#f5f3d5">e_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>omo<b><span style="color:deeppink">t</span></b>o]</td>
+    <td>unripe</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">o</span></b>, o_<b><span style="color:green">o</span></b></td>
+    <td>[mo<b><span style="color:blue">s</span></b>imo<b><span style="color:blue">s</span></b>i]</td>
+    <td>to drizzle</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">i</span></b>, o_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+   <tr>
+    <td style="padding:10px">[move<b><span style="color:deeppink">t</span></b>e]</td>
+    <td>to come apart</td>
+    <td style="background:#f5f3d5">e_<b><span style="color:green">e</span></b></td>
+    <td></td>
+    <td></td>
+    <td style="color:#efefef; background:#f5f3d5"></td>
+  </tr>				
+</table>
+
+---
+## **Revisit Tongan [t] and [s]**
+<br>
+.pull-left[
+- **decide** the **phoneme**<br><br>
+- <span style="color:deeppink"><b>/t/</b></span> is **THE PHONEME**<br><br>
+- because <span style="color:deeppink"><b>[t]</b></span> shows up in **ELSEWHERE** conditions</b>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1123/tongan4.png" width="80%">
+</div>
+]<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[t]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[s]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[fa<b><span style="color:deeppink">t</span></b>a]</td>
+    <td>shelf</td>
+    <td style="background:#f5f3d5">a_<b><span style="color:green">a</span></b></td>
+    <td>[<b><span style="color:blue">s</span></b>i<b><span style="color:blue">s</span></b>i]</td>
+    <td>grand</td>
+    <td style="background:#f5f3d5">#_<b><span style="color:green">i</span></b>, i_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>u]</td>
+    <td>island</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">u</span></b></td>
+    <td>[fe<b><span style="color:blue">s</span></b>i]</td>
+    <td>to break</td>
+    <td style="background:#f5f3d5">e_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>omo<b><span style="color:deeppink">t</span></b>o]</td>
+    <td>unripe</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">o</span></b>, o_<b><span style="color:green">o</span></b></td>
+    <td>[mo<b><span style="color:blue">s</span></b>imo<b><span style="color:blue">s</span></b>i]</td>
+    <td>to drizzle</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">i</span></b>, o_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+   <tr>
+    <td style="padding:10px">[move<b><span style="color:deeppink">t</span></b>e]</td>
+    <td>to come apart</td>
+    <td style="background:#f5f3d5">e_<b><span style="color:green">e</span></b></td>
+    <td></td>
+    <td></td>
+    <td style="color:#efefef; background:#f5f3d5"></td>
+  </tr>				
+</table>
+
+---
+## **Revisit Tongan [t] and [s]**
+<br>
+.pull-left[
+- **write** the **RULE**<br><br>
+<div style="text-align:center">
+<h3><b>
+<span style="color:deeppink">/t/→[s] / \_ high, front V</span><br><br>
+OR <span style="color:orange">/t/→[s] / \_ [i]</span>
+</b></h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1123/tongan4.png" width="80%">
+</div>
+]<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[t]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[s]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[fa<b><span style="color:deeppink">t</span></b>a]</td>
+    <td>shelf</td>
+    <td style="background:#f5f3d5">a_<b><span style="color:green">a</span></b></td>
+    <td>[<b><span style="color:blue">s</span></b>i<b><span style="color:blue">s</span></b>i]</td>
+    <td>grand</td>
+    <td style="background:#f5f3d5">#_<b><span style="color:green">i</span></b>, i_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>u]</td>
+    <td>island</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">u</span></b></td>
+    <td>[fe<b><span style="color:blue">s</span></b>i]</td>
+    <td>to break</td>
+    <td style="background:#f5f3d5">e_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>omo<b><span style="color:deeppink">t</span></b>o]</td>
+    <td>unripe</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">o</span></b>, o_<b><span style="color:green">o</span></b></td>
+    <td>[mo<b><span style="color:blue">s</span></b>imo<b><span style="color:blue">s</span></b>i]</td>
+    <td>to drizzle</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">i</span></b>, o_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+   <tr>
+    <td style="padding:10px">[move<b><span style="color:deeppink">t</span></b>e]</td>
+    <td>to come apart</td>
+    <td style="background:#f5f3d5">e_<b><span style="color:green">e</span></b></td>
+    <td></td>
+    <td></td>
+    <td style="color:#efefef; background:#f5f3d5"></td>
+  </tr>				
+</table>
+
+---
+## **Revisit Tongan [t] and [s]**
+<br>
+- we end with this **phonological rule**<br><br>
+<div style="text-align:center">
+<h3><b>
+<span style="color:orange">/t/→[s] / \_ [i]</span>
+</b></h3>
+</div><br><br>
+
+- the **rule** derives all words in the dataset<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="background:#fdee55"><b><span style="color:#cc0033">underlying form</span></b></td>
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:#cc0033">underlying form</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+  </tr>
+
+  <tr>
+    <td style="background:#f5f3d5">/fa<b><span style="color:#cc0033">t</span></b>a/</td>
+    <td style="padding:10px">[fa<b><span style="color:deeppink">t</span></b>a]</td>
+    <td>shelf</td>
+    <td style="background:#f5f3d5; color:#f5f3d5">/<b><span style="color:#f5f3d5">t</span></b>i<b><span style="color:#f5f3d5">t</span></b>i/</td>
+    <td>[<b><span style="color:blue">s</span></b>i<b><span style="color:blue">s</span></b>i]</td>
+    <td>grand</td>
+  </tr>
+  
+  <tr>
+    <td style="background:#f5f3d5; color:#f5f3d5">/mo<b><span style="color:#f5f3d5">t</span></b>u/</td>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>u]</td>
+    <td>island</td>
+    <td style="background:#f5f3d5; color:#f5f3d5">/fe<b><span style="color:#f5f3d5">t</span></b>i/</td>
+    <td>[fe<b><span style="color:blue">s</span></b>i]</td>
+    <td>to break</td>
+  </tr>
+  
+  <tr>
+    <td style="background:#f5f3d5; color:#f5f3d5">/mo<b><span style="color:#f5f3d5">t</span></b>omo<b><span style="color:#f5f3d5">t</span></b>o/</td>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>omo<b><span style="color:deeppink">t</span></b>o]</td>
+    <td>unripe</td>
+    <td style="background:#f5f3d5; color:#f5f3d5">/mo<b><span style="color:#f5f3d5">t</span></b>imo<b><span style="color:#f5f3d5">t</span></b>i/</td>
+    <td>[mo<b><span style="color:blue">s</span></b>imo<b><span style="color:blue">s</span></b>i]</td>
+    <td>to drizzle</td>
+  </tr>
+  
+   <tr>
+    <td style="background:#f5f3d5; color:#f5f3d5">/move<b><span style="color:#f5f3d5">t</span></b>e/</td>
+    <td style="padding:10px">[move<b><span style="color:deeppink">t</span></b>e]</td>
+    <td>to come apart</td>
+    <td style="color:#efefef; background:#f5f3d5"></td>
+    <td></td>
+    <td></td>
+  </tr>				
+</table>
+
+---
+## **Revisit Tongan [t] and [s]**
+<br>
+- we end with this **phonological rule**<br><br>
+<div style="text-align:center">
+<h3><b>
+<span style="color:orange">/t/→[s] / \_ [i]</span>
+</b></h3>
+</div><br><br>
+
+- the **rule** derives all words in the dataset<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="background:#fdee55"><b><span style="color:#cc0033">underlying form</span></b></td>
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:#cc0033">underlying form</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+  </tr>
+
+  <tr>
+    <td style="background:#f5f3d5">/fa<b><span style="color:#cc0033">t</span></b>a/</td>
+    <td style="padding:10px">[fa<b><span style="color:deeppink">t</span></b>a]</td>
+    <td>shelf</td>
+    <td style="background:#f5f3d5">/<b><span style="color:#cc0033">t</span></b>i<b><span style="color:#cc0033">t</span></b>i/</td>
+    <td>[<b><span style="color:blue">s</span></b>i<b><span style="color:blue">s</span></b>i]</td>
+    <td>grand</td>
+  </tr>
+  
+  <tr>
+    <td style="background:#f5f3d5">/mo<b><span style="color:#cc0033">t</span></b>u/</td>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>u]</td>
+    <td>island</td>
+    <td style="background:#f5f3d5">/fe<b><span style="color:#cc0033">t</span></b>i/</td>
+    <td>[fe<b><span style="color:blue">s</span></b>i]</td>
+    <td>to break</td>
+  </tr>
+  
+  <tr>
+    <td style="background:#f5f3d5">/mo<b><span style="color:#cc0033">t</span></b>omo<b><span style="color:#cc0033">t</span></b>o/</td>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>omo<b><span style="color:deeppink">t</span></b>o]</td>
+    <td>unripe</td>
+    <td style="background:#f5f3d5">/mo<b><span style="color:#cc0033">t</span></b>imo<b><span style="color:#cc0033">t</span></b>i/</td>
+    <td>[mo<b><span style="color:blue">s</span></b>imo<b><span style="color:blue">s</span></b>i]</td>
+    <td>to drizzle</td>
+  </tr>
+  
+   <tr>
+    <td style="background:#f5f3d5">/move<b><span style="color:#cc0033">t</span></b>e/</td>
+    <td style="padding:10px">[move<b><span style="color:deeppink">t</span></b>e]</td>
+    <td>to come apart</td>
+    <td style="color:#efefef; background:#f5f3d5"></td>
+    <td></td>
+    <td></td>
+  </tr>				
+</table>
+
+---
+## **Revisit Tongan [t] and [s]**
+<br>
+- we end with this **phonological rule**<br><br>
+<div style="text-align:center">
+<h3><b>
+<span style="color:orange">/t/→[s] / \_ [i]</span>
+</b></h3>
+</div><br><br>
+
+- the **rule** derives all words in the dataset<br><br>
+
+- the **derivation** is shown below<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">phonemic form</span></b></td>
+    <td>/fa<b><span style="color:deeppink">t</span></b>a/</td>
+    <td>/fe<b><span style="color:deeppink">t</span></b>i/</td>
+    <td><b><span style="color:#cc0033">underlying</span></b> representation</td>
+  </tr>
+  
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">rule</span>:</b> <b>
+<span style="color:orange">/t/→[s] / _ [i]</span>
+</b></td>
+    <td><i><span style="color:deeppink">NA</span></i></td>
+    <td>|fe<b><span style="color:blue">s</span></b>i|</td>
+    <td><b><span style="color:#cc0033">intermediate</span></b> representation</td>
+  </tr>
+
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">phonetic form</span></b></td>
+    <td>[fa<b><span style="color:deeppink">t</span></b>a]</td>
+    <td>[fe<b><span style="color:blue">s</span></b>i]</td>
+    <td><b><span style="color:#cc0033">surface</span></b> representation</td>
+  </tr>
+</table>
+
+---
+## **Exercise III: Quechua**
+<br>
+- examine the sounds <span style="color:orange"><b>[u]</b></span> and <span style="color:blue"><b>[o]</b></span> in this data from **Quechua**
+- write down **all** of the environments in which each sound occurs and see if there is any **pattern**?
+- does the pattern suggest the sounds are in **contrastive** or **complementary** distribution?
+- if they are in **complementary** distribution, write down the **rule**<br><br>
+
+.pull-left[
+.pull-left[
+1. [k<span style="color:orange"><b>u</b></span>sa] 'nice'<br><br>
+2. [q<span style="color:blue"><b>o</b></span>mer] 'green'<br><br>
+3. [tiŋk<span style="color:orange"><b>u</b></span>] 'meeting'<br><br>
+4. [p<span style="color:orange"><b>u</b></span>ka] 'red'<br><br>
+5. [q<span style="color:blue"><b>o</b></span>sa] 'husband'
+]
+.pull-right[
+<ol start="6">
+  <li>[p<span style="color:orange"><b>u</b></span>ŋk<span style="color:orange"><b>u</b></span>] 'door'</li> <br>
+  <li>[aʎq<span style="color:blue"><b>o</b></span>] 'dog'</li> <br>
+  <li>[s<span style="color:orange"><b>u</b></span>wa] 'thief'</li> <br>
+  <li>[q<span style="color:blue"><b>o</b></span>sq<span style="color:blue"><b>o</b></span>] 'Cusco'</li> <br>
+  <li>[q<span style="color:blue"><b>o</b></span>tʃa] 'lake'</li> <br>
+</ol>
+]
+<br>
+- <b>note</b>: [w] is not in IPA table, it is both bilabial and velar (co-articulation)
+]
+.pull-right[
+<table style="width:70%; border-collapse: collapse; margin:auto; font-size:24px;">
+  <tr>
+    <th style="border: 1px solid #555; padding:10px; text-align:center;"><span style="color:orange"><b>u</b></span></th>
+    <th style="border: 1px solid #555; padding:10px; text-align:center;"><span style="color:blue"><b>o</b></span></th>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #555; padding:20px; text-align:center; vertical-align:top;">
+      k_s<br>
+      <span style="color:white">k_#</span><br>
+      <span style="color:white">p_k</span><br>
+      <span style="color:white">p_ŋ</span><br>
+      <span style="color:white">k_#</span><br>
+      <span style="color:white">s_w</span><br>
+    </td>
+    <td style="border: 1px solid #555; padding:20px; text-align:center; vertical-align:top;">
+      q_m<br>
+      <span style="color:white">q_s</span><br>
+      <span style="color:white">q_#</span><br>
+      <span style="color:white">q_s</span><br>
+      <span style="color:white">q_#</span><br>
+      <span style="color:white">q_tʃ</span><br>
+    </td>
+  </tr>
+</table>
+]
+
+---
+## **Exercise III: Quechua**
+<br>
+- examine the sounds <span style="color:orange"><b>[u]</b></span> and <span style="color:blue"><b>[o]</b></span> in this data from **Quechua**
+- write down **all** of the environments in which each sound occurs and see if there is any **pattern**?
+- does the pattern suggest the sounds are in **contrastive** or **complementary** distribution?
+- if they are in **complementary** distribution, write down the **rule**<br><br>
+
+.pull-left[
+.pull-left[
+1. [k<span style="color:orange"><b>u</b></span>sa] 'nice'<br><br>
+2. [q<span style="color:blue"><b>o</b></span>mer] 'green'<br><br>
+3. [tiŋk<span style="color:orange"><b>u</b></span>] 'meeting'<br><br>
+4. [p<span style="color:orange"><b>u</b></span>ka] 'red'<br><br>
+5. [q<span style="color:blue"><b>o</b></span>sa] 'husband'
+]
+.pull-right[
+<ol start="6">
+  <li>[p<span style="color:orange"><b>u</b></span>ŋk<span style="color:orange"><b>u</b></span>] 'door'</li> <br>
+  <li>[aʎq<span style="color:blue"><b>o</b></span>] 'dog'</li> <br>
+  <li>[s<span style="color:orange"><b>u</b></span>wa] 'thief'</li> <br>
+  <li>[q<span style="color:blue"><b>o</b></span>sq<span style="color:blue"><b>o</b></span>] 'Cusco'</li> <br>
+  <li>[q<span style="color:blue"><b>o</b></span>tʃa] 'lake'</li> <br>
+</ol>
+]
+<br>
+- <b>note</b>: [w] is not in IPA table, it is both bilabial and velar (co-articulation)
+]
+.pull-right[
+<table style="width:70%; border-collapse: collapse; margin:auto; font-size:24px;">
+  <tr>
+    <th style="border: 1px solid #555; padding:10px; text-align:center;"><span style="color:orange"><b>u</b></span></th>
+    <th style="border: 1px solid #555; padding:10px; text-align:center;"><span style="color:blue"><b>o</b></span></th>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #555; padding:20px; text-align:center; vertical-align:top;">
+      k_s<br>
+      k_#<br>
+      p_k<br>
+      p_ŋ<br>
+      k_#<br>
+      s_w<br>
+    </td>
+    <td style="border: 1px solid #555; padding:20px; text-align:center; vertical-align:top;">
+      q_m<br>
+      q_s<br>
+      q_#<br>
+      q_s<br>
+      q_#<br>
+      q_tʃ<br>
+    </td>
+  </tr>
+</table>
+]
+
+
+
+---
+class: center, middle
+**Assignment VIII** (the last) will be published today (**Nov 23rd**)<br> and is due next Friday (**Dec 2nd**)<br><br>
+There is no class this Wednesday (**Nov 25th**), it is supposed to be a **Friday** according to Rutgers Calendar <br><br>
+<span style="color:green"><b>continue reading</b></span> - **Phonology**: The Function and Patterning of Sounds<br>
+in O'Grady et al.'s *Contemporary Linguistics: An Introduction*<br><br>
+<img src="../pic/1123/fine.jpg" width="55%">
+<br><br>
+Slides created via the R package [**xaringan**](https://github.com/yihui/xaringan).
+

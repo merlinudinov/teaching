@@ -1,0 +1,1730 @@
+---
+title: "**Phonology I**"
+author: "Merlin Balkhash"
+institute: "Department of Linguistics, Rutgers University"
+date: "2026/11/18 (updated: `r Sys.Date()`)"
+output:
+  xaringan::moon_reader:
+    css: ["rutgers", "rutgers-fonts"]
+    lib_dir: libs
+    includes:
+      after_body: [nav.html, header.html]
+    nature:
+      ratio: "16:9"
+      highlightStyle: github
+      highlightLines: true
+      countIncrementalSlides: false
+      
+---
+class: center, middle
+## Please pick up your **name card** from the front
+<br><br>
+## **office hours**: Mondays, 2:00-3:00 pm<br>
+## Basement, Room 003, **Linguistics Building**
+      
+---
+## **Categories to Differentiate Consonants**
+<br>
+<div style="text-align:center;">
+<img src="../pic/1118/ipacons.png" width="70%">
+</div>
+<br>
+
+<span style="color:deeppink"><b>columns</b></span> - <span style="font-variant: small-caps; color:green">place</span> - where the obstruction of airflow in the vocal tract is<br><br>
+<span style="color:deeppink"><b>row</b></span> - <span style="font-variant: small-caps; color:green">manner</span> - what type of obstruction of airflow occurs<br><br>
+in a <span style="color:deeppink"><b>single cell</b></span> - <span style="font-variant: small-caps; color:green">voicing</span> - whether the vocal cords vibrate or not (the right is <i>voiced</i>)<br><br>
+
+
+---
+## **Categories to Differentiate Vowels**
+<br>
+<div style="text-align:center;">
+<img src="../pic/1118/ipavowel4.png" width="35%">
+</div>
+<br>
+<b>in terms of the</b> tongue position<br><br>
+<span style="color:deeppink"><b>horizontally</b></span> - <span style="font-variant: small-caps; color:green">height</span> - the **height** of the tongue in the oral cavity<br><br>
+<span style="color:deeppink"><b>vertically</b></span> - <span style="font-variant: small-caps; color:green">backness</span> - the **backness** of the tongue in the oral cavityoccurs<br><br>
+in a <span style="color:deeppink"><b>pair</b></span> - <span style="font-variant: small-caps; color:green">roundedness</span> - whether the lips are **rounded** (the right is <i>voiced</i>)<br><br>
+
+---
+class: center, middle
+# **ˈfaɪnəl ɪɡˈzæm ɪz ˈkʌmɪŋ sun**<br>
+# <b><span style="color:white">final exam is coming soon</span></b><br><br>
+# **bʌt aɪ sərˈvaɪvəd fəˈnɛtɪks klas**<br>
+# <b><span style="color:white">but I survivedphonetics class</span></b>
+
+---
+class: center, middle
+# **ˈfaɪnəl ɪɡˈzæm ɪz ˈkʌmɪŋ sun**<br>
+# <b><span style="color:green">final exam is coming soon</span></b><br><br>
+# **bʌt aɪ sərˈvaɪvəd fəˈnɛtɪks klas**<br>
+# <b><span style="color:green">but I survived phonetics class</span></b>
+
+---
+## **Great Vowel Shift (GVS)**
+<br>
+- significant phonological change in English that occurred over several centuries
+- roughly between the **15th** century and the **18th** century<br><br>
+- this **shift** had a profound impact on the pronunciation of vowels in English
+- leading to many of the differences in pronunciation between **Middle English** and **Modern English**<br><br>
+- <b>long vowels</b> were <span style="color:green"><b>raised</b></span> or became <span style="color:blue"><b>diphthongs</b></span><br><br><br>
+<img src="../pic/1118/gvs.png" width="100%">
+
+---
+## **Warm-up for Phonology**
+<br>
+.pull-left[
+list the consonants that **share** the given phonetic properties<br><br>
+<div style="text-align:center">
+f, s, h, kʰ, ŋ, bʰ, p, m, dʒ, θ, r, j, d, ʔ
+</div><br><br>
+.pull-left[
+- <span style="color:#CC0033">aspirated:</span><br><br>
+- <span style="color:green">fricative:</span><br><br>
+- <span style="color:blue">velar:</span><br><br>
+- <span style="color:deeppink">voiced:</span><br><br>
+- <span style="color:orange">oral:</span>
+]
+]
+.pull-right[
+<img src="../pic/1118/english.jpg" width="100%">
+]
+
+---
+## **Warm-up for Phonology**
+<br>
+.pull-left[
+list the consonants that **share** the given phonetic properties<br><br>
+<div style="text-align:center">
+f, s, h, kʰ, ŋ, bʰ, p, m, dʒ, θ, r, j, d, ʔ
+</div><br><br>
+.pull-left[
+- <span style="color:#CC0033">aspirated:</span><br><br>
+- <span style="color:green">fricative:</span><br><br>
+- <span style="color:blue">velar:</span><br><br>
+- <span style="color:deeppink">voiced:</span><br><br>
+- <span style="color:orange">oral:</span>
+]
+.pull-right[
+{kʰ, bʰ}<br><br>
+{f, s, h, (dʒ), θ}<br><br>
+{kʰ, ŋ}<br><br>
+{ŋ, bʰ, m, dʒ, r, j, d}<br><br>
+{f, s, h, kʰ, bʰ, p, dʒ, θ, r, j, d, ʔ}
+]
+]
+.pull-right[
+<img src="../pic/1118/english.jpg" width="100%">
+]
+
+---
+## **Why Do We Look For the Shared Property?**
+### **English Plural Morpheme < s >**
+<br>
+.pull-left[
+.pull-left[
+- <span style="color:blue">ages</span><br><br>
+- <span style="color:blue">ashes</span><br><br>
+- <span style="color:green">beds</span><br><br>
+- <span style="color:deeppink">bees</span><br><br>
+- <span style="color:deeppink">boys</span><br><br>
+- <span style="color:#cc0033">cakes</span><br><br>
+- <span style="color:#cc0033">caps</span>
+]
+.pull-right[
+- <span style="color:#cc0033">cats</span><br><br>
+- <span style="color:green">dogs</span><br><br>
+- <span style="color:blue">faces</span><br><br>
+- <span style="color:green">mobs</span><br><br>
+- <span style="color:blue">phrases</span><br><br>
+- <span style="color:deeppink">pies</span><br><br>
+- <span style="color:#cc0033">taps</span>
+]
+]
+
+--
+.pull-right[
+.pull-left[
+cap-<span style="color:#cc0033"><b>[s]</b></span>, cat-<span style="color:#cc0033"><b>[s]</b></span>,<br>cake-<span style="color:#cc0033"><b>[s]</b></span>, tap-<span style="color:#cc0033"><b>[s]</b></span><br><br>
+mob-<span style="color:green"><b>[z]</b></span>, bed-<span style="color:green"><b>[z]</b></span>,<br>dog-<span style="color:green"><b>[z]</b></span><br><br>
+phrase-<span style="color:blue"><b>[ɪz]</b></span>, age-<span style="color:blue"><b>[ɪz]</b></span>, face-<span style="color:blue"><b>[ɪz]</b></span>, ash-<span style="color:blue"><b>[ɪz]</b></span><br><br>
+bee-<span style="color:deeppink"><b>[z]</b></span>, pie-<span style="color:deeppink"><b>[z]</b></span>,<br>boy-<span style="color:deeppink"><b>[z]</b></span>
+]
+.pull-right[
+<br>
+voiceless stops<br><br><br>
+voiced stops<br><br><br>
+some fricatives<br><br><br>
+vowels
+]
+]<br><br>
+
+--
+- each group constitutes a **natural class** to categorise or classify (class perspective)
+- each natural class **realises** the plural morpheme diﬀerently
+
+---
+## **English Plural Morpheme < s >**
+<br>
+<div style="text-align:center">
+<h3><b>what if we are <span style="color:#CC0033">pluralising</span> following two words</b></h3><br>
+</div>
+.pull-left[
+<div style="text-align:center">
+<h3><b><span style="color:green">< wug</span><span style="color:#CC0033">-s ></span></b></h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<h3><b><span style="color:blue">< bnick</span><span style="color:#CC0033">-s ></span></b></h3>
+</div>
+]<br><br>
+
+<ul>
+<li>how do we know the <b><span style="color:#CC0033">pronunciations</span></b> of <span style="color:green">< wugs ></span> and <span style="color:blue">< bnicks ></span>?</li><br>
+<li>they are not real English words, but you know:</li>
+</ul><br>
+
+--
+.pull-left[
+<div style="text-align:center">
+<h3><b><span style="color:green">[ wʊɡ</span><span style="color:#CC0033">-z ]</span></b></h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<h3><b><span style="color:blue">[ bnɪk</span><span style="color:#CC0033">-s ]</span></b></h3>
+</div>
+]<br><br>
+- why is this so?
+
+---
+## **English Plural Morpheme < s >**
+<br><br>
+.pull-left[
+<img src="../pic/1118/talk.png" width="100%">
+]
+.pull-right[
+- there is something **implicit** at work<br><br>
+- in this case, it is a **phonological rule** of English<br><br>
+
+.pull-left[
+<b><span style="color:white">generalisation</span></b><br><br>
+<div style="text-align:center">
+<h3><b><span style="color:#CC0033">[ z ]</span></b></h3>
+after <b><span style="color:green">< wug ></span></b><br><br>
+
+<h3><b><span style="color:#CC0033">[ s ]</span></b></h3>
+after <b><span style="color:green">< blick ></span></b>
+</div>
+]
+]
+
+---
+## **English Plural Morpheme < s >**
+<br><br>
+.pull-left[
+<img src="../pic/1118/talk.png" width="100%">
+]
+.pull-right[
+- there is something **implicit** at work<br><br>
+- in this case, it is a **phonological rule** of English<br><br>
+
+.pull-left[
+<b><span style="color:white">generalisation</span></b><br><br>
+<div style="text-align:center">
+<h3><b><span style="color:#CC0033">[ z ]</span></b></h3>
+after <b><span style="color:green">< wug ></span></b><br><br>
+
+<h3><b><span style="color:#CC0033">[ s ]</span></b></h3>
+after <b><span style="color:green">< blick ></span></b>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<b><span style="color:blue">generalisation</span></b><br><br>
+</div>
+<div style="text-align:center">
+<h3><b><span style="color:#CC0033">[ z ]</span></b></h3>
+after <b><span style="color:deeppink">voiced</span></b><br><br>
+
+<h3><b><span style="color:#CC0033">[ s ]</span></b></h3>
+after <b><span style="color:deeppink">voiceless</span></b>
+</div>
+]
+]
+
+---
+<div style="text-align:center">
+<img src="../pic/1118/wug.jpg" width="63%">
+</div>
+
+
+---
+## **Phonetics vs. Phonology**
+<br>
+.pull-left[
+- **phonetics** studies the <span style="color:green"><b>physical realisations</b></span> of speech sounds<br><br>
+  - some are pronounced as a <span style="color:blue">voiceless alveolar fricative</span> [s]
+  - some are pronounced as a <span style="color:blue">voiced alveolar fricative</span> [z]<br><br>
+- **phonology** studies the <span style="color:green"><b>patterns</b></span> of these sounds and how these sounds are <span style="color:green"><b>stored in our mind</b></span><br><br>
+  - the plural morpheme is <span style="color:deeppink">realised as [s]</span> after **voiceless** sounds
+  - the plural morpheme is <span style="color:deeppink">realised as [z]</span> after **voiced** sounds
+]
+.pull-right[
+- **phonology** studies, among other things:<br><br>
+  - how we organise sounds in our **mental grammar** (phonemes and allophones)<br><br>
+  - <span style="color:green"><b>rules</b></span> for how sounds change in particular <span style="color:deeppink"><b>contexts</b></span><br><br>
+  - <span style="color:blue"><b>rules</b></span> for how sounds change over time and in borrowings from other languages<br><br>
+  - <span style="color:#cc0033"><b>rules</b></span> for how we to combine sounds to form words (**phonotactics**)
+]
+  
+---
+## **Phonotactics**
+<br>
+.pull-left[
+.pull-right[
+<b>group 1</b><br><br>
+**< blink >**<br><br>
+< bnink ><br><br>
+< lbink ><br><br>
+]
+]
+.pull-right[
+.pull-left[
+<b>group 2</b><br><br>
+< stling ><br><br>
+< tsring ><br><br>
+**< string >**<br><br>
+]
+]<br>
+<ul>
+<li>how do we know that certain sequence of sounds are <span style="color:#cc0033"><b>possible</b></span> in English?</li>
+<li><span style="color:#cc0033"><b>phonotactics</b></span>: rules that state which sound sequences are possible in a language and which are not</li>
+</ul><br>
+<div style="text-align:center">
+<img src="../pic/1118/compare.png" width="60%">
+</div>
+
+---
+## **"Common" Sounds**
+<br>
+.pull-left[<br><br><img src="../pic/1118/dog.png" width="90%">]
+.pull-right[
+different languages **contrast** different sounds, but, there are some **common trends**
+<br><br>
+<div style="text-align:center">
+<table style="width:70%; border-collapse: collapse; margin:auto; font-size:20px;">
+  <tr>
+    <th style="border: 1px solid #555; padding:10px; text-align:center;"><span style="color:blue"><b>more common</b></span></th>
+    <th style="border: 1px solid #555; padding:10px; text-align:center;"><span style="color:green"><b>less common</b></span></th>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #555; padding:20px; text-align:center; vertical-align:top;">
+      [a]<br>
+      [k] *or* [s]<br>
+      [t]<br>
+      [p, t, k]<br>
+      [d] *or* [z]<br>
+      [k]<br>
+    </td>
+    <td style="border: 1px solid #555; padding:20px; text-align:center; vertical-align:top;">
+      [ǎ] (nasalised)<br>
+      [x]<br>
+      [s]<br>
+      [b, d, g]<br>
+      [ð]<br>
+      [q]<br>
+    </td>
+  </tr>
+</table>
+</div>
+<br>
+if a language has the sounds on the <span style="color:green"><b>right</b></span> of each row, then it will also have the corresponding sound on the <span style="color:blue"><b>left</b></span>
+]
+
+---
+class:middle, center
+<div style="
+  background:#CC0033;
+  color:white;
+  font-size:48px;
+  font-weight:600;
+  padding:40px 0;
+  width:100%;
+  margin:200px auto;
+  text-align:center;
+">
+Contrastive and Minimal Pairs
+</div>
+
+---
+## **A Simple Card Game**
+<br>
+<img src="../pic/1118/cardgame/cardgame1.png" width="100%">
+
+---
+## **A Simple Card Game**
+<br>
+find the cards that have <img src="../pic/1118/cardgame/square.png" width="2%"> (**square**) and <img src="../pic/1118/cardgame/star.png" width="2.75%"> (**star**) in the exactly the **same context**<br><br>
+<div style="text-align:center">
+<img src="../pic/1118/cardgame/cardgame2.png" width="90%">
+</div>
+
+---
+## **A Simple Card Game**
+<br>
+find the cards that have <img src="../pic/1118/cardgame/square.png" width="2%"> (**square**) and <img src="../pic/1118/cardgame/star.png" width="2.75%"> (**star**) in the exactly the **same context**<br><br>
+<div style="text-align:center">
+<img src="../pic/1118/cardgame/cardgame3.png" width="90%">
+</div>
+---
+## **A Simple Card Game**
+<br>
+find the cards that have <img src="../pic/1118/cardgame/square.png" width="2%"> (**square**) and <img src="../pic/1118/cardgame/star.png" width="2.75%"> (**star**) in the exactly the **same context**<br><br>
+<div style="text-align:center">
+<img src="../pic/1118/cardgame/cardgame4.png" width="90%">
+</div>
+---
+## **A Simple Card Game**
+<br>
+find the cards that have <img src="../pic/1118/cardgame/moon.png" width="2%"> (**moon**) and <img src="../pic/1118/cardgame/star.png" width="2.75%"> (**star**) in the exactly the **same context**<br><br>
+<div style="text-align:center">
+<img src="../pic/1118/cardgame/cardgame5.png" width="90%">
+</div>
+---
+## **A Simple Card Game**
+<br>
+find the cards that have <img src="../pic/1118/cardgame/moon.png" width="2%"> (**moon**) and <img src="../pic/1118/cardgame/star.png" width="2.75%"> (**star**) in the exactly the **same context**<br><br>
+<div style="text-align:center">
+<img src="../pic/1118/cardgame/cardgame6.png" width="90%">
+</div>
+
+
+---
+## **How Do We Know They are Different**
+<br>
+.pull-left[
+<div style="text-align:center">
+<img src="../pic/1118/skeleton.png" width="80%"><br><br>
+<b>watch your bone!</b>
+</div><br><br>
+
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1118/watchtone.jpg" width="80%"><br><br>
+<b>watch your tone!</b>
+</div>
+]
+
+--
+
+.pull-left[
+<div style="text-align:center">
+<h3><b><span style="color:#CC0033">[ bown ]</span></b></h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<h3><b><span style="color:green">[ t<sup>h</sup>own ]</span></b></h3>
+</div>
+]<br>
+
+<div style="text-align:center">
+<h3><b><span style="color:blue">only one different <span style="color:orange">consonant</span> at the <span style="color:deeppink">same</span> position</span></b></h3>
+</div>
+
+---
+## **How Do We Know They are Different**
+<br><br>
+.pull-left[
+<img src="../pic/1118/th.jpg" width="80%">
+]
+.pull-right[
+.pull-left[
+< heed ><br><br>
+< hid ><br><br>
+< head ><br><br>
+< had ><br><br>
+< hood ><br><br>
+< hide ><br><br>
+< who’d >
+]
+.pull-right[
+[ h**i**d ]<br><br>
+[ h**ɪ**d ]<br><br>
+[ h**ɛ**d ]<br><br>
+[ h**æ**d ]<br><br>
+[ h**ʊ**d ]<br><br>
+[ h**aj**d ]<br><br>
+[ h**u**d ]
+]
+]<br><br>
+
+--
+
+<div style="text-align:center">
+<h3><b><span style="color:blue">only one different <span style="color:green">vowel</span> at the <span style="color:deeppink">same</span> position</span></b></h3>
+</div>
+
+---
+## **Phones**
+<br>
+.pull-left[
+- an individual speech sound is called a **phone** (not📱!)<br><br>
+- we are talking about physical realisations of speech sounds<br><br>
+- how many **phones** are there in **< tone >**?<br><br>
+  - **[tʰown]**: <span style="color:green">[tʰ]</span> <span style="color:blue">[o]</span> <span style="color:deeppink">[w]</span> <span style="color:orange">[n]</span><br><br>
+
+<table style="text-align:center; padding:10px">
+  <tr>
+    <td style="width:20%"><span style="color:green">[tʰ]<br><br></span></td>
+    <td style="width:70%; text-align:left">aspirated voiceless alveolar stop<br><br></td>
+  <tr>
+  <tr>
+    <td><span style="color:blue">[o]</span><br><br></td>
+    <td style="text-align:left">mid back rounded vowel<br><br></td>
+  <tr>
+  <tr>
+    <td><span style="color:deeppink">[w]</span><br><br></td>
+    <td style="text-align:left">high back rounded vowel<br><br></td>
+  <tr>
+  <tr>
+    <td><span style="color:orange">[n]</span></td>
+    <td style="text-align:left">alveolar nasal</td>
+  <tr>
+</table>
+]
+.pull-right[
+<br><br>
+<img src="../pic/1118/toad.jpg" width="100%">
+]
+
+---
+## **Minimal Pairs**
+<br>
+- two words form a **minimal pair** if they <span style="color:deeppink"><b>differ in only and exactly one phone</b></span> at the <span style="color:blue"><b>same</b></span> position<br>
+.pull-left[
+<div style="text-align:center">
+<h3><b><span style="color:#CC0033">[ bown ]</span></b></h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<h3><b><span style="color:green">[ t<sup>h</sup>own ]</span></b></h3>
+</div>
+]<br><br>
+
+- what other phones can turn <span style="color:deeppink"><b>[ _own ]</b></span> into a legit English word?<br><br>
+
+--
+.pull-left[
+.pull-left[
+<div style="text-align:center">
+<span style="color:#868581"><b>[<span style="color:blue">kʰ</span>own]</b></span><br><br>
+<span style="color:#868581"><b>[<span style="color:blue">m</span>own]</b></span><br><br>
+<span style="color:#868581"><b>[<span style="color:blue">f</span>own]</b></span>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<i>cone</i><br><br>
+<i>moan</i><br><br>
+<i>phone</i><br><br>
+</div>
+]
+]
+.pull-right[
+.pull-left[
+<div style="text-align:center">
+<span style="color:#868581"><b>[<span style="color:blue">l</span>own]</b></span><br><br>
+<span style="color:#868581"><b>[<span style="color:blue">pʰ</span>own]</b></span><br><br>
+<span style="color:#868581"><b>[<span style="color:blue">h</span>own]</b></span>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<i>loan</i><br><br>
+<i>pone</i><br><br>
+<i>hone</i><br><br>
+</div>
+]
+]<br>
+
+- any two of them form a **minimal pair**
+
+- can you think of other minimal pairs for <span style="color:#cc0033"><b>[tʰ]</b></span> and <span style="color:green"><b>[b]</b></span>? can you think of other minimal pairs?
+  - < tin > [<span style="color:#cc0033"><b>tʰ</b></span>ɪn] / < bin > [<span style="color:green"><b>b</b></span>ɪn]?
+  - < tomb > [<span style="color:#cc0033"><b>tʰ</b></span>um] / < bomb > [ <span style="color:green"><b>b</b></span>ɑm ]?
+  
+  
+---
+## **Near-Minimal Pairs**
+<br>
+- one more **note**: near-minimal pairs are pairs of words that differ not only in the **crucial position**<br>
+
+.pull-left[
+<div style="text-align:center">
+<h3><b><span style="color:#CC0033">[ <span style="color:blue">b</span>æt ]</span></b></h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<h3><b><span style="color:green">[ <span style="color:blue">m</span>æd ]</span></b></h3>
+</div>
+]<br><br>
+
+<ul>
+<ul>
+<li><span style="color:#CC0033"><b>[b]</b></span> shows up at <u>the beginning of a word</u>, and <u>before [æ]</u></li>
+<li><span style="color:green"><b>[m]</b></span> shows up at <u>the beginning of a word</u>, and <u>before [æ]</u></li>
+</ul>
+</ul>
+
+.pull-left[
+<div style="text-align:center">
+<h3><b><span style="color:#CC0033">[ bæ<span style="color:blue">t</span> ]</span></b></h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<h3><b><span style="color:green">[ mæ<span style="color:blue">d</span> ]</span></b></h3>
+</div>
+]<br><br>
+
+<ul>
+<ul>
+<li><span style="color:#CC0033"><b>[t]</b></span> shows up at <u>the end of a word</u>, and <u>after [æ]</u></li>
+<li><span style="color:green"><b>[d]</b></span> shows up at <u>the end of a word</u>, and <u>after [æ]</u></li>
+</ul>
+</ul><br>
+
+- another example: < <i>pleasure</i> > / < <i>pressure</i> >
+.pull-left[
+<div style="text-align:center">
+<h3><b><span style="color:#CC0033">[p<sup>h</sup>lɛʒr̩ ]</span></b></h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<h3><b><span style="color:green">[p<sup>h</sup>ɹɛʃr̩ ]</span></b></h3>
+</div>
+]<br>
+
+- what phones do they show the **contrast** of?
+  
+---
+class:middle, center
+<div style="
+  background:#CC0033;
+  color:white;
+  font-size:48px;
+  font-weight:600;
+  padding:40px 0;
+  width:100%;
+  margin:200px auto;
+  text-align:center;
+">
+Phonological Distribution
+</div>
+---
+## **Phonological Contexts**
+<br>
+**minimal pairs** can be found by identifying **phonological contexts** of diﬀerent phones<br>
+<div style="text-align:center"><br>
+
+<h3><b>
+[one preceding segment] __ [one following segment]
+</b></h3>
+(if there’s no preceding/following segment, use <b><span style="color:#CC0033">#</span></b> as a placeholder)
+</div><br>
+
+.pull-left[
+<div style="text-align:center">
+<h3><b><span style="color:#CC0033">[<span style="color:grey">#</span>p<sup>h</sup><span style="color:black">l</span>ɛ<span style="color:blue">ʒ</span>r̩<span style="color:grey">#</span>]</span></b></h3>
+<i>pleasure</i>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<h3><b><span style="color:green">[<span style="color:grey">#</span>p<sup>h</sup><span style="color:black">ɹ</span>ɛ<span style="color:blue">ʃ</span>r̩<span style="color:grey">#</span>]</span></b></h3>
+<i>pressure</i>
+</div>
+]<br><br>
+
+.pull-left[
+<div style="text-align:center">
+the <u>context</u> of <span style="color:blue"><b>[ʒ]</b></span>: [ɛ_r̩ ] <br><br>
+the <u>context</u> of <span style="color:blue"><b>[ʃ]</b></span>: [ɛ_r̩ ]
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+the <u>context</u> of <span style="color:green"><b>[l]</b></span>: [p<sup>h</sup>\_ɛ] <br><br>
+the <u>context</u> of <span style="color:green"><b>[ɹ]</b></span>: [p<sup>h</sup>\_ɛ]
+</div>
+]<br><br><br>
+
+in a (near-)minimal pair, the phones in contrast have the same **phonological context**
+
+---
+## **Contrastive Distribution**
+<br>
+- a language’s phonology **contrasts** two phones
+  - if a (near-)minimal pair **differing only in those two phones** can be found
+  - [tʰ] and [b] or [b] and [m] are **contrastive**, or in <span style="color:green"><b>contrastive distribution</b></span><br><br>
+- <span style="color:deeppink"><b>metaphorically:</b></span><br>
+
+.pull-left[
+<div style="text-align:center">
+a superhero possessing advanced<br>
+technology he creates and uses<br><br>
+<img src="../pic/1118/batman.png" width="80%">
+<h3>Batman</h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+a superhero possessing non-human/superhuman<br>
+biology or even magic<br><br>
+<img src="../pic/1118/superman.png" width="80%">
+<h3>Superman</h3>
+</div>
+]
+
+---
+## **Exercise 1: English [b], [p] and [pʰ]**
+<br>
+list the **contexts** for <b><span style="color:deeppink">[b]</span></b>, <b><span style="color:blue">[p]</span></b>, and <b><span style="color:green">[p<sup>h</sup>]</span></b> in the following format:<br>
+<div style="text-align:center">
+<b>[one preceding segment] __ [one following segment]</b>
+</div><br>
+- look for a minimal pair for <b><span style="color:deeppink">[b]</span></b> and <b><span style="color:blue">[p]</span></b>
+- look for a minimal pair for <b><span style="color:deeppink">[b]</span></b> and <b><span style="color:green">[p<sup>h</sup>]</span></b>
+- look for a minimal pair for <b><span style="color:blue">[p]</span></b> and <b><span style="color:green">[p<sup>h</sup>]</span></b>
+<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[b]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[p]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:green">[p<sup>h</sup>]</span></b></td>
+  </tr>
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ɪt]</td>
+    <td>bit</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">#_ɪ</span></td>
+    <td>[s<b><span style="color:blue">p</span></b>ɪt]</td>
+    <td>spit</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">s_ɪ</span></td>
+    <td>[<b><span style="color:green">p<sup>h</sup></span></b>ɪt]</td>
+    <td>pit</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">#_ɪ</span></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>i]</td>
+    <td>bee</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">#_i</span></td>
+    <td>[s<b><span style="color:blue">p</span></b>id]</td>
+    <td>speed</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">s_i</span></td>
+    <td>[<b><span style="color:green">p<sup>h</sup></span></b>i]</td>
+    <td>pea</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">#_i</span></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[dɪ<b><span style="color:deeppink">b</span></b>]</td>
+    <td>dib</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">ɪ_#</span></td>
+    <td>[dɪ<b><span style="color:blue">p</span></b>]</td>
+    <td>dip</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">ɪ_#</span></td>
+    <td>[<b><span style="color:green">p<sup>h</sup></span></b>ændə]</td>
+    <td>panda</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">#_æ</span></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[leɪ<b><span style="color:deeppink">b</span></b>əl]</td>
+    <td>label</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">ɪ_ə</span></td>
+    <td>[meɪ<b><span style="color:blue">p</span></b>əl]</td>
+    <td>maple</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">ɪ_ə</span></td>
+    <td>[<b><span style="color:green">p<sup>h</sup></span></b>jʊə]</td>
+    <td>pure</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">#_j</span></td>
+  </tr>
+								
+</table>
+
+
+---
+## **Exercise 1: English [b], [p] and [pʰ]**
+<br>
+list the **contexts** for <b><span style="color:deeppink">[b]</span></b>, <b><span style="color:blue">[p]</span></b>, and <b><span style="color:green">[p<sup>h</sup>]</span></b> in the following format:<br>
+<div style="text-align:center">
+<b>[one preceding segment] __ [one following segment]</b>
+</div><br>
+- look for a minimal pair for <b><span style="color:deeppink">[b]</span></b> and <b><span style="color:blue">[p]</span></b>
+- look for a minimal pair for <b><span style="color:deeppink">[b]</span></b> and <b><span style="color:green">[p<sup>h</sup>]</span></b>
+- look for a minimal pair for <b><span style="color:blue">[p]</span></b> and <b><span style="color:green">[p<sup>h</sup>]</span></b>
+<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[b]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[p]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:green">[p<sup>h</sup>]</span></b></td>
+  </tr>
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ɪt]</td>
+    <td>bit</td>
+    <td style="background:#f5f3d5">#_ɪ</td>
+    <td>[s<b><span style="color:blue">p</span></b>ɪt]</td>
+    <td>spit</td>
+    <td style="background:#f5f3d5">s_ɪ</td>
+    <td>[<b><span style="color:green">p<sup>h</sup></span></b>ɪt]</td>
+    <td>pit</td>
+    <td style="background:#f5f3d5">#_ɪ</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>i]</td>
+    <td>bee</td>
+    <td style="background:#f5f3d5">#_i</td>
+    <td>[s<b><span style="color:blue">p</span></b>id]</td>
+    <td>speed</td>
+    <td style="background:#f5f3d5">s_i</td>
+    <td>[<b><span style="color:green">p<sup>h</sup></span></b>i]</td>
+    <td>pea</td>
+    <td style="background:#f5f3d5">#_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[dɪ<b><span style="color:deeppink">b</span></b>]</td>
+    <td>dib</td>
+    <td style="background:#f5f3d5">ɪ_#</td>
+    <td>[dɪ<b><span style="color:blue">p</span></b>]</td>
+    <td>dip</td>
+    <td style="background:#f5f3d5">ɪ_#</td>
+    <td>[<b><span style="color:green">p<sup>h</sup></span></b>ændə]</td>
+    <td>panda</td>
+    <td style="background:#f5f3d5">#_æ</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[leɪ<b><span style="color:deeppink">b</span></b>əl]</td>
+    <td>label</td>
+    <td style="background:#f5f3d5">ɪ_ə</td>
+    <td>[meɪ<b><span style="color:blue">p</span></b>əl]</td>
+    <td>maple</td>
+    <td style="background:#f5f3d5">ɪ_ə</td>
+    <td>[<b><span style="color:green">p<sup>h</sup></span></b>jʊə]</td>
+    <td>pure</td>
+    <td style="background:#f5f3d5">#_j</td>
+  </tr>
+								
+</table>
+
+---
+## **Exercise 1: English [b], [p] and [pʰ]**
+<br>
+list the **contexts** for <b><span style="color:deeppink">[b]</span></b>, <b><span style="color:blue">[p]</span></b>, and <b><span style="color:green">[p<sup>h</sup>]</span></b> in the following format:<br>
+<div style="text-align:center">
+<b>[one preceding segment] __ [one following segment]</b>
+</div><br>
+<ul>
+<li>look for a minimal pair for <b><span style="color:deeppink">[b]</span></b> and <b><span style="color:blue">[p]</span></b></li>
+<ul>
+<li>[dɪb] and [dɪp] (minimal pair)</li>
+<li>[leɪbəl] and [meɪpəl] (near-minimal pair)</li>
+</ul>
+</ul><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[b]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[p]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:green">[p<sup>h</sup>]</span></b></td>
+  </tr>
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ɪt]</td>
+    <td>bit</td>
+    <td style="background:#f5f3d5">#_ɪ</td>
+    <td>[s<b><span style="color:blue">p</span></b>ɪt]</td>
+    <td>spit</td>
+    <td style="background:#f5f3d5">s_ɪ</td>
+    <td>[<b><span style="color:green">p<sup>h</sup></span></b>ɪt]</td>
+    <td>pit</td>
+    <td style="background:#f5f3d5">#_ɪ</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>i]</td>
+    <td>bee</td>
+    <td style="background:#f5f3d5">#_i</td>
+    <td>[s<b><span style="color:blue">p</span></b>id]</td>
+    <td>speed</td>
+    <td style="background:#f5f3d5">s_i</td>
+    <td>[<b><span style="color:green">p<sup>h</sup></span></b>i]</td>
+    <td>pea</td>
+    <td style="background:#f5f3d5">#_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[dɪ<b><span style="color:deeppink">b</span></b>]</td>
+    <td>dib</td>
+    <td style="background:pink">ɪ_#</td>
+    <td>[dɪ<b><span style="color:blue">p</span></b>]</td>
+    <td>dip</td>
+    <td style="background:pink">ɪ_#</td>
+    <td>[<b><span style="color:green">p<sup>h</sup></span></b>ændə]</td>
+    <td>panda</td>
+    <td style="background:#f5f3d5">#_æ</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[leɪ<b><span style="color:deeppink">b</span></b>əl]</td>
+    <td>label</td>
+    <td style="background:pink">ɪ_ə</td>
+    <td>[meɪ<b><span style="color:blue">p</span></b>əl]</td>
+    <td>maple</td>
+    <td style="background:pink">ɪ_ə</td>
+    <td>[<b><span style="color:green">p<sup>h</sup></span></b>jʊə]</td>
+    <td>pure</td>
+    <td style="background:#f5f3d5">#_j</td>
+  </tr>
+								
+</table>
+
+<div style="text-align:center">
+<h3><b><span style="color:#cc0033">contrastive</span><b></h3>
+</div>
+
+---
+## **Exercise 1: English [b], [p] and [pʰ]**
+<br>
+list the **contexts** for <b><span style="color:deeppink">[b]</span></b>, <b><span style="color:blue">[p]</span></b>, and <b><span style="color:green">[p<sup>h</sup>]</span></b> in the following format:<br>
+<div style="text-align:center">
+<b>[one preceding segment] __ [one following segment]</b>
+</div><br>
+<ul>
+<li>look for a minimal pair for <b><span style="color:deeppink">[b]</span></b> and <b><span style="color:green">[p<sup>h</sup>]</span></b></li>
+<ul>
+<li>[bɪt] and [pʰɪt]</li>
+<li>[bi] and [pʰi]</li>
+</ul>
+</ul><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[b]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[p]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:green">[p<sup>h</sup>]</span></b></td>
+  </tr>
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ɪt]</td>
+    <td>bit</td>
+    <td style="background:pink">#_ɪ</td>
+    <td>[s<b><span style="color:blue">p</span></b>ɪt]</td>
+    <td>spit</td>
+    <td style="background:#f5f3d5">s_ɪ</td>
+    <td>[<b><span style="color:green">p<sup>h</sup></span></b>ɪt]</td>
+    <td>pit</td>
+    <td style="background:pink">#_ɪ</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>i]</td>
+    <td>bee</td>
+    <td style="background:pink">#_i</td>
+    <td>[s<b><span style="color:blue">p</span></b>id]</td>
+    <td>speed</td>
+    <td style="background:#f5f3d5">s_i</td>
+    <td>[<b><span style="color:green">p<sup>h</sup></span></b>i]</td>
+    <td>pea</td>
+    <td style="background:pink">#_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[dɪ<b><span style="color:deeppink">b</span></b>]</td>
+    <td>dib</td>
+    <td style="background:#f5f3d5">ɪ_#</td>
+    <td>[dɪ<b><span style="color:blue">p</span></b>]</td>
+    <td>dip</td>
+    <td style="background:#f5f3d5">ɪ_#</td>
+    <td>[<b><span style="color:green">p<sup>h</sup></span></b>ændə]</td>
+    <td>panda</td>
+    <td style="background:#f5f3d5">#_æ</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[leɪ<b><span style="color:deeppink">b</span></b>əl]</td>
+    <td>label</td>
+    <td style="background:#f5f3d5">ɪ_ə</td>
+    <td>[meɪ<b><span style="color:blue">p</span></b>əl]</td>
+    <td>maple</td>
+    <td style="background:#f5f3d5">ɪ_ə</td>
+    <td>[<b><span style="color:green">p<sup>h</sup></span></b>jʊə]</td>
+    <td>pure</td>
+    <td style="background:#f5f3d5">#_j</td>
+  </tr>
+								
+</table>
+
+<div style="text-align:center">
+<h3><b><span style="color:#cc0033">contrastive</span><b></h3>
+</div>
+
+---
+## **Exercise 1: English [b], [p] and [pʰ]**
+<br>
+list the **contexts** for <b><span style="color:deeppink">[b]</span></b>, <b><span style="color:blue">[p]</span></b>, and <b><span style="color:green">[p<sup>h</sup>]</span></b> in the following format:<br>
+<div style="text-align:center">
+<b>[one preceding segment] __ [one following segment]</b>
+</div><br>
+<ul>
+<li>look for a minimal pair for <b><span style="color:blue">[p]</span></b> and <b><span style="color:green">[p<sup>h</sup>]</span></b></li>
+<ul>
+<li>there’s none</li>
+<li>NOT <b><span style="color:green">contrastive</span></b></li>
+</ul>
+</ul><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[b]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[p]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:green">[p<sup>h</sup>]</span></b></td>
+  </tr>
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ɪt]</td>
+    <td>bit</td>
+    <td style="background:#f5f3d5">#_ɪ</td>
+    <td>[s<b><span style="color:blue">p</span></b>ɪt]</td>
+    <td>spit</td>
+    <td style="background:#f5f3d5">s_ɪ</td>
+    <td>[<b><span style="color:green">p<sup>h</sup></span></b>ɪt]</td>
+    <td>pit</td>
+    <td style="background:#f5f3d5">#_ɪ</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>i]</td>
+    <td>bee</td>
+    <td style="background:#f5f3d5">#_i</td>
+    <td>[s<b><span style="color:blue">p</span></b>id]</td>
+    <td>speed</td>
+    <td style="background:#f5f3d5">s_i</td>
+    <td>[<b><span style="color:green">p<sup>h</sup></span></b>i]</td>
+    <td>pea</td>
+    <td style="background:#f5f3d5">#_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[dɪ<b><span style="color:deeppink">b</span></b>]</td>
+    <td>dib</td>
+    <td style="background:#f5f3d5">ɪ_#</td>
+    <td>[dɪ<b><span style="color:blue">p</span></b>]</td>
+    <td>dip</td>
+    <td style="background:#f5f3d5">ɪ_#</td>
+    <td>[<b><span style="color:green">p<sup>h</sup></span></b>ændə]</td>
+    <td>panda</td>
+    <td style="background:#f5f3d5">#_æ</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[leɪ<b><span style="color:deeppink">b</span></b>əl]</td>
+    <td>label</td>
+    <td style="background:#f5f3d5">ɪ_ə</td>
+    <td>[meɪ<b><span style="color:blue">p</span></b>əl]</td>
+    <td>maple</td>
+    <td style="background:#f5f3d5">ɪ_ə</td>
+    <td>[<b><span style="color:green">p<sup>h</sup></span></b>jʊə]</td>
+    <td>pure</td>
+    <td style="background:#f5f3d5">#_j</td>
+  </tr>
+								
+</table>
+
+<div style="text-align:center">
+<h3><b><span style="color:#cc0033">not contrastive</span><b></h3>
+</div>
+
+---
+## **Complementary Distribution**
+<br>
+- there is **NO** minimal pairs for <b><span style="color:blue">[p]</span></b> and <b><span style="color:green">[p<sup>h</sup>]</span></b> <br>
+  - so they are not **contrastive**, or in <b><span style="color:green">contrastive distribution</span></b> <br>
+  - instead, they are in **complementary distribution** in English<br><br>
+- <b><span style="color:deeppink">metaphorically:</span></b><br>
+
+<div style="text-align:center">
+same individual/physical existence
+</div>
+<br><br>
+
+.pull-left[
+<div style="text-align:center">
+<img src="../pic/1118/clark.png" width="80%"><br>
+<h3>Clark Kent</h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1118/superman.png" width="80%"><br>
+<h3>Superman</h3>
+</div>
+]
+
+---
+class: center, middle
+### phones in <span style="color:blue">contrastive</span> distribution: **phonemes**<br><br>
+### phones in <span style="color:green">complementary</span> distribution: **allophones**<br>
+### of the same phoneme<br><br><br>
+
+### **phonemes** and **allophones** are phonological concepts<br>
+### **phones** are phonetic concepts
+
+---
+## **Phonemic Analysis**
+<br>
+<div style="text-align:center; width: 50%; background:deeppink; padding:20px; color: white; margin: 0 auto">
+list the contexts for segments in questions<br>
+are there minimal pairs?
+</div>
+
+.pull-left[
+.pull-right[
+<div style="text-align:center; color:orange">
+⬇
+</div>
+<div style="text-align:center; width: 33%; background:blue; color: white; margin: 0 auto">
+yes
+</div>
+<div style="text-align:center; color:orange">
+⬇
+</div>
+]
+]
+.pull-right[
+.pull-left[
+<div style="text-align:center; color:orange">
+⬇
+</div>
+<div style="text-align:center; width: 33%; background:blue; color: white; margin: 0 auto">
+no<br>
+</div>
+<div style="text-align:center; color:orange">
+⬇
+</div>
+]
+]
+
+.pull-left[
+.pull-right[
+<div style="text-align:center; width: 100%; background:#CC0033; padding:20px; color: white; margin: 0 auto">
+contrastive distribution
+</div><br>
+
+<div style="text-align:center; width: 100%; background:#CC0033; padding:20px; color: white; margin: 0 auto">
+contrastive relation
+</div><br>
+
+<div style="text-align:center; width: 100%; background:#CC0033; padding:20px; color: white; margin: 0 auto">
+separate phonemes
+</div>
+]
+]
+
+.pull-right[
+.pull-left[
+<div style="text-align:center; width: 100%; background:green; padding:20px; color: white; margin: 0 auto">
+complementary distribution
+</div><br>
+
+<div style="text-align:center; width: 100%; background:green; padding:20px; color: white; margin: 0 auto">
+allophonic<br>
+relation
+</div><br>
+
+<div style="text-align:center; width: 100%; background:green; padding:20px; color: white; margin: 0 auto">
+allophones of the same phonemes
+</div>
+]
+]
+
+---
+## **Exercise 2: Hindi [b] and [bʱ]**
+<br>
+list the **contexts** for <b><span style="color:deeppink">[b]</span></b> and <b><span style="color:blue">[bʱ]</span></b> in the following format:<br>
+<div style="text-align:center">
+<b>[one preceding segment] __ [one following segment]</b>
+</div><br>
+
+- decide if they are in <b><span style="color:#cc0033">contrastive</span></b> or <b><span style="color:green">complementary</span></b> distribution<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[b]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[bʱ]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ara]</td>
+    <td>large</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">#_a</span></td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ir]</td>
+    <td>crowd</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">#_i</span></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ori]</td>
+    <td>sackcloth</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">#_o</span></td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ari]</td>
+    <td>heavy</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">#_a</span></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ina]</td>
+    <td>without</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">#_i</span></td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ɛd]</td>
+    <td>disagreement</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">#_ɛ</span></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[leɪ<b><span style="color:deeppink">b</span></b>ais]</td>
+    <td>22</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">#_a</span></td>
+    <td>[<b><span style="color:blue">bʱ</span></b>əs]</td>
+    <td>buffalo</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">#_ə</span></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[leɪ<b><span style="color:deeppink">b</span></b>ap]</td>
+    <td>father</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">#_a</span></td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ag]</td>
+    <td>part</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">#_a</span></td>
+  </tr>
+								
+</table>
+
+---
+## **Exercise 2: Hindi [b] and [bʱ]**
+<br>
+list the **contexts** for <b><span style="color:deeppink">[b]</span></b> and <b><span style="color:blue">[bʱ]</span></b> in the following format:<br>
+<div style="text-align:center">
+<b>[one preceding segment] __ [one following segment]</b>
+</div><br>
+
+- decide if they are in <b><span style="color:#cc0033">contrastive</span></b> or <b><span style="color:green">complementary</span></b> distribution<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[b]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[bʱ]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ara]</td>
+    <td>large</td>
+    <td style="background:#f5f3d5">#_a</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ir]</td>
+    <td>crowd</td>
+    <td style="background:#f5f3d5">#_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ori]</td>
+    <td>sackcloth</td>
+    <td style="background:#f5f3d5">#_o</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ari]</td>
+    <td>heavy</td>
+    <td style="background:#f5f3d5">#_a</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ina]</td>
+    <td>without</td>
+    <td style="background:#f5f3d5">#_i</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ɛd]</td>
+    <td>disagreement</td>
+    <td style="background:#f5f3d5">#_ɛ</td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[leɪ<b><span style="color:deeppink">b</span></b>ais]</td>
+    <td>22</td>
+    <td style="background:#f5f3d5">#_a</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>əs]</td>
+    <td>buffalo</td>
+    <td style="background:#f5f3d5">#_ə</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[leɪ<b><span style="color:deeppink">b</span></b>ap]</td>
+    <td>father</td>
+    <td style="background:#f5f3d5">#_a</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ag]</td>
+    <td>part</td>
+    <td style="background:#f5f3d5">#_a</td>
+  </tr>
+								
+</table>
+
+---
+## **Exercise 2: Hindi [b] and [bʱ]**
+<br>
+list the **contexts** for <b><span style="color:deeppink">[b]</span></b> and <b><span style="color:blue">[bʱ]</span></b> in the following format:<br>
+<div style="text-align:center">
+<b>[one preceding segment] __ [one following segment]</b>
+</div><br>
+
+- look for a minimal pair for <b><span style="color:deeppink">[b]</span></b> and <b><span style="color:blue">[bʱ]</span></b>, and there are many near-minimal pairs like [bap] and [bɦag]<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[b]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[bʱ]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ara]</td>
+    <td>large</td>
+    <td style="background:pink">#_a</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ir]</td>
+    <td>crowd</td>
+    <td style="background:#c2dbc1">#_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ori]</td>
+    <td>sackcloth</td>
+    <td style="background:#f5f3d5">#_o</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ari]</td>
+    <td>heavy</td>
+    <td style="background:pink">#_a</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ina]</td>
+    <td>without</td>
+    <td style="background:#c2dbc1">#_i</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ɛd]</td>
+    <td>disagreement</td>
+    <td style="background:#f5f3d5">#_ɛ</td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[leɪ<b><span style="color:deeppink">b</span></b>ais]</td>
+    <td>22</td>
+    <td style="background:pink">#_a</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>əs]</td>
+    <td>buffalo</td>
+    <td style="background:#f5f3d5">#_ə</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[leɪ<b><span style="color:deeppink">b</span></b>ap]</td>
+    <td>father</td>
+    <td style="background:pink">#_a</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ag]</td>
+    <td>part</td>
+    <td style="background:pink">#_a</td>
+  </tr>
+								
+</table>
+
+---
+## **Exercise 2: Hindi [b] and [bʱ]**
+<br>
+list the **contexts** for <b><span style="color:deeppink">[b]</span></b> and <b><span style="color:blue">[bʱ]</span></b> in the following format:<br>
+<div style="text-align:center">
+<b>[one preceding segment] __ [one following segment]</b>
+</div><br>
+<ul>
+<li>decide if they are in <b><span style="color:#cc0033">contrastive</span></b> or <b><span style="color:green">complementary</span></b> distribution</li>
+</ul><br>
+  
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[b]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[bʱ]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ara]</td>
+    <td>large</td>
+    <td style="background:pink">#_a</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ir]</td>
+    <td>crowd</td>
+    <td style="background:#c2dbc1">#_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ori]</td>
+    <td>sackcloth</td>
+    <td style="background:#f5f3d5">#_o</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ari]</td>
+    <td>heavy</td>
+    <td style="background:pink">#_a</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">b</span></b>ina]</td>
+    <td>without</td>
+    <td style="background:#c2dbc1">#_i</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ɛd]</td>
+    <td>disagreement</td>
+    <td style="background:#f5f3d5">#_ɛ</td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[leɪ<b><span style="color:deeppink">b</span></b>ais]</td>
+    <td>22</td>
+    <td style="background:pink">#_a</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>əs]</td>
+    <td>buffalo</td>
+    <td style="background:#f5f3d5">#_ə</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[leɪ<b><span style="color:deeppink">b</span></b>ap]</td>
+    <td>father</td>
+    <td style="background:pink">#_a</td>
+    <td>[<b><span style="color:blue">bʱ</span></b>ag]</td>
+    <td>part</td>
+    <td style="background:pink">#_a</td>
+  </tr>
+								
+</table>
+
+<div style="text-align:center">
+<h3><b><span style="color:#cc0033">contrastive</span><b></h3>
+<b><span style="color:deeppink">[b]</span></b> and <b><span style="color:blue">[bʱ]</span></b> are two separate <b><span style="color:#cc0033">phonemes</span><b>
+</div>
+
+---
+## **Exercise 3: English [ɹ] and [ɹ̥]**
+<br>
+list the **contexts** for <b><span style="color:deeppink">[ɹ]</span></b> and <b><span style="color:blue">[ɹ̥]</span></b> in the following format:<br>
+<div style="text-align:center">
+<b>[one preceding segment] __ [one following segment]</b>
+</div><br>
+
+- decide if they are in <b><span style="color:#cc0033">contrastive</span></b> or <b><span style="color:green">complementary</span></b> distribution<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[ɹ]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[ɹ̥]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">ɹ</span></b>eɪ]</td>
+    <td>ray</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">#_e</span></td>
+    <td>[pʰ<b><span style="color:blue">ɹ̥</span></b>eɪ]</td>
+    <td>pray</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">pʰ_e</span></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[b<b><span style="color:deeppink">ɹ</span></b>eɪ]</td>
+    <td>bray</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">b_e</span></td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>eɪ]</td>
+    <td>tray</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">tʰ_e</span></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">ɹ</span></b>aɪp]</td>
+    <td>ripe</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">#_a</span></td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>aɪp]</td>
+    <td>tripe</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">tʰ_a</span></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[b<b><span style="color:deeppink">ɹ</span></b>aɪt]</td>
+    <td>bright</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">b_a</span></td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>aɪt]</td>
+    <td>trite</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">tʰ_a</span></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[d<b><span style="color:deeppink">ɹ</span></b>aɪ]</td>
+    <td>dry</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">d_a</span></td>
+    <td>[kʰ<b><span style="color:blue">ɹ̥</span></b>aɪ]</td>
+    <td>cry</td>
+    <td style="background:#f5f3d5"><span style="color:#f5f3d5">kʰ_a</span></td>
+  </tr>
+								
+</table>
+
+---
+## **Exercise 3: English [ɹ] and [ɹ̥]**
+<br>
+list the **contexts** for <b><span style="color:deeppink">[ɹ]</span></b> and <b><span style="color:blue">[ɹ̥]</span></b> in the following format:<br>
+<div style="text-align:center">
+<b>[one preceding segment] __ [one following segment]</b>
+</div><br>
+
+- decide if they are in <b><span style="color:#cc0033">contrastive</span></b> or <b><span style="color:green">complementary</span></b> distribution<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[ɹ]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[ɹ̥]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">ɹ</span></b>eɪ]</td>
+    <td>ray</td>
+    <td style="background:#f5f3d5">#_e</td>
+    <td>[pʰ<b><span style="color:blue">ɹ̥</span></b>eɪ]</td>
+    <td>pray</td>
+    <td style="background:#f5f3d5">pʰ_e</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[b<b><span style="color:deeppink">ɹ</span></b>eɪ]</td>
+    <td>bray</td>
+    <td style="background:#f5f3d5">b_e</td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>eɪ]</td>
+    <td>tray</td>
+    <td style="background:#f5f3d5">tʰ_e</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">ɹ</span></b>aɪp]</td>
+    <td>ripe</td>
+    <td style="background:#f5f3d5">#_a</td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>aɪp]</td>
+    <td>tripe</td>
+    <td style="background:#f5f3d5">tʰ_a</td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[b<b><span style="color:deeppink">ɹ</span></b>aɪt]</td>
+    <td>bright</td>
+    <td style="background:#f5f3d5">b_a</td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>aɪt]</td>
+    <td>trite</td>
+    <td style="background:#f5f3d5">tʰ_a</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[d<b><span style="color:deeppink">ɹ</span></b>aɪ]</td>
+    <td>dry</td>
+    <td style="background:#f5f3d5">d_a</td>
+    <td>[kʰ<b><span style="color:blue">ɹ̥</span></b>aɪ]</td>
+    <td>cry</td>
+    <td style="background:#f5f3d5">kʰ_a</td>
+  </tr>
+								
+</table>
+
+---
+## **Exercise 3: English [ɹ] and [ɹ̥]**
+<br>
+list the **contexts** for <b><span style="color:deeppink">[ɹ]</span></b> and <b><span style="color:blue">[ɹ̥]</span></b> in the following format:<br>
+<div style="text-align:center">
+<b>[one preceding segment] __ [one following segment]</b>
+</div><br>
+
+<ul>
+<li>look for a minimal pair for <b><span style="color:deeppink">[ɹ]</span></b> and <b><span style="color:blue">[ɹ̥]</span></b>, and there is <b><span style="color:#CC0033">NONE</span></b></li>
+</ul><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[ɹ]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[ɹ̥]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">ɹ</span></b>eɪ]</td>
+    <td>ray</td>
+    <td style="background:#f5f3d5">#_e</td>
+    <td>[pʰ<b><span style="color:blue">ɹ̥</span></b>eɪ]</td>
+    <td>pray</td>
+    <td style="background:#f5f3d5">pʰ_e</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[b<b><span style="color:deeppink">ɹ</span></b>eɪ]</td>
+    <td>bray</td>
+    <td style="background:#f5f3d5">b_e</td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>eɪ]</td>
+    <td>tray</td>
+    <td style="background:#f5f3d5">tʰ_e</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">ɹ</span></b>aɪp]</td>
+    <td>ripe</td>
+    <td style="background:#f5f3d5">#_a</td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>aɪp]</td>
+    <td>tripe</td>
+    <td style="background:#f5f3d5">tʰ_a</td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[b<b><span style="color:deeppink">ɹ</span></b>aɪt]</td>
+    <td>bright</td>
+    <td style="background:#f5f3d5">b_a</td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>aɪt]</td>
+    <td>trite</td>
+    <td style="background:#f5f3d5">tʰ_a</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[d<b><span style="color:deeppink">ɹ</span></b>aɪ]</td>
+    <td>dry</td>
+    <td style="background:#f5f3d5">d_a</td>
+    <td>[kʰ<b><span style="color:blue">ɹ̥</span></b>aɪ]</td>
+    <td>cry</td>
+    <td style="background:#f5f3d5">kʰ_a</td>
+  </tr>
+								
+</table>
+
+--
+<div style="text-align:center">
+<h3><b><span style="color:#cc0033">not contrastive</span><b></h3>
+<b><span style="color:deeppink">[ɹ]</span></b> and <b><span style="color:blue">[ɹ̥]</span></b> are two <b><span style="color:#cc0033">allophones</span><b> of the same <b>phoneme</b>
+</div>
+
+---
+## **Phonemes and Allophones in Sum**
+<br>
+- **non-contrastive** sounds in a language are often treated as special realisations (**allophones**) of a same phoneme in a specific **environment** (context)<br><br>
+
+.pull-left[<br>
+<div style="text-align:center">
+<img src="../pic/1118/eng.png" width="85%">
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<span style="color:#cc0033"><b>notational notes</b></span>
+</div><br><br>
+- what inside slashes / / is the <span style="color:green"><b>phonemic representation</b></span><br>
+  - the abstract representation that speakers store in their mind<br><br> 
+- what inside square brackets [ ] is the <span style="color:green"><b>phonetic representation</b></span><br>
+  - what is actually produced by the speakers
+]<br><br>
+
+- the **surface realizations** will <b>NEVER</b> be found in minimal pairs<br>
+  - in other words they are in **complementary distribution**
+  
+---
+## **Contrastiveness and Variation**
+<br>
+- the contrasts are defined with **respect to a specific language** and what is **contrastive** in one language does not necessarily mean it is **contrastive** in another language<br><br>
+.pull-left[
+<div style="text-align:center">
+<img src="../pic/1118/contrast.png" width="80%">
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+[ɛ] and [æ] are <span style="color:#cc0033"><b>contrastive</b></span> in English,<br>but <b>NOT</b> in Turkish
+</div>
+]<br><br>
+
+- sometimes there are **multiple ways** to pronounce a phone in the **same context**, but these different pronunciations don't form a new word
+  - <i>wa<b><span style="color:deeppink">[ɾ]</span></b>er</i> – American English pronunciation
+  - <i>wa<b><span style="color:blue">[ʔ]</span></b>er</i> – some British English pronunciation<br><br>
+- this distribution is called variation – that is, the pronunciation varies **between communities**
+  - they are **not phonemes** because replacing one with another doesn't make a new word
+  - they are also **not allophones** because they're not in complementary distribution (1 context = 1 sound)
+  - instead, the different pronunciations are called **variants** and using one or another may signal **social information** about the speaker like where they're from
+
+
+---
+class: center, middle
+**Assignment VII** is due this Friday (**Nov 20th**)<br><br>
+<span style="color:green"><b>continue reading</b></span> - **Phonology**: The Function and Patterning of Sounds<br>
+in O'Grady et al.'s *Contemporary Linguistics: An Introduction*<br><br>
+<img src="../pic/1118/fine.jpg" width="55%">
+<br><br>
+Slides created via the R package [**xaringan**](https://github.com/yihui/xaringan).
+

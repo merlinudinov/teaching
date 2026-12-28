@@ -1,0 +1,1692 @@
+---
+title: "**Phonology III**"
+author: "Merlin Balkhash"
+institute: "Department of Linguistics, Rutgers University"
+date: "2026/11/30 (updated: `r Sys.Date()`)"
+output:
+  xaringan::moon_reader:
+    css: ["rutgers", "rutgers-fonts"]
+    lib_dir: libs
+    includes:
+      after_body: [nav.html, header.html]
+    nature:
+      ratio: "16:9"
+      highlightStyle: github
+      highlightLines: true
+      countIncrementalSlides: false
+      
+---
+class: center, middle
+## Please pick up your **name card** from the front
+<br><br>
+## **office hours**: Mondays, 2:00-3:00 pm<br>
+## Basement, Room 003, **Linguistics Building**
+
+
+---
+### **Previously on 201: Deciding Underlying Phoneme**
+<br>
+<div style="text-align:center">
+<h2><b><span style="color:deeppink">arctic fox</span></b></h2>
+<img src="../pic/1130/arrow.png" width="57.25%">
+</div><br>
+.pull-left[
+<div style="text-align:center">
+<img src="../pic/1130/arctic1.png" width="60%"><br>
+<h3><b><span style="color:green">spring, summer, autumn</span></b></h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1130/arctic2.png" width="60%"><br>
+<h3><b><span style="color:blue">winter</span></b></h3>
+</div>
+]
+
+---
+### **Previously on 201: Deciding Underlying Phoneme**
+<br>
+<div style="text-align:center">
+<h2><b><span style="color:deeppink">arctic fox</span></b></h2>
+<img src="../pic/1130/arrow.png" width="57.25%">
+</div><br>
+.pull-left[
+<div style="text-align:center">
+<img src="../pic/1130/arctic1.png" width="60%"><br>
+<h3><b><span style="color:#cc0033">ELSEWHERE</span></b></h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1130/arctic2.png" width="60%"><br>
+<h3><b><span style="color:blue">winter</span></b></h3>
+</div>
+]
+
+
+---
+### **Previously on 201: Deciding Underlying Phoneme**
+<br>
+<div style="text-align:center">
+<img src="../pic/1130/arctic1.png" width="27%"><br>
+<img src="../pic/1130/arrow2.png" width="42.4%">
+</div><br>
+.pull-left[
+<div style="text-align:center">
+<img src="../pic/1130/arctic1.png" width="60%"><br>
+<h3><b><span style="color:#cc0033">ELSEWHERE</span></b></h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1130/arctic2.png" width="60%"><br>
+<h3><b><span style="color:blue">winter</span></b></h3>
+</div>
+]
+
+---
+### **Previously on 201: Deciding Underlying Phoneme**
+<br><br>
+<div style="text-align:center; font-size:30px">
+the allophone <u><b>that shows up in <span style="color:blue">elsewhere</span> conditions</b></u> is the <span style="color:#CC0033"><b>phoneme</b></span><br><br>
+<span style="color:grey">the allophone <u><b>whose context is hardest to pin down</b></u> is the <span style="color:#CC0033"><b>phoneme</b></span></span><br><br>
+<span style="color:grey">the allophone <u><b>with the most complex environments</b></u> is the <span style="color:#CC0033"><b>phoneme</b></span></span><br><br>
+<span style="color:grey">the allophone <u><b>with the most types of environments</b></u> is the <span style="color:#CC0033"><b>phoneme</b></span></span>
+</div>
+
+<br><br>
+<img src="../pic/1130/cat1.png" width="24%">
+<img src="../pic/1130/cat2.png" width="24%">
+<img src="../pic/1130/cat3.png" width="24%">
+<img src="../pic/1130/cat4.png" width="24%">
+
+---
+## **Previously on 201:Phonological Rules**
+<br>
+a <b><span style="color:#cc0033">phonological rule</span></b> looks like this: <u>A becomes B between C and D</u><br>
+<div style="text-align:center"><br>
+<h3><b><span style="color:green">/A/</span> → <span style="color:blue">[B]</span> / <span style="color:deeppink">C__D</span></b></h3><br>
+<b>for arctic foxes: <span style="color:blue"><img src="../pic/1130/arctic1.png" width="20%"> → <img src="../pic/1130/arctic2.png" width="20%"> / in winter</span></b>
+</div><br><br>
+
+- <b><span style="color:blue">A: target</span></b>, the <b><span style="color:#cc0033"underlying</span></b> phoneme<br><br>
+- <b><span style="color:green">B: change</span></b>, the allophone that is <b><span style="color:#cc0033">different</span></b> from the underlying form<br><br>
+- <b><span style="color:deeppink">C\_D: context</span></b>, contextual description (e.g. <i><u>before [i]</u></i>, <i><u>in winter</u></i>)<br>
+  - (<b><span style="color:deeppink">C</span></b> = <b><span style="color:#cc0033">preceding</span></b> segment, <b><span style="color:deeppink">D</span></b> = <b><span style="color:#cc0033">following</span></b> segment, <b><span style="color:deeppink">_contextual__</span></b> = where <b><span style="color:blue">A</span></b> shows up)
+ 
+---
+## **Exercise I: Phonological Rules Description**
+<br>
+.pull-left[
+**describe** the following rules in your own words<br><br>
+
+(1) <span style="color:#cc0033"><b>/t/ --> [d] / V __</b></span><br><br>
+  <span style="color:white">/t/ becomes [d] when it follows vowels <br>
+  /t/ becomes voiced when it follows vowels <br>
+  /t/ becomes [d] after vowels</span><br><br>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1130/rule.png" width="70%">
+</div>
+]<br><br>
+
+.pull-left[
+(2) <span style="color:#cc0033"><b>/d/ --> [t] / \_\_ #</span></b><br><br>
+  <span style="color:white">/d/ becomes [t] at the end of the word <br>
+  /d/ is devoiced before the right (most) edge of the word <br>
+  /d/ becomes [t] at the right boundary of a word</span>
+]
+.pull-right[
+(3) <span style="color:#cc0033"><b>/p/ --> [m] / \_\_n</b></span><br><br>
+  <span style="color:white">/p/ becomes [m] before [n] <br>
+  /p/ becomes nasalized before alveolar nasal <br>
+  /p/ becomes [m] when precedes [n]</span>
+] 
+  
+---
+## **Exercise I: Phonological Rules Description**
+<br>
+.pull-left[
+**describe** the following rules in your own words<br><br>
+
+(1) <span style="color:#cc0033"><b>/t/ --> [d] / V __</b></span><br><br>
+  /t/ becomes [d] when it follows vowels <br>
+  /t/ becomes voiced when it follows vowels <br>
+  /t/ becomes [d] after vowels <br><br>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1130/rule.png" width="70%">
+</div>
+]<br><br>
+
+.pull-left[
+(2) <span style="color:#cc0033"><b>/d/ --> [t] / \_\_ #</span></b><br><br>
+  /d/ becomes [t] at the end of the word <br>
+  /d/ is devoiced before the right (most) edge of the word <br>
+  /d/ becomes [t] at the right boundary of a word
+]
+.pull-right[
+(3) <span style="color:#cc0033"><b>/p/ --> [m] / \_\_n</b></span><br><br>
+  /p/ becomes [m] before [n] <br>
+  /p/ becomes nasalized before alveolar nasal <br>
+  /p/ becomes [m] when precedes [n]
+]
+
+  
+---
+## **Exercise II: Phonological Rules Writing Down**
+<br>
+.pull-left[
+<br><br>
+<img src="../pic/1130/cks.jpg" width="100%">
+]
+.pull-right[
+below are descriptions of **phonological process**, transcribe them into rules<br><br>
+1. <span style="color:blue"><b>/s/</b></span> become <span style="color:#cc0033"><b>voiced</b></span> when <span style="color:green"><b>following a vowel</b></span> <br><br>
+<span style="color:white"><span style="color:white"><b>/s/</b></span> → <span style="color:white"><b>[z]</b></span> / <span style="color:white"><b>V_</b></span></span> <br><br>
+  
+2. <span style="color:blue"><b>/m/</b></span> becomes <span style="color:#cc0033"><b>[n]</b></span> when <span style="color:green"><b>preceding /t/</b></span> <br><br>
+<span style="color:white"><span style="color:white"><b>/m/</b></span> → <span style="color:white"><b>[n]</b></span> / <span style="color:white"><b>_t</b></span></span> <br><br>
+  
+3. <span style="color:blue"><b>consonants</b></span> become <span style="color:#cc0033"><b>voiceless</b></span> <span style="color:green"><b>at the end of a word</b></span><br><br>
+<span style="color:white"><span style="color:white"><b>C</b></span> → <span style="color:white"><b>[voiceless]</b></span> / <span style="color:white"><b>\_#</b></span></span><br>
+<span style="color:white"><span style="color:white"><b>C</b></span> → <span style="color:white"><b>[- voice]</b></span> / <span style="color:white"><b>\_#</b></span> </span>
+]  
+
+---
+## **Exercise II: Phonological Rules Writing Down**
+<br>
+.pull-left[
+<br><br>
+<img src="../pic/1130/cks.jpg" width="100%">
+]
+.pull-right[
+below are descriptions of **phonological process**, transcribe them into rules<br><br>
+1. <span style="color:blue"><b>/s/</b></span> become <span style="color:#cc0033"><b>voiced</b></span> when <span style="color:green"><b>following a vowel</b></span> <br><br>
+<span style="color:blue"><b>/s/</b></span> → <span style="color:#cc0033"><b>[z]</b></span> / <span style="color:green"><b>V_</b></span> <br><br>
+  
+2. <span style="color:blue"><b>/m/</b></span> becomes <span style="color:#cc0033"><b>[n]</b></span> when <span style="color:green"><b>preceding /t/</b></span> <br><br>
+<span style="color:blue"><b>/m/</b></span> → <span style="color:#cc0033"><b>[n]</b></span> / <span style="color:green"><b>_t</b></span> <br><br>
+  
+3. <span style="color:blue"><b>consonants</b></span> become <span style="color:#cc0033"><b>voiceless</b></span> <span style="color:green"><b>at the end of a word</b></span><br><br>
+<span style="color:blue"><b>C</b></span> → <span style="color:#cc0033"><b>[voiceless]</b></span> / <span style="color:green"><b>\_#</b></span><br>
+<span style="color:blue"><b>C</b></span> → <span style="color:#cc0033"><b>[- voice]</b></span> / <span style="color:green"><b>\_#</b></span> 
+]
+---
+## **Revisit Tongan [t] and [s]**
+<br>
+.pull-left[
+<br>
+<div style="text-align:center">
+<h3><b>
+<span style="color:deeppink">/t/→[s] / \_ high, front V</span><br><br>
+OR <span style="color:orange">/t/→[s] / \_ [i]</span>
+</b></h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1130/photon.png" width="80%">
+</div>
+]<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[t]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[s]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[fa<b><span style="color:deeppink">t</span></b>a]</td>
+    <td>shelf</td>
+    <td style="background:#f5f3d5">a_<b><span style="color:green">a</span></b></td>
+    <td>[<b><span style="color:blue">s</span></b>i<b><span style="color:blue">s</span></b>i]</td>
+    <td>grand</td>
+    <td style="background:#f5f3d5">#_<b><span style="color:green">i</span></b>, i_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>u]</td>
+    <td>island</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">u</span></b></td>
+    <td>[fe<b><span style="color:blue">s</span></b>i]</td>
+    <td>to break</td>
+    <td style="background:#f5f3d5">e_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[mo<b><span style="color:deeppink">t</span></b>omo<b><span style="color:deeppink">t</span></b>o]</td>
+    <td>unripe</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">o</span></b>, o_<b><span style="color:green">o</span></b></td>
+    <td>[mo<b><span style="color:blue">s</span></b>imo<b><span style="color:blue">s</span></b>i]</td>
+    <td>to drizzle</td>
+    <td style="background:#f5f3d5">o_<b><span style="color:green">i</span></b>, o_<b><span style="color:green">i</span></b></td>
+  </tr>
+  
+   <tr>
+    <td style="padding:10px">[move<b><span style="color:deeppink">t</span></b>e]</td>
+    <td>to come apart</td>
+    <td style="background:#f5f3d5">e_<b><span style="color:green">e</span></b></td>
+    <td></td>
+    <td></td>
+    <td style="color:#efefef; background:#f5f3d5"></td>
+  </tr>				
+</table>
+
+---
+## **Revisit Tongan [t] and [s]**
+<br>
+- we can apply this **phonological rule**<br><br>
+<div style="text-align:center">
+<h3><b>
+<span style="color:orange">/t/→[s] / \_ [i]</span>
+</b></h3>
+</div><br><br>
+
+- the **derivation** is shown below<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">phonemic form</span></b></td>
+    <td>/fa<b><span style="color:deeppink">t</span></b>a/</td>
+    <td>/fe<b><span style="color:deeppink">t</span></b>i/</td>
+    <td><b><span style="color:#cc0033">underlying</span></b> representation</td>
+  </tr>
+  
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">rule</span>:</b> <b>
+<span style="color:orange">/t/→[s] / _ [i]</span>
+</b></td>
+    <td style="color:#efefef"><i><span style="color:#efefef">NA</span></i></td>
+    <td style="color:#efefef">|fe<b><span style="color:#efefef">s</span></b>i|</td>
+    <td><b><span style="color:#cc0033">intermediate</span></b> representation</td>
+  </tr>
+
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">phonetic form</span></b></td>
+    <td style="color:#efefef">[fa<b><span style="color:#efefef">t</span></b>a]</td>
+    <td style="color:#efefef">[fe<b><span style="color:#efefef">s</span></b>i]</td>
+    <td><b><span style="color:#cc0033">surface</span></b> representation</td>
+  </tr>
+</table>
+
+---
+## **Revisit Tongan [t] and [s]**
+<br>
+- we can apply this **phonological rule**<br><br>
+<div style="text-align:center">
+<h3><b>
+<span style="color:orange">/t/→[s] / \_ [i]</span>
+</b></h3>
+</div><br><br>
+
+- the **derivation** is shown below<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">phonemic form</span></b></td>
+    <td>/fa<b><span style="color:deeppink">t</span></b>a/</td>
+    <td>/fe<b><span style="color:deeppink">t</span></b>i/</td>
+    <td><b><span style="color:#cc0033">underlying</span></b> representation</td>
+  </tr>
+  
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">rule</span>:</b> <b>
+<span style="color:orange">/t/→[s] / _ [i]</span>
+</b></td>
+    <td><i><span style="color:deeppink">NA</span></i></td>
+    <td>|fe<b><span style="color:blue">s</span></b>i|</td>
+    <td><b><span style="color:#cc0033">intermediate</span></b> representation</td>
+  </tr>
+
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">phonetic form</span></b></td>
+    <td style="color:#efefef">[fa<b><span style="color:#efefef">t</span></b>a]</td>
+    <td style="color:#efefef">[fe<b><span style="color:#efefef">s</span></b>i]</td>
+    <td><b><span style="color:#cc0033">surface</span></b> representation</td>
+  </tr>
+</table>
+
+---
+## **Revisit Tongan [t] and [s]**
+<br>
+- we can apply this **phonological rule**<br><br>
+<div style="text-align:center">
+<h3><b>
+<span style="color:orange">/t/→[s] / \_ [i]</span>
+</b></h3>
+</div><br><br>
+
+- the **derivation** is shown below<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">phonemic form</span></b></td>
+    <td>/fa<b><span style="color:deeppink">t</span></b>a/</td>
+    <td>/fe<b><span style="color:deeppink">t</span></b>i/</td>
+    <td><b><span style="color:#cc0033">underlying</span></b> representation</td>
+  </tr>
+  
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">rule</span>:</b> <b>
+<span style="color:orange">/t/→[s] / _ [i]</span>
+</b></td>
+    <td><i><span style="color:deeppink">NA</span></i></td>
+    <td>|fe<b><span style="color:blue">s</span></b>i|</td>
+    <td><b><span style="color:#cc0033">intermediate</span></b> representation</td>
+  </tr>
+
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">phonetic form</span></b></td>
+    <td>[fa<b><span style="color:deeppink">t</span></b>a]</td>
+    <td>[fe<b><span style="color:blue">s</span></b>i]</td>
+    <td><b><span style="color:#cc0033">surface</span></b> representation</td>
+  </tr>
+</table>
+
+---
+## **Revisit English [p] and [p<sup>h</sup>]**
+<br>
+.pull-left[
+<br>
+<div style="text-align:center">
+<h3><b>
+<span style="color:deeppink">/p/→[p<sup>h</sup>] / word-initially</span><br><br>
+OR <span style="color:orange">/p/→[p<sup>h</sup>] / #\_</span>
+</b></h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1130/phoeng.png" width="80%">
+</div>
+]<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[p]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[p<sup>h</sup>]</span></b></td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[s<b><span style="color:deeppink">p</span></b>ɪt]</td>
+    <td>spit</td>
+    <td style="background:#f5f3d5">s_ɪ</td>
+    <td>[<b><span style="color:blue">p<sup>h</sup></span></b>ɪt]</td>
+    <td>pit</td>
+    <td style="background:#f5f3d5">#_ɪ</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[s<b><span style="color:deeppink">p</span></b>id]</td>
+    <td>speed</td>
+    <td style="background:#f5f3d5">s_i</td>
+    <td>[<b><span style="color:blue">p<sup>h</sup></span></b>i]</td>
+    <td>pea</td>
+    <td style="background:#f5f3d5">#_i</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[dɪ<b><span style="color:deeppink">p</span></b>]</td>
+    <td>dip</td>
+    <td style="background:#f5f3d5">ɪ_#</td>
+    <td>[<b><span style="color:blue">p<sup>h</sup></span></b>ændə]</td>
+    <td>panda</td>
+    <td style="background:#f5f3d5">#_æ</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[meɪ<b><span style="color:deeppink">p</span></b>əl]</td>
+    <td>maple</td>
+    <td style="background:#f5f3d5">ɪ_ə</td>
+    <td>[<b><span style="color:blue">p<sup>h</sup></span></b>jʊə]</td>
+    <td>pure</td>
+    <td style="background:#f5f3d5">#_j</td>
+  </tr>
+								
+</table>
+
+---
+## **Revisit English [p] and [p<sup>h</sup>]**
+<br>
+- we can apply this **phonological rule**<br><br>
+<div style="text-align:center">
+<h3><b>
+<span style="color:orange">/p/→[p<sup>h</sup>] / # \_</span>
+</b></h3>
+</div><br><br>
+
+- the **derivation** is shown below<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">phonemic form</span></b></td>
+    <td>/s<b><span style="color:deeppink">p</span>ɪt</b>/</td>
+    <td>/<b><span style="color:deeppink">p</span>ɪt</b>/</td>
+    <td><b><span style="color:#cc0033">underlying</span></b> representation</td>
+  </tr>
+  
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">rule</span>:</b> <b>
+<span style="color:orange">/p/→[p<sup>h</sup>] / # _</span>
+</b></td>
+    <td style="color:#efefef"><i><span style="color:#efefef">NA</span></i></td>
+    <td style="color:#efefef"><b><span style="color:#efefef">p<sup>h</sup></span></b>ɪt</td>
+    <td><b><span style="color:#cc0033">intermediate</span></b> representation</td>
+  </tr>
+
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">phonetic form</span></b></td>
+    <td style="color:#efefef">[s<b><span style="color:#efefef">p</span></b>ɪt]</td>
+    <td style="color:#efefef">[<b><span style="color:#efefef">p<sup>h</sup></span></b>ɪt]</td>
+    <td><b><span style="color:#cc0033">surface</span></b> representation</td>
+  </tr>
+</table>
+
+
+---
+## **Revisit English [p] and [p<sup>h</sup>]**
+<br>
+- we can apply this **phonological rule**<br><br>
+<div style="text-align:center">
+<h3><b>
+<span style="color:orange">/p/→[p<sup>h</sup>] / # \_</span>
+</b></h3>
+</div><br><br>
+
+- the **derivation** is shown below<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">phonemic form</span></b></td>
+    <td>/s<b><span style="color:deeppink">p</span>ɪt</b>/</td>
+    <td>/<b><span style="color:deeppink">p</span>ɪt</b>/</td>
+    <td><b><span style="color:#cc0033">underlying</span></b> representation</td>
+  </tr>
+  
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">rule</span>:</b> <b>
+<span style="color:orange">/p/→[p<sup>h</sup>] / # _</span>
+</b></td>
+    <td><i><span style="color:deeppink">NA</span></i></td>
+    <td><b><span style="color:blue">p<sup>h</sup></span></b>ɪt</td>
+    <td><b><span style="color:#cc0033">intermediate</span></b> representation</td>
+  </tr>
+
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">phonetic form</span></b></td>
+    <td style="color:#efefef">[s<b><span style="color:#efefef">p</span></b>ɪt]</td>
+    <td style="color:#efefef">[<b><span style="color:#efefef">p<sup>h</sup></span></b>ɪt]</td>
+    <td><b><span style="color:#cc0033">surface</span></b> representation</td>
+  </tr>
+</table>
+
+
+---
+## **Revisit English [p] and [p<sup>h</sup>]**
+<br>
+- we can apply this **phonological rule**<br><br>
+<div style="text-align:center">
+<h3><b>
+<span style="color:orange">/p/→[p<sup>h</sup>] / # \_</span>
+</b></h3>
+</div><br><br>
+
+- the **derivation** is shown below<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">phonemic form</span></b></td>
+    <td>/s<b><span style="color:deeppink">p</span>ɪt</b>/</td>
+    <td>/<b><span style="color:deeppink">p</span>ɪt</b>/</td>
+    <td><b><span style="color:#cc0033">underlying</span></b> representation</td>
+  </tr>
+  
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">rule</span>:</b> <b>
+<span style="color:orange">/p/→[p<sup>h</sup>] / # _</span>
+</b></td>
+    <td><i><span style="color:deeppink">NA</span></i></td>
+    <td><b><span style="color:blue">p<sup>h</sup></span></b>ɪt</td>
+    <td><b><span style="color:#cc0033">intermediate</span></b> representation</td>
+  </tr>
+
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">phonetic form</span></b></td>
+    <td>[s<b><span style="color:deeppink">p</span></b>ɪt]</td>
+    <td>[<b><span style="color:blue">p<sup>h</sup></span></b>ɪt]</td>
+    <td><b><span style="color:#cc0033">surface</span></b> representation</td>
+  </tr>
+</table>
+
+
+---
+## **Revisit English [ɹ] and [ɹ̥]**
+<br>
+- list the **contexts** for <b><span style="color:deeppink">[ɹ]</span></b> and <b><span style="color:blue">[ɹ̥]</span></b> in the following format:<br>
+<div style="text-align:center">
+<b>[one preceding segment] __ [one following segment]</b>
+</div><br>
+
+<ul>
+<li>look for a minimal pair for <b><span style="color:deeppink">[ɹ]</span></b> and <b><span style="color:blue">[ɹ̥]</span></b>, and there is <b><span style="color:#CC0033">NONE</span></b></li>
+</ul><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:10px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[ɹ]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[ɹ̥]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">ɹ</span></b>eɪ]</td>
+    <td>ray</td>
+    <td style="background:#f5f3d5">#_e</td>
+    <td>[pʰ<b><span style="color:blue">ɹ̥</span></b>eɪ]</td>
+    <td>pray</td>
+    <td style="background:#f5f3d5">pʰ_e</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[b<b><span style="color:deeppink">ɹ</span></b>eɪ]</td>
+    <td>bray</td>
+    <td style="background:#f5f3d5">b_e</td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>eɪ]</td>
+    <td>tray</td>
+    <td style="background:#f5f3d5">tʰ_e</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[<b><span style="color:deeppink">ɹ</span></b>aɪp]</td>
+    <td>ripe</td>
+    <td style="background:#f5f3d5">#_a</td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>aɪp]</td>
+    <td>tripe</td>
+    <td style="background:#f5f3d5">tʰ_a</td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px">[b<b><span style="color:deeppink">ɹ</span></b>aɪt]</td>
+    <td>bright</td>
+    <td style="background:#f5f3d5">b_a</td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>aɪt]</td>
+    <td>trite</td>
+    <td style="background:#f5f3d5">tʰ_a</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:10px">[d<b><span style="color:deeppink">ɹ</span></b>aɪ]</td>
+    <td>dry</td>
+    <td style="background:#f5f3d5">d_a</td>
+    <td>[kʰ<b><span style="color:blue">ɹ̥</span></b>aɪ]</td>
+    <td>cry</td>
+    <td style="background:#f5f3d5">kʰ_a</td>
+  </tr>
+								
+</table>
+
+
+---
+## **Revisit English [ɹ] and [ɹ̥]**
+<br>
+.pull-left[
+- list the **contexts** for <b><span style="color:deeppink">[ɹ]</span></b> and <b><span style="color:blue">[ɹ̥]</span></b><br><br>
+- **preceding context** - there is <b>NO overlap</b><br><br>
+  - for <b><span style="color:deeppink">[ɹ]</span></b>: {#, b, d}
+  - for <b><span style="color:blue">[ɹ̥]</span></b>: {p<sup>h</sup>, t<sup>h</sup>, k<sup>h</sup>}
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1130/phoeng2.png" width="80%">
+</div>
+]<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:6.5px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[ɹ]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[ɹ̥]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:6.5px">[<b><span style="color:deeppink">ɹ</span></b>eɪ]</td>
+    <td>ray</td>
+    <td style="background:#f5f3d5">#_e</td>
+    <td>[pʰ<b><span style="color:blue">ɹ̥</span></b>eɪ]</td>
+    <td>pray</td>
+    <td style="background:#f5f3d5">pʰ_e</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:6.5px">[b<b><span style="color:deeppink">ɹ</span></b>eɪ]</td>
+    <td>bray</td>
+    <td style="background:#f5f3d5">b_e</td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>eɪ]</td>
+    <td>tray</td>
+    <td style="background:#f5f3d5">tʰ_e</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:6.5px">[<b><span style="color:deeppink">ɹ</span></b>aɪp]</td>
+    <td>ripe</td>
+    <td style="background:#f5f3d5">#_a</td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>aɪp]</td>
+    <td>tripe</td>
+    <td style="background:#f5f3d5">tʰ_a</td>
+  </tr>
+
+  <tr>
+    <td style="padding:6.5px">[b<b><span style="color:deeppink">ɹ</span></b>aɪt]</td>
+    <td>bright</td>
+    <td style="background:#f5f3d5">b_a</td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>aɪt]</td>
+    <td>trite</td>
+    <td style="background:#f5f3d5">tʰ_a</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:6.5px">[d<b><span style="color:deeppink">ɹ</span></b>aɪ]</td>
+    <td>dry</td>
+    <td style="background:#f5f3d5">d_a</td>
+    <td>[kʰ<b><span style="color:blue">ɹ̥</span></b>aɪ]</td>
+    <td>cry</td>
+    <td style="background:#f5f3d5">kʰ_a</td>
+  </tr>
+								
+</table>
+
+
+---
+## **Revisit English [ɹ] and [ɹ̥]**
+<br>
+.pull-left[
+- list the **contexts** for <b><span style="color:deeppink">[ɹ]</span></b> and <b><span style="color:blue">[ɹ̥]</span></b><br><br>
+- **following context** - there is <b>overlap</b> (the same)<br><br>
+  - for <b><span style="color:deeppink">[ɹ]</span></b>: {e, a}
+  - for <b><span style="color:blue">[ɹ̥]</span></b>: {e, a}
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1130/phoeng2.png" width="80%">
+</div>
+]<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:6.5px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[ɹ]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[ɹ̥]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:6.5px">[<b><span style="color:deeppink">ɹ</span></b>eɪ]</td>
+    <td>ray</td>
+    <td style="background:#f5f3d5">#_e</td>
+    <td>[pʰ<b><span style="color:blue">ɹ̥</span></b>eɪ]</td>
+    <td>pray</td>
+    <td style="background:#f5f3d5">pʰ_e</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:6.5px">[b<b><span style="color:deeppink">ɹ</span></b>eɪ]</td>
+    <td>bray</td>
+    <td style="background:#f5f3d5">b_e</td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>eɪ]</td>
+    <td>tray</td>
+    <td style="background:#f5f3d5">tʰ_e</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:6.5px">[<b><span style="color:deeppink">ɹ</span></b>aɪp]</td>
+    <td>ripe</td>
+    <td style="background:#f5f3d5">#_a</td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>aɪp]</td>
+    <td>tripe</td>
+    <td style="background:#f5f3d5">tʰ_a</td>
+  </tr>
+
+  <tr>
+    <td style="padding:6.5px">[b<b><span style="color:deeppink">ɹ</span></b>aɪt]</td>
+    <td>bright</td>
+    <td style="background:#f5f3d5">b_a</td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>aɪt]</td>
+    <td>trite</td>
+    <td style="background:#f5f3d5">tʰ_a</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:6.5px">[d<b><span style="color:deeppink">ɹ</span></b>aɪ]</td>
+    <td>dry</td>
+    <td style="background:#f5f3d5">d_a</td>
+    <td>[kʰ<b><span style="color:blue">ɹ̥</span></b>aɪ]</td>
+    <td>cry</td>
+    <td style="background:#f5f3d5">kʰ_a</td>
+  </tr>
+								
+</table>
+
+---
+## **Revisit English [ɹ] and [ɹ̥]**
+<br>
+.pull-left[
+- **preceding contexts** decide<br><br>
+<div style="text-align:center">
+<h3><b>
+<span style="color:deeppink">/ɹ/→[ɹ̥] / voiceless \_</span><br><br>
+<span style="color:orange">/ɹ/→[ɹ̥] / aspirated \_</span>
+</b></h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1130/phoeng3.png" width="80%">
+</div>
+]<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr style="background:#fdee55">
+    <td style="padding:6.5px"><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:deeppink">[ɹ]</span></b></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+    <td style="background:#fdee55"><b><span style="color:blue">[ɹ̥]</span></b></td>
+  </tr>
+
+  <tr>
+    <td style="padding:6.5px">[<b><span style="color:deeppink">ɹ</span></b>eɪ]</td>
+    <td>ray</td>
+    <td style="background:#f5f3d5">#_e</td>
+    <td>[pʰ<b><span style="color:blue">ɹ̥</span></b>eɪ]</td>
+    <td>pray</td>
+    <td style="background:#f5f3d5">pʰ_e</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:6.5px">[b<b><span style="color:deeppink">ɹ</span></b>eɪ]</td>
+    <td>bray</td>
+    <td style="background:#f5f3d5">b_e</td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>eɪ]</td>
+    <td>tray</td>
+    <td style="background:#f5f3d5">tʰ_e</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:6.5px">[<b><span style="color:deeppink">ɹ</span></b>aɪp]</td>
+    <td>ripe</td>
+    <td style="background:#f5f3d5">#_a</td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>aɪp]</td>
+    <td>tripe</td>
+    <td style="background:#f5f3d5">tʰ_a</td>
+  </tr>
+
+  <tr>
+    <td style="padding:6.5px">[b<b><span style="color:deeppink">ɹ</span></b>aɪt]</td>
+    <td>bright</td>
+    <td style="background:#f5f3d5">b_a</td>
+    <td>[tʰ<b><span style="color:blue">ɹ̥</span></b>aɪt]</td>
+    <td>trite</td>
+    <td style="background:#f5f3d5">tʰ_a</td>
+  </tr>
+  
+  <tr>
+    <td style="padding:6.5px">[d<b><span style="color:deeppink">ɹ</span></b>aɪ]</td>
+    <td>dry</td>
+    <td style="background:#f5f3d5">d_a</td>
+    <td>[kʰ<b><span style="color:blue">ɹ̥</span></b>aɪ]</td>
+    <td>cry</td>
+    <td style="background:#f5f3d5">kʰ_a</td>
+  </tr>
+								
+</table>
+
+---
+## **Revisit English [ɹ] and [ɹ̥]**
+<br>
+- we can apply these **phonological rule**<br><br>
+<div style="text-align:center">
+<h3><b>
+<span style="color:deeppink">/ɹ/→[ɹ̥] / voiceless _</span><br><br>
+<span style="color:orange">/ɹ/→[ɹ̥] / aspirated _</span>
+</b></h3>
+</div>
+
+- the **derivation** is shown below<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">phonemic form</span></b></td>
+    <td>/<b><span style="color:deeppink">ɹ</span>eɪ</b>/</td>
+    <td>/p<sup>h</sup><b><span style="color:deeppink">ɹ</span>eɪ</b>/</td>
+    <td><b><span style="color:#cc0033">underlying</span></b> representation</td>
+  </tr>
+  
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">rule</span>:</b> <b>
+<span style="color:orange">/ɹ/→[ɹ̥] / aspirated _</span>
+</b></td>
+    <td style="color:#efefef"><i><span style="color:#efefef">NA</span></i></td>
+    <td style="color:#efefef">p<sup>h</sup><b><span style="color:#efefef">ɹ̥</span></b>eɪ</td>
+    <td><b><span style="color:#cc0033">intermediate</span></b> representation</td>
+  </tr>
+
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">phonetic form</span></b></td>
+    <td style="color:#efefef">[<b><span style="color:#efefef">ɹ</span>eɪ</b>]</td>
+    <td style="color:#efefef">[p<sup>h</sup><b><span style="color:#efefef">ɹ̥</span></b>eɪ]</td>
+    <td><b><span style="color:#cc0033">surface</span></b> representation</td>
+  </tr>
+</table>
+
+
+---
+## **Revisit English [ɹ] and [ɹ̥]**
+<br>
+- we can apply these **phonological rule**<br><br>
+<div style="text-align:center">
+<h3><b>
+<span style="color:deeppink">/ɹ/→[ɹ̥] / voiceless _</span><br><br>
+<span style="color:orange">/ɹ/→[ɹ̥] / aspirated _</span>
+</b></h3>
+</div>
+
+- the **derivation** is shown below<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">phonemic form</span></b></td>
+    <td>/<b><span style="color:deeppink">ɹ</span>eɪ</b>/</td>
+    <td>/p<sup>h</sup><b><span style="color:deeppink">ɹ</span>eɪ</b>/</td>
+    <td><b><span style="color:#cc0033">underlying</span></b> representation</td>
+  </tr>
+  
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">rule</span>:</b> <b>
+<span style="color:orange">/ɹ/→[ɹ̥] / aspirated _</span>
+</b></td>
+    <td><i><span style="color:deeppink">NA</span></i></td>
+    <td>p<sup>h</sup><b><span style="color:blue">ɹ̥</span></b>eɪ</td>
+    <td><b><span style="color:#cc0033">intermediate</span></b> representation</td>
+  </tr>
+
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">phonetic form</span></b></td>
+    <td style="color:#efefef">[<b><span style="color:#efefef">ɹ</span>eɪ</b>]</td>
+    <td style="color:#efefef">[p<sup>h</sup><b><span style="color:#efefef">ɹ̥</span></b>eɪ]</td>
+    <td><b><span style="color:#cc0033">surface</span></b> representation</td>
+  </tr>
+</table>
+
+---
+## **Revisit English [ɹ] and [ɹ̥]**
+<br>
+- we can apply these **phonological rule**<br><br>
+<div style="text-align:center">
+<h3><b>
+<span style="color:deeppink">/ɹ/→[ɹ̥] / voiceless _</span><br><br>
+<span style="color:orange">/ɹ/→[ɹ̥] / aspirated _</span>
+</b></h3>
+</div>
+
+- the **derivation** is shown below<br><br>
+
+<table style="width:100%; text-align:center; background:#efefef">
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">phonemic form</span></b></td>
+    <td>/<b><span style="color:deeppink">ɹ</span>eɪ</b>/</td>
+    <td>/p<sup>h</sup><b><span style="color:deeppink">ɹ</span>eɪ</b>/</td>
+    <td><b><span style="color:#cc0033">underlying</span></b> representation</td>
+  </tr>
+  
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">rule</span>:</b> <b>
+<span style="color:orange">/ɹ/→[ɹ̥] / aspirated _</span>
+</b></td>
+    <td><i><span style="color:deeppink">NA</span></i></td>
+    <td>p<sup>h</sup><b><span style="color:blue">ɹ̥</span></b>eɪ</td>
+    <td><b><span style="color:#cc0033">intermediate</span></b> representation</td>
+  </tr>
+
+  <tr>
+    <td style="background:#f5f3d5; padding:10px"><b><span style="color:green">phonetic form</span></b></td>
+    <td>[<b><span style="color:deeppink">ɹ</span>eɪ</b>]</td>
+    <td>[p<sup>h</sup><b><span style="color:blue">ɹ̥</span></b>eɪ]</td>
+    <td><b><span style="color:#cc0033">surface</span></b> representation</td>
+  </tr>
+</table>
+
+---
+class:middle, center
+<div style="
+  background:#CC0033;
+  color:white;
+  font-size:48px;
+  font-weight:600;
+  padding:40px 0;
+  width:100%;
+  margin:200px auto;
+  text-align:center;
+">
+Phonological Processes
+</div>
+
+---
+## **Phonological Processes**
+<br>
+.pull-left[
+- <b>phonological processes</b>: **typical** changes that speech sounds undergo<br><br>
+- <b>phonological processes</b> explain why we find **particular allophones** in particular contexts<br><br>
+  - they explain **morphological alternations**
+  - <span style="color:green"><i>magic</i></span> --> <span style="color:blue"><i>magician</i></span><br><br>
+  - they also explain many of the **historical sound changes** by which pronunciation has changed over time
+  - <b><i>< knight ></i></b> <span style="color:green">[knixt]</span> --> <span style="color:blue">[najt]</span><br><br>
+- a <b>phonological process</b> can be of one or multiple steps and there are different **types** of rules that can be included in these processes
+]
+.pull-right[
+<img src="../pic/1130/harmony.png" width="90%">
+]
+
+---
+## **Assimilation**
+<br>
+- recall our discussion of how plural morpheme **-s** has multiple pronunciations<br>
+  - <span style="color:green">[s]</span> in <i><b>< cap<span style="color:green">s</span> ></b></i> vs. <span style="color:blue">[z]</span> in <i><b>< cab<span style="color:blue">s</span> ></b></i><br><br>
+- fill in the **features** for each sound segment in the tables below<br><br>
+  - when <span style="color:green">[s]</span> changes to <span style="color:blue">[z]</span>, what **feature** changes?
+  - does that change make the <span style="color:blue">[z]</span> match **more** or **fewer** of the features of the preceding <span style="color:deeppink">[b]</span>?<br><br>
+
+.pull-left[
+<table style="width:100%; padding:10px">
+  <tr>
+    <td colspan="3" style="text-align:center; padding:10px; color:green"><b><i>caps</i> [k<sup>h</sup>æps]</b></td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>feature</b></td>
+    <td style="text-align:center"><span style="color:deeppink"><b>[p]</b></span></td>
+    <td style="text-align:center"><span style="color:green"><b>[s]</b></span></td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>voicing</b></td>
+    <td style="text-align:center; color:white">voiceless</td>
+    <td style="text-align:center; color:white">voiceless</td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>place</b></td>
+    <td style="text-align:center; color:white">bilabial</td>
+    <td style="text-align:center; color:white">alveolar</td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>manner</b></td>
+    <td style="text-align:center; color:white">plosive</td>
+    <td style="text-align:center; color:white">fricative</td>
+  </tr>
+</table>
+]
+.pull-right[
+<table style="width:100%; padding:10px">
+  <tr>
+    <td colspan="3" style="text-align:center; padding:10px; color:blue"><b><i>cabs</i> [k<sup>h</sup>æbz]</b></td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>feature</b></td>
+    <td style="text-align:center"><span style="color:deeppink"><b>[b]</b></span></td>
+    <td style="text-align:center"><span style="color:blue"><b>[z]</b></span></td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>voicing</b></td>
+    <td style="text-align:center; color:white">voiced</td>
+    <td style="text-align:center; color:white">voiced</td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>place</b></td>
+    <td style="text-align:center; color:white">bilabial</td>
+    <td style="text-align:center; color:white">alveolar</td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>manner</b></td>
+    <td style="text-align:center; color:white">plosive</td>
+    <td style="text-align:center; color:white">fricative</td>
+  </tr>
+</table>
+]
+
+---
+## **Assimilation**
+<br>
+- recall our discussion of how plural morpheme **-s** has multiple pronunciations<br>
+  - <span style="color:green">[s]</span> in <i><b>< cap<span style="color:green">s</span> ></b></i> vs. <span style="color:blue">[z]</span> in <i><b>< cab<span style="color:blue">s</span> ></b></i><br><br>
+- fill in the **features** for each sound segment in the tables below<br><br>
+  - when <span style="color:green">[s]</span> changes to <span style="color:blue">[z]</span>, what **feature** changes?
+  - does that change make the <span style="color:blue">[z]</span> match **more** or **fewer** of the features of the preceding <span style="color:deeppink">[b]</span>?<br><br>
+
+.pull-left[
+<table style="width:100%; padding:10px">
+  <tr>
+    <td colspan="3" style="text-align:center; padding:10px; color:green"><b><i>caps</i> [k<sup>h</sup>æps]</b></td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>feature</b></td>
+    <td style="text-align:center"><span style="color:deeppink"><b>[p]</b></span></td>
+    <td style="text-align:center"><span style="color:green"><b>[s]</b></span></td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>voicing</b></td>
+    <td style="text-align:center">voiceless</td>
+    <td style="text-align:center">voiceless</td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>place</b></td>
+    <td style="text-align:center">bilabial</td>
+    <td style="text-align:center">alveolar</td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>manner</b></td>
+    <td style="text-align:center">plosive</td>
+    <td style="text-align:center">fricative</td>
+  </tr>
+</table>
+]
+.pull-right[
+<table style="width:100%; padding:10px">
+  <tr>
+    <td colspan="3" style="text-align:center; padding:10px; color:blue"><b><i>cabs</i> [k<sup>h</sup>æbz]</b></td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>feature</b></td>
+    <td style="text-align:center"><span style="color:deeppink"><b>[b]</b></span></td>
+    <td style="text-align:center"><span style="color:blue"><b>[z]</b></span></td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>voicing</b></td>
+    <td style="text-align:center">voiced</td>
+    <td style="text-align:center">voiced</td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>place</b></td>
+    <td style="text-align:center">bilabial</td>
+    <td style="text-align:center">alveolar</td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>manner</b></td>
+    <td style="text-align:center">plosive</td>
+    <td style="text-align:center">fricative</td>
+  </tr>
+</table>
+]
+
+---
+## **Assimilation**
+.pull-left[
+<table style="width:100%; padding:7px">
+  <tr>
+    <td colspan="3" style="text-align:center; padding:10px; color:green"><b><i>caps</i> [k<sup>h</sup>æps]</b></td>
+  </tr>
+  <tr>
+    <td style="padding:7px"><b>feature</b></td>
+    <td style="text-align:center"><span style="color:deeppink"><b>[p]</b></span></td>
+    <td style="text-align:center"><span style="color:green"><b>[s]</b></span></td>
+  </tr>
+  <tr>
+    <td style="padding:7px"><b>voicing</b></td>
+    <td style="text-align:center"><b><span style="color:#cc0033">voiceless</span></b></td>
+    <td style="text-align:center"><b><span style="color:#cc0033">voiceless</span></b></td>
+  </tr>
+  <tr>
+    <td style="padding:7px"><b>place</b></td>
+    <td style="text-align:center">bilabial</td>
+    <td style="text-align:center">alveolar</td>
+  </tr>
+  <tr>
+    <td style="padding:7px"><b>manner</b></td>
+    <td style="text-align:center">plosive</td>
+    <td style="text-align:center">fricative</td>
+  </tr>
+</table>
+]
+.pull-right[
+<table style="width:100%; padding:7px">
+  <tr>
+    <td colspan="3" style="text-align:center; padding:10px; color:blue"><b><i>cabs</i> [k<sup>h</sup>æbz]</b></td>
+  </tr>
+  <tr>
+    <td style="padding:7px"><b>feature</b></td>
+    <td style="text-align:center"><span style="color:deeppink"><b>[b]</b></span></td>
+    <td style="text-align:center"><span style="color:blue"><b>[z]</b></span></td>
+  </tr>
+  <tr>
+    <td style="padding:7px"><b>voicing</b></td>
+    <td style="text-align:center"><b><span style="color:#cc0033">voiced</span></b></td>
+    <td style="text-align:center"><b><span style="color:#cc0033">voiced</span></b></td>
+  </tr>
+  <tr>
+    <td style="padding:7px"><b>place</b></td>
+    <td style="text-align:center">bilabial</td>
+    <td style="text-align:center">alveolar</td>
+  </tr>
+  <tr>
+    <td style="padding:7px"><b>manner</b></td>
+    <td style="text-align:center">plosive</td>
+    <td style="text-align:center">fricative</td>
+  </tr>
+</table>
+]<br><br>
+
+- plural **-s** changes its **voicing feature** to <b><span style="color:green">match</span></b> that of the <b><span style="color:blue">preceding</span></b> consonant
+  - in caps, it is voiceless to match <b><span style="color:deeppink">[p]</span></b>
+  - in cabs it is voiced to match <b><span style="color:deeppink">[b]</span></b><br><br>
+- this type of change is called **assimilation**: when a sound segment changes to become **more similar** to another nearby sound segment
+  - it can be measured in terms of their **feature**<br><br>
+- here, the plural **-s** morpheme undergoes **voicing assimilation**
+  - it assimilates to the **voicing** of the <b><span style="color:blue">preceding</span></b> consonant [p] or [b]
+
+---
+## **Assimilation Examples**
+<br>
+.pull-left[
+<img src="../pic/1130/assim1.jpg" width="70%">
+<img src="../pic/1130/assim2.jpeg" width="70%">
+]
+.pull-right[
+- <span style="color:blue"><b>English</b></span>: 't' is produced with [p] before a bilabial stop [b]<br><br>
+<i>foo<span style="color:blue"><b>t</b></span><span style="color:green"><b>b</b></span>all → foo<span style="color:#cc0033"><b>[p]</b></span><span style="color:green"><b>b</b></span>all</i><br><br>
+
+<span style="color:blue"><b>/t/ → [p] / __[b]</b></span> (place assimilation)<br><br>
+- <span style="color:#cc0033"><b>Scots Gaelic</b></span>: vowels following nasal consonants are nasalised (indicated by ‘~’)<br><br>
+.pull-left[
+[mõːr] 'big'<br>
+[mũ] 'about'
+]
+.pull-right[
+[nĩ] 'cattle'<br>
+[nẽːl] 'cloud'
+]<br><br>
+
+<span style="color:#cc0033"><b>/V/ → [Ṽ] / C[+nasal] \_</b></span><br>
+<span style="color:#cc0033"><b>/V/ → [Ṽ] / [m, n] \_</b></span> (manner assimilation)
+
+]
+
+---
+## <span style="color:green"><b>Dissimilation</b></span>
+<br>
+.pull-left[
+- the opposite of **assimilation** is <span style="color:green"><b>dissimilation</b></span>
+  - when a sound changes to become **less similar** to another consonant<br><br>
+- <span style="color:green"><b>dissimilation</b></span> of <b><span style="color:green">liquids</span></b> (l and r sounds)<br><br>
+  - <span style="color:deeppink"><b>Latin</b></span> <i><u>pe<span style="color:#cc0033"><b>r</b></span>eg<span style="color:#cc0033"><b>r</b></span>inu</u></i> → <span style="color:blue"><b>English</b></span> <i><u>pi<span style="color:green"><b>l</b></span>g<span style="color:#cc0033"><b>r</b></span>im</u></i><br>
+  <i><u>pilgrim</u></i> is **nativised**, vs. <i><u><b>peregrine</b> falcon</u></i>
+  - the first **[r]** <span style="color:green"><b>dissimilates</b></span> to an <span style="color:green"><b>[l]</b></span> to become less like the second **[r]**<br><br>
+  - <span style="color:deeppink"><b>old Italian</b></span> <i><u>colonello</u></i> →<br>
+ <span style="color:blue"><b>middle French</b></span> <i><u>coronnel</u></i> →<br>
+ <span style="color:orange"><b>modern English</b></span> <i><u>colonel</u></i> [kɜ<span style="color:#cc0033"><b>r</b></span>nə<span style="color:green"><b>l</b></span>]<br><br>
+- in <span style="color:orange"><b>modern English</b></span>, the word <i><u>colonel</u></i> is pronounced with <span style="color:green"><b>dissimilation</b></span> but spelt without <span style="color:green"><b>dissimilation</b></span>
+
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1130/dissim.png" width="80%">
+</div><br><br>
+- also in <span style="color:orange"><b>modern English</b></span>, **[r]** sound is often deleted in words with another **[r]** sound repetition for purposes of <span style="color:green"><b>dissimilation</b></span><br><br>
+  - <i><u>su(**r**)prise</u></i>, <i><u>pa(**r**)ticular</u></i>, <i><u>gove(**r**)nor</u></i>
+]
+
+---
+## <span style="color:deeppink"><b>Insertion (Epenthesis)</b></span>
+<br>
+.pull-left[
+- how are these words pronounced in <span style="color:blue"><b>English</b></span>? <br><br>
+  - <i><u>Gdansk</u></i> (a city in Poland)
+  - <i><u>Tbilisi</u></i> (capital of the republic of Georgia)
+  - <i><u>Ksenia</u></i> (a Slavic first name)<br><br>
+- <span style="color:deeppink"><b>insertion</b></span> or <span style="color:deeppink"><b>epenthesis</b></span> is when a sound segment is **added** to a word
+  - often happens in loanwords that have sound combinations that **violate** the phonology of the target language
+
+<table style="width:100%">
+  <tr>
+    <td style="text-align:left"><i><u>Gdansk</u></i></td>
+    <td style="text-align:center"><i><u>Tbilisi</u></i></td>
+    <td style="text-align:right"><i><u>Ksenia</u></i></td>
+  </tr>
+  <tr>
+    <td style="text-align:left"><i><u>G<span style="color:deeppink"><b>[ə]</b></span>dansk</u></i></td>
+    <td style="text-align:center"><i><u>T<span style="color:deeppink"><b>[ə]</b></span>bilisi</u></i></td>
+    <td style="text-align:right"><i><u>K<span style="color:deeppink"><b>[ə]</b></span>senia</u></i></td>
+  </tr>
+</table><br>
+
+- <span style="color:blue"><b>English</b></span> allows word-initial consonant clusters like ***str-***, compared to some languages
+  - <i><u>stress</u></i> > <span style="color:green"><b>Spanish</b></span> <span style="color:deeppink"><b>e</b></span>s.trés
+  - <i><u>stress</u></i> > <span style="color:orange"><b>Japanese</b></span> s<span style="color:deeppink"><b>u</b></span>.t<span style="color:deeppink"><b>o</b></span>.re.s<span style="color:#cc0033"><b>u</b></span>
+]
+.pull-right[
+<img src="../pic/1130/cat.jpg" width="85%">
+]
+
+
+---
+## <span style="color:deeppink"><b>Insertion (Epenthesis)</b></span>
+<br>
+- another reason <span style="color:deeppink"><b>insertion</b></span> can happen is due to **coarticulation**
+  - **coarticulation**: speech sounds overlap in time, so one sound is influenced by the sounds around it<br><br>
+- try to pronounce this sequence <b>[mʃ]</b>
+- now try to <u>keep your lips</u> closed a little bit long when you pronounce <b>[m]</b>, what do you feel?<br><br>
+
+--
+
+- the overlap part of <b>[m]</b> and <b>[ʃ]</b> sounds like <span style="color:deeppink"><b>[p]</b></span>, which **combines features of both**
+  - <span style="color:deeppink"><b>[p]</b></span> is **voiceless** like <b>[ʃ]</b>
+  - <span style="color:deeppink"><b>[p]</b></span> is <span style="color:green"><b>bilabial</b></span> like <b>[m]</b>
+
+.pull-left[
+<table style="width:100%; padding:7px">
+  <tr>
+    <td colspan="3" style="text-align:center; padding:10px; color:green"><b><i>I'm sure.</i></b></td>
+  </tr>
+  <tr>
+    <td style="padding:7px"><b>feature</b></td>
+    <td style="text-align:center"><span style="color:green"><b>[m]</b></span></td>
+    <td style="text-align:center"><span style="color:blue"><b>[ʃ]</b></span></td>
+  </tr>
+  <tr>
+    <td style="padding:7px"><b>voicing</b></td>
+    <td style="text-align:center">voiced</td>
+    <td style="text-align:center"><b><span style="color:#cc0033">voiceless</span></b></td>
+  </tr>
+  <tr>
+    <td style="padding:7px"><b>place</b></td>
+    <td style="text-align:center"><b><span style="color:green">bilabial</span></b></td>
+    <td style="text-align:center">alveolar</td>
+  </tr>
+  <tr>
+    <td style="padding:7px"><b>manner</b></td>
+    <td style="text-align:center">nasal</td>
+    <td style="text-align:center">fricative</td>
+  </tr>
+</table>
+]
+.pull-right[
+<table style="width:100%; padding:7px">
+  <tr>
+    <td colspan="3" style="text-align:center; padding:10px; color:blue"><b><i>I'm(p)sure.</i></b></td>
+  </tr>
+  <tr>
+    <td style="padding:7px"><b>feature</b></td>
+    <td style="text-align:center"><span style="color:green"><b>[m]</b></span></td>
+    <td style="text-align:center"><span style="color:deeppink"><b>[p]</b></span></td>
+    <td style="text-align:center"><span style="color:blue"><b>[ʃ]</b></span></td>
+  </tr>
+  <tr>
+    <td style="padding:7px"><b>voicing</b></td>
+    <td style="text-align:center">voiced</td>
+    <td style="text-align:center"><b><span style="color:#cc0033">voiceless</span></b></td>
+    <td style="text-align:center"><b><span style="color:#cc0033">voiceless</span></b></td>
+  </tr>
+  <tr>
+    <td style="padding:7px"><b>place</b></td>
+    <td style="text-align:center"><b><span style="color:green">bilabial</span></b></td>
+    <td style="text-align:center"><b><span style="color:green">bilabial</span></b></td>
+    <td style="text-align:center">alveolar</td>
+  </tr>
+  <tr>
+    <td style="padding:7px"><b>manner</b></td>
+    <td style="text-align:center">nasal</td>
+    <td style="text-align:center">plosive</td>
+    <td style="text-align:center">fricative</td>
+  </tr>
+</table>
+]
+
+---
+## <span style="color:deeppink"><b>Insertion (Epenthesis)</b></span>
+<br>
+.pull-left[
+<br><br>
+<img src="../pic/1130/epen.jpg" width="100%">
+]
+.pull-right[
+- similar **coarticulatory effects** can occur in words like:
+  - <i>sen<span style="color:deeppink"><b>[t]</b></span>se</i>, <i>prin<span style="color:deeppink"><b>[t]</b></span>ce</i><br><br>
+- if the overlapping sound is interpreted as **a new segment**, we have <span style="color:deeppink"><b>insertion</b></span><br><br>
+- English words <i><u>tender</i></u> and <i><u>ensemble</i></u> show this type of insertion in their **histories**<br><br>
+  - <span style="color:green"><b>Latin</b></span> <i><u>teneru</i></u> → <i><u>tenru</i></u> →<br>
+  <span style="color:blue"><b>French</b></span> <i><u>ten<span style="color:deeppink"><b>d</b></span>re</i></u> →<br>
+  <span style="color:orange"><b>English</b></span> <i><u>ten<span style="color:deeppink"><b>d</b></span>er</i></u><br><br>
+  - <span style="color:green"><b>Latin</b></span> <i><u>in semel</i></u> 'together' → <i><u>insemle</i></u> →<br>
+  <span style="color:blue"><b>French</b></span> <i><u>ensem<span style="color:deeppink"><b>b</b></span>le</i></u></i></u> →<br>
+  <span style="color:orange"><b>English</b></span> <i><u>ensem<span style="color:deeppink"><b>b</b></span>le</i></u></i></u>
+]
+
+---
+## <span style="color:blue"><b>Deletion (Elision)</b></span>
+<br>
+.pull-left[
+- how is ***and*** pronounced in these phrases? are all the letters pronounced?<br><br>
+  - <i>rock **and** roll</i> → <i>rock <span style="color:blue"><b>[n]</b></span> roll</i><br>
+  - <i>Barnes **and** Noble</i> → <i>Barnes <span style="color:blue"><b>[n]</b></span> Noble</i>
+  - <i>Fast **and** Furious</i> → <i>Fast <span style="color:blue"><b>[n]</b></span> Furious</i><br><br>
+- the opposite of <span style="color:deeppink"><b>insertion</b></span> is <span style="color:blue"><b>deletion</b></span> or <span style="color:blue"><b>elision</b></span>, when a sound is **removed** from a word<br><br>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1130/delete.gif" width="65%">
+</div>
+]
+
+- <span style="color:green"><b>Kazakh</b></span> vowel hiatus resolution: [sa.r**ɯ** **ɑ**r.ba] → [sa.r<span style="color:blue"><b>ɑ</b></span>r.ba] ('yellow trolley')<br><br>
+
+--
+
+- English "**silent letters**" are often historical, where a sound was <span style="color:blue"><b>deleted</b></span> but the spellings are NOT updated
+<div style="text-align:center">
+<i>hous<span style="color:blue"><b>e</b></span></i>, <i><span style="color:blue"><b>k</b></span>nee</i>, <i><span style="color:blue"><b>w</b></span>rit<span style="color:blue"><b>e</b></span></i>, <i>ri<span style="color:blue"><b>gh</b></span>t</i>, <i><span style="color:blue"><b>k</b></span>ni<span style="color:blue"><b>gh</b></span>t</i>
+</div><br>
+
+- sometimes we adapt **loanwords** with complex sound sequences through <span style="color:blue"><b>deletion</b></span></i>
+<div style="text-align:center">
+<span style="color:blue"><b>(p)</b></span></i>sychology, <span style="color:blue"><b>(m)</b></span></i>nemonic, <span style="color:blue"><b>(p)</b></span></i>neumatic, <span style="color:blue"><b>x</b></span></i>ylophone (Greek [ks] > English [z])
+</div>
+
+---
+## <span style="color:purple"><b>Strengthening and Weakening</b></span>
+<br>
+.pull-left[
+- <span style="color:purple"><b>strengthening and weakening</b></span> are processes by which sound segments get "**stronger**" or "**weaker**"
+  - "**stronger**" and "**weaker**" are defined in terms of **sonority**<br><br>
+- what is the difference between <span style="color:green"><b>vowels</b></span> and <span style="color:deeppink"><b>consonants</b></span>?
+  - <span style="color:green"><b>vowels</b></span> = no obstruction of airflow + voiced
+  - <span style="color:deeppink"><b>consonants</b></span> = obstruction of airflow + voiced/voiceless
+]
+.pull-right[
+<img src="../pic/1130/sonority.png" width="100%">]
+]<br><br>
+
+- based on this, if we put <span style="color:green"><b>vowels</b></span> on one side of the **sonority** 'scale', then on the other side, there should be a <u>voiceless sound with greatest obstruction</u> (**most un-vowel-like**)
+  - what is the most "un-vowel-like" of the following sounds: [n], [l], [w], [s], [t]?
+
+---
+## <span style="color:purple"><b>Strengthening and Weakening</b></span>
+<br>
+- using this logic, we can arrange speech sounds on a scale from **most vowel-like** (most sonority) to
+**least vowel-like** (least sonority) - <span style="color:purple"><b>sonority scale</b></span> or <span style="color:purple"><b>sonority hierarchy</b></span><br><br>
+
+<table style="width:100%; border-collapse:collapse; font-size:22px; color:#555; border:1.5px solid #999; background:#f3f3f3;">
+  <tr>
+    <td style="padding:8px 10px; border-bottom:1px solid #999; vertical-align:top;">
+      <div style="display:flex; justify-content:space-between; line-height:1.35;">
+        <div style="text-align:left;">
+          &lt; <b>Higher sonority</b><br>
+          &lt; More vowel-like
+        </div>
+        <div style="text-align:right;">
+          <b>Lower sonority</b> &gt;<br>
+          More consonant-like &gt;
+        </div>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="padding:0;">
+      <table style="width:100%; border-collapse:collapse; font-size:22px; color:#555;">
+        <tr>
+          <td style="width:50%; text-align:center; padding:6px 0; border-right:1px solid #999;">voiced</td>
+          <td style="width:50%; text-align:center; padding:6px 0;">voiceless</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table><br>
+
+<ul>
+<li><span style="color:#cc0033"><b>voiced</b></span> sounds are also considered to have <span style="color:purple"><b>higher</b></span> sonority than <span style="color:#cc0033"><b>voiceless</b></span> sounds</li>
+</ul><br>
+
+<table style="width:100%; border-collapse:collapse; font-size:22px; border:2px solid #999;">
+  <!-- Top description row -->
+  <tr style="background:#f2f2f2;">
+    <td colspan="7" style="padding:12px; border-bottom:1px solid #999;">
+      <div style="display:flex; justify-content:space-between;">
+        
+        <!-- Left side -->
+        <div style="text-align:left;">
+          &lt; <b>Higher sonority</b><br>
+          &lt; More vowel-like<br>
+          &lt; Less obstruction of airflow
+        </div>
+
+        <!-- Right side -->
+        <div style="text-align:right;">
+          <b>Lower sonority</b> &gt;<br>
+          More consonant-like &gt;<br>
+          Greater obstruction of airflow &gt;
+        </div>
+
+      </div>
+    </td>
+  </tr>
+
+  <!-- Category row -->
+  <tr style="background:#e6e6e6; text-align:center;">
+    <td style="padding:10px; border:1px solid #999;">vowels</td>
+    <td style="padding:10px; border:1px solid #999;">glides</td>
+    <td style="padding:10px; border:1px solid #999;">liquids</td>
+    <td style="padding:10px; border:1px solid #999;">nasals</td>
+    <td style="padding:10px; border:1px solid #999;">fricatives</td>
+    <td style="padding:10px; border:1px solid #999;">affricates</td>
+    <td style="padding:10px; border:1px solid #999;">stops</td>
+  </tr>
+
+</table>
+
+---
+## <span style="color:purple"><b>Strengthening and Weakening</b></span>
+<br>
+<table style="width:100%; border-collapse:collapse; font-size:22px; color:#555; background:#f3f3f3; border:1.5px solid #999;">
+
+  <!-- top -->
+  <tr>
+    <td colspan="7" style="padding:8px 10px; border-bottom:1px solid #999;">
+      <div style="display:flex; justify-content:space-between;">
+        <div>
+          &lt; <b>Higher sonority</b><br>
+          &lt; More vowel-like
+        </div>
+        <div style="text-align:right;">
+          <b>Lower sonority</b> &gt;<br>
+          More consonant-like &gt;
+        </div>
+      </div>
+    </td>
+  </tr>
+
+  <!-- categories -->
+  <tr>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">vowels</td>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">glides</td>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">liquids</td>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">nasals</td>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">fricatives</td>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">affricates</td>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">stops</td>
+  </tr>
+
+  <!-- voiced/voiceless (true center split) -->
+  <tr>
+    <td colspan="7" style="padding:0; border-top:1px solid #999;">
+      <div style="display:flex; width:100%;">
+        <div style="width:50%; text-align:center; padding:6px 0; border-right:1px solid #999;">
+          voiced
+        </div>
+        <div style="width:50%; text-align:center; padding:6px 0;">
+          voiceless
+        </div>
+      </div>
+    </td>
+  </tr>
+</table><br>
+
+.pull-left[
+- if a <span style="color:deeppink"><b>consonant</b></span> changes to <span style="color:purple"><b>decrease in sonority</b></span>, it is called <span style="color:purple"><b>strengthening</b></span> or <span style="color:purple"><b>fortition</b></span><br>
+  - because the <span style="color:deeppink"><b>consonant</b></span> is becoming **more** consonant-like<br><br>
+- some <span style="color:blue"><b>American English</b></span> varieties <u>th-stopping</u><br>
+<div style="text-align:center">
+(fricative → stop)
+</div>
+  
+.pull-left[
+<div style="text-align:center">
+<i>with</i><br>
+<i>them</i>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+
+[wɪ<span style="color:purple"><b>θ</b></span>] → [wɪ<span style="color:purple"><b>t</b></span>]<br>
+[<span style="color:purple"><b>ð</b></span>ɛm] → [<span style="color:purple"><b>d</b></span>ɛm]
+</div>
+]
+]
+.pull-right[
+- if a <span style="color:deeppink"><b>consonant</b></span> changes to <span style="color:purple"><b>increase in sonority</b></span>, it is called <span style="color:purple"><b>weakening</b></span> or <span style="color:purple"><b>lenition</b></span><br>
+  - because the <span style="color:deeppink"><b>consonant</b></span> is becoming **less** consonant-like<br><br>
+- <span style="color:blue"><b>American English</b></span> <u>flapping</u><br>
+<div style="text-align:center">
+(<span style="color:#cc0033"><b>/t/</b></span> becomes voiced and a non-stop)
+</div>
+
+.pull-left[
+<div style="text-align:center">
+<i>water</i><br>
+<i>butter</i><br>
+<i>better</i>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+[wɔ<span style="color:purple"><b>t</b></span>ɹ̩] → [wɔ<span style="color:purple"><b>ɾ</b></span>ɹ̩]<br>
+[bʌ<span style="color:purple"><b>t</b></span>ɹ̩] → [bʌ<span style="color:purple"><b>ɾ</b></span>ɹ̩]<br>
+[bɛ<span style="color:purple"><b>t</b></span>ɹ̩] → [bɛ<span style="color:purple"><b>ɾ</b></span>ɹ̩]
+</div>
+]
+]<br>
+
+- for <span style="color:purple"><b>vowels</b></span>, opposite is true: **more** sonority = vowel <span style="color:purple"><b>strengthening</b></span>, **less** sonority = vowel <span style="color:purple"><b>weakening</b></span>
+
+
+---
+## <span style="color:purple"><b>Strengthening and Weakening</b></span>
+<br>
+<table style="width:100%; border-collapse:collapse; font-size:22px; color:#555; background:#f3f3f3; border:1.5px solid #999;">
+
+  <!-- top -->
+  <tr>
+    <td colspan="7" style="padding:8px 10px; border-bottom:1px solid #999;">
+      <div style="display:flex; justify-content:space-between;">
+        <div>
+          &lt; <b>Higher sonority</b><br>
+          &lt; More vowel-like
+        </div>
+        <div style="text-align:right;">
+          <b>Lower sonority</b> &gt;<br>
+          More consonant-like &gt;
+        </div>
+      </div>
+    </td>
+  </tr>
+
+  <!-- categories -->
+  <tr>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">vowels</td>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">glides</td>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">liquids</td>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">nasals</td>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">fricatives</td>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">affricates</td>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">stops</td>
+  </tr>
+
+  <!-- voiced/voiceless (true center split) -->
+  <tr>
+    <td colspan="7" style="padding:0; border-top:1px solid #999;">
+      <div style="display:flex; width:100%;">
+        <div style="width:50%; text-align:center; padding:6px 0; border-right:1px solid #999;">
+          voiced
+        </div>
+        <div style="width:50%; text-align:center; padding:6px 0;">
+          voiceless
+        </div>
+      </div>
+    </td>
+  </tr>
+
+</table><br><br>
+
+.pull-left[
+<span style="color:green"><b>Spanish</b></span> <span style="color:#cc0033"><b>/d/</b></span> is pronounced with allophone <span style="color:purple"><b>[ð]</b></span> after a vowel: <span style="color:deeppink"><b>/d/ → [ð] / V_</b></span><br>
+
+.pull-left[
+1. <i><span style="color:#cc0033"><b>d</b></span>os</i> 'two'
+2. <i>mita<span style="color:#cc0033"><b>d</b></span></i> 'half'
+3. <i>asa<span style="color:#cc0033"><b>d</b></span>o</i> 'roast'
+]
+.pull-right[
+[<span style="color:blue"><b>d</b></span>os]<br>
+[mita<span style="color:purple"><b>ð</b></span>]<br>
+[asa<span style="color:purple"><b>ð</b></span>o]
+]
+]
+.pull-right[
+<span style="color:blue"><b>German</b></span> <span style="color:#cc0033"><b>/d/</b></span> is pronounced with allophone <span style="color:purple"><b>[t]</b></span> at the end of a word: <span style="color:deeppink"><b>/d/ → [t] / _#</b></span><br>
+
+.pull-left[
+1. <i><span style="color:#cc0033"><b>d</b></span>er</i> 'the'
+2. <i>Ba<span style="color:#cc0033"><b>d</b></span></i> 'bath'
+3. <i>Wal<span style="color:#cc0033"><b>d</b></span></i> 'forest'
+]
+.pull-right[
+[<span style="color:blue"><b>d</b></span>ɛʁ̯]<br>
+[baː<span style="color:purple"><b>t</b></span>]<br>
+[val<span style="color:purple"><b>t</b></span>]
+]
+]<br><br>
+--
+
+.pull-left[
+<span style="color:#cc0033"><b>/d/</b></span> → <span style="color:purple"><b>[ð]</b></span>: stop → fricative<br>
+- increase in sonority → weaker<br>→ <span style="color:purple"><b>weakening</b></span>
+]
+.pull-right[
+<span style="color:#cc0033"><b>/d/</b></span> → <span style="color:purple"><b>[t]</b></span>: voiced → voiceless<br>
+- decrease in sonority → stronger<br>→ <span style="color:purple"><b>strengthening</b></span>
+]<br>
+
+
+
+---
+class: center, middle
+**Assignment VIII** (the last) is due this Friday (**Dec 4th**)<br><br>
+<span style="color:green"><b>continue reading</b></span> - **Phonology**: The Function and Patterning of Sounds<br>
+in O'Grady et al.'s *Contemporary Linguistics: An Introduction*<br><br>
+<img src="../pic/1130/fine.jpg" width="55%">
+<br><br>
+Slides created via the R package [**xaringan**](https://github.com/yihui/xaringan).

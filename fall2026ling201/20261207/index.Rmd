@@ -1,0 +1,468 @@
+---
+title: "**Final Review**"
+author: "Merlin Balkhash"
+institute: "Department of Linguistics, Rutgers University"
+date: "2026/12/07 (updated: `r Sys.Date()`)"
+output:
+  xaringan::moon_reader:
+    css: ["rutgers", "rutgers-fonts"]
+    lib_dir: libs
+    includes:
+      after_body: [nav.html, header.html]
+    nature:
+      ratio: "16:9"
+      highlightStyle: github
+      highlightLines: true
+      countIncrementalSlides: false
+      
+---
+class: center, middle
+## Please pick up your **name card** from the front
+<br><br>
+## **office hours**: Mondays, 2:00-3:00 pm<br>
+## Basement, Room 003, **Linguistics Building**
+
+---
+.pull-left[
+## **Course Evaluation**
+<div style="text-align:center">
+<br><br>
+<h3><a href="https://go.blueja.io/o0v8kdEfwkaB1s5GQbi6Mg" style="color:green"><b><u>course evaluation link</u></b></a></h3>
+<br><br>
+<h3><b><span style="color:blue">please take a few minutes to complete the survey</span><br><span style="color:orange">feedback is important</span></b></h3>
+<br><br>
+<h3><b><span style="color:deeppink">thank you all for being this talented and genius</span></b></h3>
+</div>
+]
+.pull-right[
+<br><br>
+<div style="text-align:center">
+<img src="../pic/1207/qr.png" width="80%">
+</div>
+]
+
+---
+## **Topics in Semantics**
+<br>
+.pull-left[
+- <b>lexical Semantics</b>
+  - literal meaning vs. compositional semantics
+  - sense vs. reference
+- <b>semantic relations</b>
+  - synonym
+  - hypernym/hyponym
+  - antonym
+- <b>proposition and truth value</b>
+- **entailment**
+  - logical entailment
+  - world-specific entailment
+  - mutual entailment
+- **presupposition**
+- **set theory**
+  - set and elements
+  - cardinality
+]
+.pull-right[
+- <b>set notations</b>
+  - predicate notation
+  - list notation
+  - venn diagram notation
+- **set relations**
+  - equal
+  - (proper) subset
+  - set relations in natural languages
+- **set operations**
+  - union (∪)
+  - intersection (∩)
+  - difference (-)
+  - complement (')
+  - set operations in natural languages
+- **semantics of quantifiers**
+]
+
+---
+## **Semantics: Lion King Universe**
+<br>
+write out the **lexical meaning** of these words using **predicate notation**<br><br>
+.pull-left[
+1. lion				
+  [[lion]] = L = { x | x is lion } <br><br>
+2. warthog<br><br>
+3. brown<br><br>
+4. meerkat<br><br>
+5. smile<br><br>
+6. ferocious
+]
+.pull-right[
+<img src="../pic/1207/simba.png" width="75%">
+]
+
+---
+## **Semantics: Lion King Universe**
+<br>
+write out the **compositional meaning** of these sentences using **set theory** and decide the **truth value**<br><br>
+.pull-left[
+1. Timon is a warthog.
+
+  [[Timon]] ∈ [[warthog]] <br><br>			
+2. Simba is brown.<br><br>
+3. Meerkats are ferocious.<br><br>
+4. Pumbaa smiles.<br><br>
+5. Lions are not meerkats.<br><br>
+]
+.pull-right[
+<img src="../pic/1207/simba.png" width="75%">
+]
+
+---
+## **Semantics: Lion King Universe**
+<br>
+write out the **compositional meaning** of these sentences using **set theory** <br><br>
+.pull-left[
+1. Simba is a cute lion.<br><br>
+2. Lions are ferocious creatures.<br><br>
+3. Pumbaa is smelly.<br><br>
+4. Adult lions roar.<br><br>
+5. Young lions are adorable animals.<br><br>
+6. Pumbaa is not a sarcastic meerkat.<br><br>
+7. Timon and Pumbaa are friendly.<br><br>
+8. Lions and warthogs are ferocious.<br><br>
+6-8 are **tricky**!
+]
+.pull-right[
+<img src="../pic/1207/simba.png" width="75%">
+]
+  
+Pragmatics
+  implied meaning
+Phonentics
+Phonology
+
+---
+## **Topics in Pragmatics**
+<br><br>
+## <span style="color:green"><b>Implicature</b></span><br>
+### Gricean Maxims<br>
+### implicature cancelling and reinforcing<br><br><br>
+## <span style="color:blue"><b>Presuposition</b></span>
+### common ground
+### presupposition triggers
+
+
+
+---
+### **Phonetics: Categories to Differentiate Consonants**
+<br>
+<div style="text-align:center;">
+<img src="../pic/1207/ipacons.png" width="70%">
+</div>
+<br>
+
+<span style="color:deeppink"><b>columns</b></span> - <span style="font-variant: small-caps; color:green">place</span> - where the obstruction of airflow in the vocal tract is<br><br>
+<span style="color:deeppink"><b>row</b></span> - <span style="font-variant: small-caps; color:green">manner</span> - what type of obstruction of airflow occurs<br><br>
+in a <span style="color:deeppink"><b>single cell</b></span> - <span style="font-variant: small-caps; color:green">voicing</span> - whether the vocal cords vibrate or not (the right is <i>voiced</i>)<br><br>
+
+<div style="text-align:center;">
+  <a href="https://www.ipachart.com"><span style="color:deeppink"><b>IPA clickable chart</b></span></a>
+</div>
+
+---
+## **Phonetics: Categories to Differentiate Vowels**
+<br>
+<div style="text-align:center;">
+<img src="../pic/1207/ipavowel4.png" width="35%">
+</div>
+<br>
+<b>in terms of the</b> tongue position<br><br>
+<span style="color:deeppink"><b>horizontally</b></span> - <span style="font-variant: small-caps; color:green">height</span> - the **height** of the tongue in the oral cavity<br><br>
+<span style="color:deeppink"><b>vertically</b></span> - <span style="font-variant: small-caps; color:green">backness</span> - the **backness** of the tongue in the oral cavityoccurs<br><br>
+in a <span style="color:deeppink"><b>pair</b></span> - <span style="font-variant: small-caps; color:green">roundedness</span> - whether the lips are **rounded** (the right is <i>voiced</i>)<br><br>
+
+---
+## **Phonetics: Get Familiar with English Sounds**
+<br>
+<img src="../pic/1207/engcon.png" width="100%">
+
+---
+## **Phonetics: Identifying Consonants**
+<br>
+give a full description for <span style="color:deeppink"><b>voicing</b></span>, <span style="color:green"><b>place</b></span>, and <span style="color:blue"><b>manner</b></span> of **each consonant** in the following words and give the corresponding **IPA** symbol <br><br>
+.pull-left[
+move<br><br>
+cloth<br><br>
+gosh<br>
+]
+.pull-right[
+hide<br><br>
+stove<br><br>
+bank<br>
+]
+<div style="text-align:center;">
+<img src="../pic/1207/ipacons1.png" width="70%">
+</div>
+
+
+---
+## **Phonetics: Identifying Consonants**
+<br>
+give a full description for <span style="color:deeppink"><b>voicing</b></span>, <span style="color:green"><b>place</b></span>, and <span style="color:blue"><b>manner</b></span> of **each consonant** in the following words and give the corresponding **IPA** symbol <br><br>
+.pull-left[
+move<span style="color:white">-----</span><b>[m]</b>: <span style="color:deeppink"><b>voiced</b></span> <span style="color:green"><b>bilabial</b></span> <span style="color:blue"><b>nasal</b></span><br>
+<span style="color:white">move-----</span><b>[v]</b>: <span style="color:deeppink"><b>voiced</b></span> <span style="color:green"><b>labio-dental</b></span> <span style="color:blue"><b>fricative</b></span><br><br>
+cloth<span style="color:white">------</span><b>[k]</b>: <span style="color:deeppink"><b>voiceless</b></span> <span style="color:green"><b>velar</b></span> <span style="color:blue"><b>stop</b></span><br>
+<span style="color:white">cloth------</span><b>[l]</b>: <span style="color:deeppink"><b>voiced</b></span> <span style="color:green"><b>alveolar</b></span> <span style="color:blue"><b>lateral approximant</b></span><br>
+<span style="color:white">cloth------</span><b>[θ]</b>: <span style="color:deeppink"><b>voiceless</b></span> <span style="color:green"><b>dental</b></span> <span style="color:blue"><b>fricative</b></span><br><br>
+gosh<span style="color:white">------</span><b>[g]</b>: <span style="color:deeppink"><b>voiced</b></span> <span style="color:green"><b>velar</b></span> <span style="color:blue"><b>stop</b></span><br>
+<span style="color:white">gosh------</span><b>[ʃ]</b>: <span style="color:deeppink"><b>voiceless</b></span> <span style="color:green"><b>post-alveolar</b></span> <span style="color:blue"><b>fricative</b></span><br><br>
+]
+.pull-right[
+hide<span style="color:white">------</span><b>[h]</b>: <span style="color:deeppink"><b>voiceless</b></span> <span style="color:green"><b>glottal</b></span> <span style="color:blue"><b>fricative</b></span><br>
+<span style="color:white">hide------</span><b>[d]</b>: <span style="color:deeppink"><b>voiced</b></span> <span style="color:green"><b>bilabial</b></span> <span style="color:blue"><b>stop</b></span><br><br>
+stove<span style="color:white">-----</span><b>[s]</b>: <span style="color:deeppink"><b>voiceless</b></span> <span style="color:green"><b>alveolar</b></span> <span style="color:blue"><b>fricative</b></span><br>
+<span style="color:white">stove-----</span><b>[t]</b>: <span style="color:deeppink"><b>voiceless</b></span> <span style="color:green"><b>alveolar</b></span> <span style="color:blue"><b>stop</b></span><br>
+<span style="color:white">stove-----</span><b>[v]</b>: <span style="color:deeppink"><b>voiced</b></span> <span style="color:green"><b>labio-dental</b></span> <span style="color:blue"><b>fricative</b></span><br><br>
+bank<span style="color:white">------</span><b>[b]</b>: <span style="color:deeppink"><b>voiced</b></span> <span style="color:green"><b>bilabial</b></span> <span style="color:blue"><b>stop</b></span><br>
+<span style="color:white">bank------</span><b>[ŋ]</b>: <span style="color:deeppink"><b>voiced</b></span> <span style="color:green"><b>velar</b></span> <span style="color:blue"><b>nasal</b></span><br>
+<span style="color:white">bank------</span><b>[k]</b>: <span style="color:deeppink"><b>voiceless</b></span> <span style="color:green"><b>velar</b></span> <span style="color:blue"><b>stop</b></span><br><br>
+]
+
+
+
+---
+## **Phonetics: Identifying Vowels**
+<br>
+.pull-left[
+(1) identify which **vowels** are in the following words<br>
+(2) give the **IPA** symbol for them<br>
+(3) define them using the big three **features**
+<br><br>
+<div style="text-align:center;">
+<img src="../pic/1207/avowels.png" width="95%">
+</div>
+]
+.pull-right[
+1. cat<br><br>
+2. kit<br><br>
+3. red<br><br>
+4. reed<br><br>
+5. pot<br><br>
+6. boot<br><br>
+7. cut<br><br>
+8. should<br><br>
+9. fork
+]
+
+---
+## **Phonetics: Identifying Vowels**
+<br>
+.pull-left[
+(1) identify which **vowels** are in the following words<br>
+(2) give the **IPA** symbol for them<br>
+(3) define them using the big three **features**
+<br><br>
+<div style="text-align:center;">
+<img src="../pic/1207/avowels.png" width="95%">
+</div>
+]
+.pull-right[
+1. cat **æ**<span style="color:white">--------</span>[-high, +low, -back, -round]<br><br>
+2. kit **ɪ**<span style="color:white">----------</span><span style="color:green">[+high, -low, -back, -round]</span><br><br>
+3. red **ɛ**<span style="color:white">---------</span>[-high, -low, -back, -round]<br><br>
+4. reed **i**<span style="color:white">--------</span><span style="color:green">[+high, -low, -back, -round]</span><br><br>
+5. pot **ɑ**<span style="color:white">---------</span>[-high, +low, +back, -round]<br><br>
+6. boot **u**<span style="color:white">--------</span><span style="color:blue">[+high, -low, +back, +round]</span><br><br>
+7. cut **ʌ**<span style="color:white">----------</span>[-high, +low, +back, -round]<br><br>
+8. should **ʊ**<span style="color:white">------</span><span style="color:blue">[+high, -low, +back, +round]</span><br><br>
+9. fork **ɔ**<span style="color:white">---------</span>[-high, -low, +back, +round]
+]
+
+---
+### **Phonology: Contrastive/Complementary Distribution**
+<br>
+- <span style="color:green"><b>metaphorically, contrastive distribution:</b></span><br>
+
+.pull-left[
+<div style="text-align:center">
+<img src="../pic/1207/batman.png" width="60%">
+<h3>Batman</h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1207/superman.png" width="60%">
+<h3>Superman</h3>
+</div>
+]<br><br>
+
+<ul>
+<li><b><span style="color:deeppink">metaphorically, complementary distribution:</span></b></li>
+</ul>
+
+.pull-left[
+<div style="text-align:center">
+<img src="../pic/1207/clark.png" width="60%"><br>
+<h3>Clark Kent</h3>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/1207/superman.png" width="60%"><br>
+<h3>Superman</h3>
+</div>
+]
+
+---
+class: center, middle
+### phones in <span style="color:blue">contrastive</span> distribution: **phonemes**<br><br>
+### phones in <span style="color:green">complementary</span> distribution: **allophones**<br>
+### of the same phoneme<br><br><br>
+
+### **phonemes** and **allophones** are phonological concepts<br>
+### **phones** are phonetic concepts
+
+---
+## **Phonology: How Do We Find Phonemes?**
+<br>
+<div style="text-align:center; width: 50%; background:deeppink; padding:15px; color: white; margin: 0 auto">
+list the contexts for segments in questions<br>
+are there minimal pairs?
+</div>
+
+.pull-left[
+.pull-right[
+<div style="text-align:center; color:orange">
+⬇
+</div>
+<div style="text-align:center; width: 33%; background:blue; color: white; margin: 0 auto">
+yes
+</div>
+<div style="text-align:center; color:orange">
+⬇
+</div>
+]
+]
+.pull-right[
+.pull-left[
+<div style="text-align:center; color:orange">
+⬇
+</div>
+<div style="text-align:center; width: 33%; background:blue; color: white; margin: 0 auto">
+no<br>
+</div>
+<div style="text-align:center; color:orange">
+⬇
+</div>
+]
+]
+
+.pull-left[
+.pull-right[
+<div style="text-align:center; width: 100%; background:#CC0033; padding:20px; color: white; margin: 0 auto">
+<u>contrastive</u> distribution
+</div><br>
+
+<div style="text-align:center; width: 100%; background:#CC0033; padding:20px; color: white; margin: 0 auto">
+<u>contrastive</u> relation
+</div><br>
+
+<div style="text-align:center; width: 100%; background:#CC0033; padding:20px; color: white; margin: 0 auto">
+separate <u>phonemes</u>
+</div>
+]
+]
+
+.pull-right[
+.pull-left[
+<div style="text-align:center; width: 100%; background:green; padding:20px; color: white; margin: 0 auto">
+<u>complementary</u> distribution
+</div><br>
+
+<div style="text-align:center; width: 100%; background:green; padding:20px; color: white; margin: 0 auto">
+<u>allophonic</u><br>
+relation
+</div><br>
+
+<div style="text-align:center; width: 100%; background:green; padding:20px; color: white; margin: 0 auto">
+<u>allophones</u> of the same phonemes
+</div>
+]
+]
+
+
+---
+.pull-left[
+## **Phonology: Italian**
+<br>
+consider this data from Italian, and do a phonemic analysis on **two** pairs of sounds <span style="color:orange">[i]</span>-<span style="color:blue">[ɛ]</span> and <span style="color:green">[n]</span>-<span style="color:deeppink">[ŋ]</span>: <br><br>
+- are the two sounds in complementary or contrastive **distribution**?<br>
+- are the two sounds separate **phonemes** or **allophones** of the same phoneme in Italian?<br>
+- if they are **allophones**, what is the phonological rule for the change?
+]
+
+
+.pull-right[
+<br>
+.pull-left[
+.pull-left[
+[t<span style="color:orange"><b>i</b></span><span style="color:green"><b>n</b></span>ta]<br><br>
+[t<span style="color:blue"><b>ɛ</b></span><span style="color:green"><b>n</b></span>da]<br><br>
+[<span style="color:green"><b>n</b></span>eɾo]<br><br>
+[da<span style="color:green"><b>n</b></span>tsa]<br><br>
+[dʒ<span style="color:blue"><b>ɛ</b></span><span style="color:green"><b>n</b></span>te]<br><br>
+[sapo<span style="color:green"><b>n</b></span>e]
+]
+.pull-right[
+'*dye*'<br><br>
+'*tent*'<br><br>
+'*black*'<br><br>
+'*dance*'<br><br>
+'*people*'<br><br>
+'*soap*'
+]
+]
+.pull-right[
+.pull-left[
+[t<span style="color:orange"><b>i</b></span><span style="color:deeppink"><b>ŋ</b></span>go]<br><br>
+[t<span style="color:blue"><b>ɛ</b></span><span style="color:deeppink"><b>ŋ</b></span>go]<br><br>
+[fu<span style="color:deeppink"><b>ŋ</b></span>go]<br><br>
+[bja<span style="color:deeppink"><b>ŋ</b></span>ka]<br><br>
+[a<span style="color:deeppink"><b>ŋ</b></span>ke]<br><br>
+[fa<span style="color:deeppink"><b>ŋ</b></span>go]
+]
+'*I dye*'<br><br>
+'*I keep*'<br><br>
+'*mushroom*'<br><br>
+'*white*'<br><br>
+'*also*'<br><br>
+'*mud*'
+]
+]<br><br>
+
+--
+<div style="text-align:center; font-size:30px">
+<span style="color:orange">[i]</span> and <span style="color:blue">[ɛ]</span> are in <span style="color:#cc0033"><b>contrastive</b></span> distribution
+</div><br>
+
+--
+<div style="text-align:center; font-size:30px">
+<span style="color:green">[n]</span> and <span style="color:deeppink">[ŋ]</span> are in <span style="color:#cc0033"><b>complementary</b></span> distribution<br>
+<span style="color:purple"><b>/n/ → [ŋ] / _ a velar consonant</b></span><br>
+what kind of <span style="color:blue"><b>phonological process</b></span> is this?
+</div>
+
+---
+class: center, middle
+We can still have the last office hour next Monday (**Dec 14**), but<br>
+I will still be ***available by appointment***!<br><br>
+the last day to submit a late assignment is **Dec 13**<br><br>
+the final exam is on **Dec 22** at **12:00 - 03:00 pm** in our classroom<br><br>
+<img src="../pic/1207/ur.png" width="27%"><img src="../pic/1207/fine.jpg" width="50%">
+
+---
+class: center, middle
+## **THANK YOU!**
+<br><br><br>
+## <b><span style="color:green">GOOD LUCK WITH EVERYTHING!</span></b>
+<br><br>
+Merlin Balkhash, Dec 07, 2026<br><br>
+Slides created via the R package [**xaringan**](https://github.com/yihui/xaringan).

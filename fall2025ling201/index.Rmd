@@ -1,0 +1,86 @@
+---
+title: "Introduction to Linguistic Theories"
+subtitle: "(Recitation Sessions)"
+date: "Fall, 2025"
+output:
+  html_document:
+    css: styles.css
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+<style>
+a {
+  color: red;
+  text-decoration: none;
+}
+a:hover {
+  color: grey;
+  text-decoration: underline;
+}
+</style>
+
+This is an R Markdown document serving as the directory. You could find links to the slides of the <b>recitation sessions</b> for the course *Introduction to Lingusitic Theories* (Fall, 2025). Dates listed for in each line are for recitation sessions and lecture sessions are two days before those days in the same week.
+
+<br><br>
+
+#### **Week 01**: [Introduction](https://merlinudinov.github.io/ling201recitation/20250905) (Sept 05)
+<br>
+
+#### **Week 02**: [Morphology I](https://merlinudinov.github.io/ling201recitation/20250912) (Sep 12)
+<br>
+
+#### **Week 03**: [Morphology II](https://merlinudinov.github.io/ling201recitation/20250919) (Sep 19)
+Homework 1 due: <u>11:59 p.m., Sep 21, 2025</u>
+<br><br>
+
+#### **Week 04**: [Syntax I](https://merlinudinov.github.io/ling201recitation/20250926) (Sep 26)
+Homework 2 due: <u>11:59 p.m., Sep 28, 2025</u>
+<br><br>
+
+#### **Week 05**: [Syntax II](https://merlinudinov.github.io/ling201recitation/20251003) (Oct 03)
+Homework 3 due: <u>11:59 p.m., Oct 05, 2025</u>
+<br><br>
+
+#### **Week 06**: Midterm Exam (Oct 10)
+- <span style="color:red"><b>Date</b></span>: <u>October 10th, 2025 (Friday)</u> <br>
+- <span style="color:red"><b>Time</b></span>: <u>10:20 am – 11:40 am</u> <br>
+- <span style="color:red"><b>Venue</b></span>: <u>Graduate School of Education, Rm 025B</u> ([ED-025B](https://dcs.rutgers.edu/classrooms/graduate-school-education-room-025b))
+<br><br>
+
+#### **Week 07**: [Semantics I](https://merlinudinov.github.io/ling201recitation/20251017) (Oct 17)
+<br>
+
+#### **Week 08**: [Semantics II](https://merlinudinov.github.io/ling201recitation/20251024) (Oct 24)
+Homework 4 due: <u>11:59 p.m., Oct 26, 2025</u>
+<br><br>
+
+#### **Week 09**: [Pragmatics](https://merlinudinov.github.io/ling201recitation/20251031) (Oct 31)
+Homework 5 due: <u>11:59 p.m., Nov 02, 2025</u>
+<br><br>
+
+#### **Week 10**: [Phonetics I](https://merlinudinov.github.io/ling201recitation/20251107) (Nov 07)
+Homework 6 due: <u>11:59 p.m., Nov 09, 2025</u>
+<br><br>
+
+#### **Week 11**: [Phonetics II](https://merlinudinov.github.io/ling201recitation/20251114) (Nov 14)
+<br>
+
+#### **Week 12**: [Phonology I](https://merlinudinov.github.io/ling201recitation/20251121) (Nov 21)
+Homework 7 due: <u>11:59 p.m., Nov 23, 2025</u>
+<br><br>
+
+#### **Week 13**: Thanksgiving Worksheet (Nov 26)
+Thanksgiving adjustment: recitation class is on **Wednesday** and asynchronous
+<br><br>
+
+#### **Week 14**: [Phonology II](https://merlinudinov.github.io/ling201recitation/20251205) (Dec 05)
+Homework 8 due: <u>11:59 p.m., Dec 07, 2025</u>
+<br><br>
+
+#### **Week 16**: Final Exam (Dec 19)
+- <span style="color:red"><b>Date</b></span>: <u>December 19th, 2025 (Friday)</u> <br>
+- <span style="color:red"><b>Time</b></span>: <u>12:00 – 3:00 pm</u> <br>
+- <span style="color:red"><b>Venue</b></span>: <u>Academic Building, Rm 1180</u> ([ABE-1180](https://dcs.rutgers.edu/classrooms/rutgers-academic-building-east-wing-room-1180))

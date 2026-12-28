@@ -1,0 +1,1439 @@
+---
+title: "**Phonology IV**"
+author: "Merlin Balkhash"
+institute: "Department of Linguistics, Rutgers University"
+date: "2026/04/27 (updated: `r Sys.Date()`)"
+output:
+  xaringan::moon_reader:
+    css: ["rutgers", "rutgers-fonts"]
+    lib_dir: libs
+    includes:
+      after_body: [nav.html, header.html]
+    nature:
+      ratio: "16:9"
+      highlightStyle: github
+      highlightLines: true
+      countIncrementalSlides: false
+      
+---
+class: center, middle
+## Please pick up your **name card** from the front
+<br><br>
+## **office hours**: Thursdays, 1:00-2:00 pm<br>
+## Basement, Room 003, **Linguistics Building**
+
+---
+## **Previously on 201: Phonological Processes**
+<br>
+.pull-left[
+**assimilation**
+- a sound segment changes to become <span style="color:blue"><b>more similar</b></span> to another nearby sound segment
+- we can measure in terms of comparing their features
+- <b>English</b> plural /-s/ → [z] after a <span style="color:green"><b>voiced</b></span> stop
+  - [k<sup>h</sup>æt**s**], vs. [dɔg**z**]<br><br>
+
+**dissimilation**
+- a sound changes to become <span style="color:blue"><b>less similar</b></span> to another segment
+- <b>Latin</b> to <b>English</b> loanword
+  - [pe**r**eg**r**inu] → [pi<span style="color:green"><b>l</b></span>g**r**im]
+- The first **[r]** dissimilates to an <span style="color:green"><b>[l]</b></span> to become less like the second **[r]**<br><br>
+]
+.pull-right[
+<img src="../pic/0427/same.jpg" width="90%">
+<br><br>
+<img src="../pic/0427/red.jpg" width="90%">
+]
+
+---
+## **Previously on 201: Phonological Processes**
+<br>
+.pull-left[
+<br>
+<div style="text-align:center";>
+<img src="../pic/0427/cat.jpg" width="75%">]
+</div>
+.pull-right[
+**insertion/epenthesis**
+- a sound segment is <span style="color:blue"><b>added</b></span> to a word
+- <b>English</b> glide insertion
+  - '*I am*', '*see it*', '*do it*', '*you and I*'<br><br>
+
+**deletion/elision:** 
+- a sound is <span style="color:blue"><b>removed</b></span> from a word
+- <b>English</b>
+  - rock <span style="color:green"><b>[ænd]</b></span> roll → rock <span style="color:green"><b>[n]</b></span> roll
+- <b>Kazakh</b> vowel hiatus resolution
+  - [sa.r**ɯ** **ɑ**r.ba] → [sa.r**ɑ**r.ba] ('yellow trolley')<br><br>
+
+**strengthening/weakening**
+- sound segments get <span style="color:green"><b>"*stronger*"</b></span> or <span style="color:orange"><b>"*weaker*"</b></span> in terms of the **Sonority Scale**</b></span>
+]
+
+---
+## **Previously on 201: Phonological Processes**
+<br>
+<table style="width:100%; border-collapse:collapse; font-size:22px; color:#555; background:#f3f3f3; border:1.5px solid #999;">
+
+  <!-- top -->
+  <tr>
+    <td colspan="7" style="padding:8px 10px; border-bottom:1px solid #999;">
+      <div style="display:flex; justify-content:space-between;">
+        <div>
+          &lt; <b>Higher sonority</b><br>
+          &lt; More vowel-like
+        </div>
+        <div style="text-align:right;">
+          <b>Lower sonority</b> &gt;<br>
+          More consonant-like &gt;
+        </div>
+      </div>
+    </td>
+  </tr>
+
+  <!-- categories -->
+  <tr>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">vowels</td>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">glides</td>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">liquids</td>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">nasals</td>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">fricatives</td>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">affricates</td>
+    <td style="width:14.285%; border:1px solid #999; text-align:center;">stops</td>
+  </tr>
+
+  <!-- voiced/voiceless (true center split) -->
+  <tr>
+    <td colspan="7" style="padding:0; border-top:1px solid #999;">
+      <div style="display:flex; width:100%;">
+        <div style="width:50%; text-align:center; padding:6px 0; border-right:1px solid #999;">
+          voiced
+        </div>
+        <div style="width:50%; text-align:center; padding:6px 0;">
+          voiceless
+        </div>
+      </div>
+    </td>
+  </tr>
+
+</table><br><br>
+.pull-left[
+**strengthening**
+- sound segments get <span style="color:green"><b>"*stronger*"</b></span> in terms of the **Sonority Scale**</b></span>
+- in some varieties of <b>American English</b>
+  - [wɪ<span style="color:green"><b>θ</b></span>] → [wɪ<span style="color:blue"><b>t</b></span>] ('*with*')
+  - [<span style="color:green"><b>θ</b></span>ɛm] → [<span style="color:orange"><b>d</b></span>ɛm] ('*them*')
+  - (fricative → stop)<br><br>
+]
+.pull-right[
+**weakening**
+- sound segments get <span style="color:orange"><b>"*weaker*"</b></span> in terms of the **Sonority Scale**</b></span>
+- again, in <b>American English</b>
+  - <span style="color:green"><b>/t/</b></span> → <span style="color:blue"><b>[ɾ]</b></span> in *butter*, *better*, *water*
+  - <span style="color:green"><b>/t/</b></span> becomes voiced and is no longer a stop
+]
+
+---
+## **Exercise I: Phonological Processes**
+<br>
+what **phonological processes** do these examples exhibit and how do you know?<br><br>
+.pull-left[
+(1) The prefix <b><i>in-</i></b> (‘not’) in <b>English</b> is pronounced
+<ul><ul>
+<li><span style="color:#cc0033"><b>[in]</b></span> in <i><u>indirect</u></i>, <i><u>intolerant</u></i></li>
+<li><span style="color:green"><b>[im]</b></span> in <i><u>impossible</u></i>, <i><u>imbalance</u></i> and</li>
+<li><span style="color:blue"><b>[ɪŋ]</b></span> in <i><u>incredible</u></i>, <i><u>ingratitude</u></i></li>
+</ul><br>
+<span style="color:white"><b><li>assimilation (place)</b></span></li></ul><br>
+
+(2) <span style="color:blue"><b><i>tsunami</i></b></span> is pronounced
+<ul><ul>
+<li><span style="color:#cc0033"><b>[t͡sunami]</b></span> in <b>Japanese</b>, but</li>
+<li><span style="color:green"><b>[sunami]</b></span> sometimes in <b>English</b></li>
+</ul><br>
+<span style="color:white"><b><li>strengthening</b></span></li>
+</ul>
+]
+
+.pull-right[
+(3) <b>English</b>
+<ul><ul>
+<li><span style="color:blue"><b>[t]</b></span> sound in <i><u>operate</u></i>, <i><u>create</u></i>, <i><u>mutate</u></i> becomes</li>
+<li><span style="color:green"><b>[ʃ]</b></span> in <i><u>operation</u></i>, <i><u>creation</u></i>, <i><u>mutation</u></i></li>
+</ul><br>
+<span style="color:white"><b><li>weakening</b></span></li>
+</ul><br>
+
+(4) <b>English</b> adjectival suffix <b><i>-al</i></b> is
+<ul><ul>
+<li><span style="color:#cc0033"><b><i>-al</i></b></span> in <i><u>naval</u></i>, <i><u>vocal</u></i>, <i><u>capital</u></i>, <i><u>coronal</u></i>, and</li>
+<li><span style="color:green"><b><i>-ar</i></b></span> in <i><u>solar</u></i>, <i><u>lunar</u></i>, <i><u>velar</u></i>, <i><u>angular</u></i>, but</li>
+<li><span style="color:blue"><b><i>-al</i></b></span> in <i><u>floral</u></i>, <i><u>lateral</u></i> (<span style="color:#cc0033"><b>*</b></span> <i>florar</i> or <span style="color:#cc0033"><b>*</b></span> <i>laterar</i>)</li><br>
+</ul>
+<span style="color:white"><b><li>dissimilation</b></span></li>
+</ul>
+]<br><br>
+
+(5) <b>English</b> speakers often pronounce <span style="color:green"><b><i>hamster</i></b></span> as <span style="color:green"><b><i>hampster</i></b></span> <span style="color:white"><b>- insertion (coarticulation)</b></span></li>
+
+---
+## **Exercise I: Phonological Processes**
+<br>
+what **phonological processes** do these examples exhibit and how do you know?<br><br>
+.pull-left[
+(1) The prefix <b><i>in-</i></b> (‘not’) in <b>English</b> is pronounced
+<ul><ul>
+<li><span style="color:#cc0033"><b>[in]</b></span> in <i><u>indirect</u></i>, <i><u>intolerant</u></i></li>
+<li><span style="color:green"><b>[im]</b></span> in <i><u>impossible</u></i>, <i><u>imbalance</u></i> and</li>
+<li><span style="color:blue"><b>[ɪŋ]</b></span> in <i><u>incredible</u></i>, <i><u>ingratitude</u></i></li>
+</ul><br>
+<li><span style="color:#cc0033"><b>assimilation (place)</b></span></li></ul><br>
+
+(2) <span style="color:blue"><b><i>tsunami</i></b></span> is pronounced
+<ul><ul>
+<li><span style="color:#cc0033"><b>[t͡sunami]</b></span> in <b>Japanese</b>, but</li>
+<li><span style="color:green"><b>[sunami]</b></span> sometimes in <b>English</b></li>
+</ul><br>
+<li><span style="color:purple"><b>strengthening</b></span></li>
+</ul>
+]
+
+.pull-right[
+(3) <b>English</b>
+<ul><ul>
+<li><span style="color:blue"><b>[t]</b></span> sound in <i><u>operate</u></i>, <i><u>create</u></i>, <i><u>mutate</u></i> becomes</li>
+<li><span style="color:green"><b>[ʃ]</b></span> in <i><u>operation</u></i>, <i><u>creation</u></i>, <i><u>mutation</u></i></li>
+</ul><br>
+<li><span style="color:purple"><b>weakening</b></span></li>
+</ul><br>
+
+(4) <b>English</b> adjectival suffix <b><i>-al</i></b> is
+<ul><ul>
+<li><span style="color:#cc0033"><b><i>-al</i></b></span> in <i><u>naval</u></i>, <i><u>vocal</u></i>, <i><u>capital</u></i>, <i><u>coronal</u></i>, and</li>
+<li><span style="color:green"><b><i>-ar</i></b></span> in <i><u>solar</u></i>, <i><u>lunar</u></i>, <i><u>velar</u></i>, <i><u>angular</u></i>, but</li>
+<li><span style="color:blue"><b><i>-al</i></b></span> in <i><u>floral</u></i>, <i><u>lateral</u></i> (<span style="color:#cc0033"><b>*</b></span> <i>florar</i> or <span style="color:#cc0033"><b>*</b></span> <i>laterar</i>)</li><br>
+</ul>
+<li><span style="color:green"><b>dissimilation</b></span></li>
+</ul>
+]<br><br>
+
+(5) <b>English</b> speakers often pronounce <span style="color:green"><b><i>hamster</i></b></span> as <span style="color:green"><b><i>hampster</i></b></span> - <span style="color:deeppink"><b>insertion (coarticulation)</b></span></li>
+
+---
+class:middle, center
+<div style="
+  background:#CC0033;
+  color:white;
+  font-size:48px;
+  font-weight:600;
+  padding:40px 0;
+  width:100%;
+  margin:200px auto;
+  text-align:center;
+">
+Rule Ordering
+</div>
+
+---
+## **Rule Ordering**
+<br>
+.pull-left[
+- when there are **more than one** phonological rules, the **ordering** of the rule is very important<br><br>
+- it may result in totally **different** surface forms<br><br>
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/0427/order.png" width="100%">
+</div>
+]<br>
+
+--
+
+.pull-left[
+- <span style="color:blue"><b>American/Canadian English</b></span> <u>flapping</u><br>
+
+.pull-left[
+<div style="text-align:center">
+<i>water</i><br>
+<i>butter</i><br>
+<i>better</i>
+</div>
+]
+.pull-right[
+<div style="text-align:center">
+[wɔ<span style="color:blue"><b>t</b></span>ɹ̩] → [wɔ<span style="color:#cc0033"><b>ɾ</b></span>ɹ̩]<br>
+[bʌ<span style="color:blue"><b>t</b></span>ɹ̩] → [bʌ<span style="color:#cc0033"><b>ɾ</b></span>ɹ̩]<br>
+[bɛ<span style="color:blue"><b>t</b></span>ɹ̩] → [bɛ<span style="color:#cc0033"><b>ɾ</b></span>ɹ̩]
+</div>
+]<br><br>
+<table style="width:100%; margin:auto; text-align:center; background:#efefef">
+  <tr>
+    <td style="padding:7px"><b>AmE words</b></td>
+    <td><b>meaning</b></td>
+    <td><b>AmE words</b></td>
+    <td><b>meaning</b></td>
+  </tr>
+  <tr>
+    <td style="padding:7px">[ɹaj</b></span><span style="color:#cc0033"><b>ɾ</b></span>əɹ]</td>
+    <td>writer</td>
+    <td>[ɹaj</b></span><span style="color:#cc0033"><b>ɾ</b></span>əɹ]</td>
+    <td><i>rider</i></td>
+  </tr>
+  </tr>
+</table><br>
+<table style="width:100%; margin:auto; text-align:center; background:#efefef">
+  <tr>
+    <td style="padding:7px"><b>CE words</b></td>
+    <td><b>meaning</b></td>
+    <td><b>CE words</b></td>
+    <td><b>meaning</b></td>
+  </tr>
+  <tr>
+    <td style="padding:7px">[ɹ<span style="color:blue"><b>ʌj</b></span><span style="color:#cc0033"><b>ɾ</b></span>əɹ]</td>
+    <td>writer</td>
+    <td>[ɹaj</b></span><span style="color:#cc0033"><b>ɾ</b></span>əɹ]</td>
+    <td><i>rider</i></td>
+  </tr>
+  </tr>
+</table>
+]
+.pull-right[
+<br>
+<div style="text-align:center">
+<img src="../pic/0427/writer.png" width="70%">
+<h3><span style="color:#cc0033"><b>/t, d/ → [ɾ] / V́_</b></span></h3>
+</div>
+]
+
+---
+## **Rule Ordering: Canadian English Vowel Raising**
+<br>
+- other than <span style="color:blue"><b>flapping rule</b></span>, Canadian English exhibits **vowel rasing rule** in some contexts as well<br><br>
+<table style="width:80%; margin:auto; text-align:center; font-size:24px; background:#efefef">
+  <tr>
+    <td style="padding:10px"><b>CE words</b></td>
+    <td><b>meaning</b></td>
+    <td><b>CE words</b></td>
+    <td><b>meaning</b></td>
+  </tr>
+   <tr>
+    <td style="padding:10px">[h<span style="color:deeppink"><b>aʊ</b></span>z]</td>
+    <td><i>house</i> (verb)</td>
+    <td>[m<span style="color:blue"><b>ʌʊ</b></span>θ]</td>
+    <td><i>mouth</i> (noun)</td>
+  </tr>
+   <tr>
+    <td style="padding:10px">[g<span style="color:deeppink"><b>aʊ</b></span>dʒ]</td>
+    <td>gouge</td>
+    <td>[h<span style="color:blue"><b>ʌʊ</b></span>s]</td>
+    <td><i>house</i> (noun)</td>
+  </tr>
+   <tr>
+    <td style="padding:10px">[l<span style="color:deeppink"><b>aʊ</b></span>d]</td>
+    <td><i>loud</i></td>
+    <td>[l<span style="color:blue"><b>ʌʊ</b></span>t]</td>
+    <td><i>lout</i></td>
+  </tr>
+  <tr>
+    <td style="padding:10px">[k<sup>h</sup><span style="color:deeppink"><b>aʊ</b></span>]</td>
+    <td><i>cow</i></td>
+    <td>[<span style="color:blue"><b>ʌʊ</b></span>tʃ]</td>
+    <td><i>ouch</i></td>
+  </tr>
+  <tr>
+    <td style="padding:10px">[m<span style="color:deeppink"><b>aʊ</b></span>ð]</td>
+    <td><i>mouth</i> (verb)</td>
+    <td></td>
+    <td></td>
+  </tr>
+</table><br><br>
+
+--
+
+<div style="text-align:center">
+<h3><span style="color:deeppink"><b>/aj, aʊ/ → [ʌj, ʌʊ] / _ voiceless C</b></span></h3>
+</div>
+
+
+---
+## **Rule Ordering: Canadian English Vowel Raising**
+<br>
+<div style="width:100%; text-align:center; display: flex; justify-content: space-between;">
+<div style="width:15%; background:blue; text-align:center;">
+<h3 style="color:white;">rule A: </h3>
+</div>
+
+<div style="width:53%; background:#efefef; text-align:center;">
+<h3>/aj, aʊ/ → [ʌj, ʌʊ] / _ voiceless C</h3>
+</div>
+
+<div style="width:32%; background:green; text-align:center;">
+<h3 style="color:white;">(Canadian Raising)</h3>
+</div>
+</div><br>
+
+<div style="width:100%; text-align:center; display: flex; justify-content: space-between;">
+<div style="width:15%; background:deeppink; text-align:center;">
+<h3 style="color:white;">rule B: </h3>
+</div>
+
+<div style="width:53%; background:#efefef; text-align:center;">
+<h3>/t, d/ → [ɾ] / V́_</h3>
+</div>
+
+<div style="width:32%; background:green; text-align:center;">
+<h3 style="color:white;">(Flapping)</h3>
+</div>
+</div><br>
+
+<table style="width:90%; margin:auto; text-align:center; font-size:24px; background:#efefef">
+  <tr>
+    <td colspan="3"; style="background:green; color:white"><b>ordering 1</b></td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td colspan="3"; style="background:#cc0033; color:white"><b>ordering 2</b></td>
+  </tr>
+  <tr>
+    <td style="padding:10px; width:22%; background:#f5f3d5"><b>word</b></td>
+    <td style="width:15%; background:#f5f3d5"><i>< writer ></i></td>
+    <td style="width:15%; background:#f5f3d5"><i>< rider ></i></td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td style="padding:10px; width:22%; background:#f5f3d5"><b>word</b></td>
+    <td style="width:15%; background:#f5f3d5"><i>< writer ></i></td>
+    <td style="width:15%; background:#f5f3d5"><i>< rider ></i></td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>UR</b></td>
+    <td>/ɹajt-əɹ/</td>
+    <td>/ɹajd-əɹ/</td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td><b>UR</b></td>
+    <td>/ɹajt-əɹ/</td>
+    <td>/ɹajd-əɹ/</td>
+  </tr>
+  <tr>
+    <td style="background:blue; color:white; padding:10px"><b>rule A (CR)</b></td>
+    <td style="color:#efefef">ɹ<span style="color:#efefef"><b>ʌj</b></span>təɹ</td>
+    <td><span style="color:#efefef"><b>--</b></span></td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td style="background:deeppink; color:white"><b>rule B (flapping)</b></td>
+    <td style="color:#efefef">ɹaj<span style="color:#efefef"><b>ɾ</b></span>əɹ</td>
+    <td style="color:#efefef">ɹaj<span style="color:#efefef"><b>ɾ</b></span>əɹ</td>
+  </tr>
+  <tr>
+    <td style="background:deeppink; color:white; padding:10px"><b>rule B (flapping)</b></td>
+    <td style="color:#efefef">ɹʌj<span style="color:#efefef"><b>ɾ</b></span>əɹ</td>
+    <td style="color:#efefef">ɹaj<span style="color:#efefef"><b>ɾ</b></span>əɹ</td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td style="background:blue; color:white"><b>rule A (CR)</b></td>
+    <td><span style="color:#efefef"><b>--</b></span></td>
+    <td><span style="color:#efefef"><b>--</b></span></td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>SR</b></td>
+    <td style="background:#f5f3d5; color:#f5f3d5">[ɹ<span style="color:#f5f3d5"><b>ʌj</b></span><span style="color:#f5f3d5"><b>ɾ</b></span>əɹ]</td>
+    <td style="background:#f5f3d5; color:#f5f3d5">[ɹ<span style="color:#f5f3d5"><b>aj</b></span><span style="color:#f5f3d5"><b>ɾ</b></span>əɹ]</td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td><b>SR</b></td>
+    <td style="background:#f5f3d5; color:#f5f3d5"><b>*</b> [ɹ<span style="color:#f5f3d5"><b>aj</b></span><span style="color:#f5f3d5"><b>ɾ</b></span>əɹ]</td>
+    <td style="background:#f5f3d5; color:#f5f3d5">[ɹ<span style="color:#f5f3d5"><b>aj</b></span><span style="color:#f5f3d5"><b>ɾ</b></span>əɹ]</td>
+  </tr>
+</table>
+
+
+---
+## **Rule Ordering: Canadian English Vowel Raising**
+<br>
+<div style="width:100%; text-align:center; display: flex; justify-content: space-between;">
+<div style="width:15%; background:blue; text-align:center;">
+<h3 style="color:white;">rule A: </h3>
+</div>
+
+<div style="width:53%; background:#efefef; text-align:center;">
+<h3>/aj, aʊ/ → [ʌj, ʌʊ] / _ voiceless C</h3>
+</div>
+
+<div style="width:32%; background:green; text-align:center;">
+<h3 style="color:white;">(Canadian Raising)</h3>
+</div>
+</div><br>
+
+<div style="width:100%; text-align:center; display: flex; justify-content: space-between;">
+<div style="width:15%; background:deeppink; text-align:center;">
+<h3 style="color:white;">rule B: </h3>
+</div>
+
+<div style="width:53%; background:#efefef; text-align:center;">
+<h3>/t, d/ → [ɾ] / V́_</h3>
+</div>
+
+<div style="width:32%; background:green; text-align:center;">
+<h3 style="color:white;">(Flapping)</h3>
+</div>
+</div><br>
+
+<table style="width:90%; margin:auto; text-align:center; font-size:24px; background:#efefef">
+  <tr>
+    <td colspan="3"; style="background:green; color:white"><b>ordering 1</b></td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td colspan="3"; style="background:#cc0033; color:white"><b>ordering 2</b></td>
+  </tr>
+  <tr>
+    <td style="padding:10px; width:22%; background:#f5f3d5"><b>word</b></td>
+    <td style="width:15%; background:#f5f3d5"><i>< writer ></i></td>
+    <td style="width:15%; background:#f5f3d5"><i>< rider ></i></td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td style="padding:10px; width:22%; background:#f5f3d5"><b>word</b></td>
+    <td style="width:15%; background:#f5f3d5"><i>< writer ></i></td>
+    <td style="width:15%; background:#f5f3d5"><i>< rider ></i></td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>UR</b></td>
+    <td>/ɹajt-əɹ/</td>
+    <td>/ɹajd-əɹ/</td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td><b>UR</b></td>
+    <td>/ɹajt-əɹ/</td>
+    <td>/ɹajd-əɹ/</td>
+  </tr>
+  <tr>
+    <td style="background:blue; color:white; padding:10px"><b>rule A (CR)</b></td>
+    <td>ɹ<span style="color:blue"><b>ʌj</b></span>təɹ</td>
+    <td><span style="color:blue"><b>--</b></span></td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td style="background:deeppink; color:white"><b>rule B (flapping)</b></td>
+    <td>ɹaj<span style="color:deeppink"><b>ɾ</b></span>əɹ</td>
+    <td>ɹaj<span style="color:deeppink"><b>ɾ</b></span>əɹ</td>
+  </tr>
+  <tr>
+    <td style="background:deeppink; color:white; padding:10px"><b>rule B (flapping)</b></td>
+    <td style="color:#efefef">ɹʌj<span style="color:#efefef"><b>ɾ</b></span>əɹ</td>
+    <td style="color:#efefef">ɹaj<span style="color:#efefef"><b>ɾ</b></span>əɹ</td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td style="background:blue; color:white"><b>rule A (CR)</b></td>
+    <td><span style="color:#efefef"><b>--</b></span></td>
+    <td><span style="color:#efefef"><b>--</b></span></td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>SR</b></td>
+    <td style="background:#f5f3d5; color:#f5f3d5">[ɹ<span style="color:#f5f3d5"><b>ʌj</b></span><span style="color:#f5f3d5"><b>ɾ</b></span>əɹ]</td>
+    <td style="background:#f5f3d5; color:#f5f3d5">[ɹ<span style="color:#f5f3d5"><b>aj</b></span><span style="color:#f5f3d5"><b>ɾ</b></span>əɹ]</td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td><b>SR</b></td>
+    <td style="background:#f5f3d5; color:#f5f3d5"><b>*</b> [ɹ<span style="color:#f5f3d5"><b>aj</b></span><span style="color:#f5f3d5"><b>ɾ</b></span>əɹ]</td>
+    <td style="background:#f5f3d5; color:#f5f3d5">[ɹ<span style="color:#f5f3d5"><b>aj</b></span><span style="color:#f5f3d5"><b>ɾ</b></span>əɹ]</td>
+  </tr>
+</table>
+
+
+---
+## **Rule Ordering: Canadian English Vowel Raising**
+<br>
+<div style="width:100%; text-align:center; display: flex; justify-content: space-between;">
+<div style="width:15%; background:blue; text-align:center;">
+<h3 style="color:white;">rule A: </h3>
+</div>
+
+<div style="width:53%; background:#efefef; text-align:center;">
+<h3>/aj, aʊ/ → [ʌj, ʌʊ] / _ voiceless C</h3>
+</div>
+
+<div style="width:32%; background:green; text-align:center;">
+<h3 style="color:white;">(Canadian Raising)</h3>
+</div>
+</div><br>
+
+<div style="width:100%; text-align:center; display: flex; justify-content: space-between;">
+<div style="width:15%; background:deeppink; text-align:center;">
+<h3 style="color:white;">rule B: </h3>
+</div>
+
+<div style="width:53%; background:#efefef; text-align:center;">
+<h3>/t, d/ → [ɾ] / V́_</h3>
+</div>
+
+<div style="width:32%; background:green; text-align:center;">
+<h3 style="color:white;">(Flapping)</h3>
+</div>
+</div><br>
+
+<table style="width:90%; margin:auto; text-align:center; font-size:24px; background:#efefef">
+  <tr>
+    <td colspan="3"; style="background:green; color:white"><b>ordering 1</b></td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td colspan="3"; style="background:#cc0033; color:white"><b>ordering 2</b></td>
+  </tr>
+  <tr>
+    <td style="padding:10px; width:22%; background:#f5f3d5"><b>word</b></td>
+    <td style="width:15%; background:#f5f3d5"><i>< writer ></i></td>
+    <td style="width:15%; background:#f5f3d5"><i>< rider ></i></td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td style="padding:10px; width:22%; background:#f5f3d5"><b>word</b></td>
+    <td style="width:15%; background:#f5f3d5"><i>< writer ></i></td>
+    <td style="width:15%; background:#f5f3d5"><i>< rider ></i></td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>UR</b></td>
+    <td>/ɹajt-əɹ/</td>
+    <td>/ɹajd-əɹ/</td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td><b>UR</b></td>
+    <td>/ɹajt-əɹ/</td>
+    <td>/ɹajd-əɹ/</td>
+  </tr>
+  <tr>
+    <td style="background:blue; color:white; padding:10px"><b>rule A (CR)</b></td>
+    <td>ɹ<span style="color:blue"><b>ʌj</b></span>təɹ</td>
+    <td><span style="color:blue"><b>--</b></span></td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td style="background:deeppink; color:white"><b>rule B (flapping)</b></td>
+    <td>ɹaj<span style="color:deeppink"><b>ɾ</b></span>əɹ</td>
+    <td>ɹaj<span style="color:deeppink"><b>ɾ</b></span>əɹ</td>
+  </tr>
+  <tr>
+    <td style="background:deeppink; color:white; padding:10px"><b>rule B (flapping)</b></td>
+    <td>ɹʌj<span style="color:deeppink"><b>ɾ</b></span>əɹ</td>
+    <td>ɹaj<span style="color:deeppink"><b>ɾ</b></span>əɹ</td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td style="background:blue; color:white"><b>rule A (CR)</b></td>
+    <td><span style="color:blue"><b>--</b></span></td>
+    <td><span style="color:blue"><b>--</b></span></td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>SR</b></td>
+    <td style="background:#f5f3d5; color:#f5f3d5">[ɹ<span style="color:#f5f3d5"><b>ʌj</b></span><span style="color:#f5f3d5"><b>ɾ</b></span>əɹ]</td>
+    <td style="background:#f5f3d5; color:#f5f3d5">[ɹ<span style="color:#f5f3d5"><b>aj</b></span><span style="color:#f5f3d5"><b>ɾ</b></span>əɹ]</td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td><b>SR</b></td>
+    <td style="background:#f5f3d5; color:#f5f3d5"><b>*</b> [ɹ<span style="color:#f5f3d5"><b>aj</b></span><span style="color:#f5f3d5"><b>ɾ</b></span>əɹ]</td>
+    <td style="background:#f5f3d5; color:#f5f3d5">[ɹ<span style="color:#f5f3d5"><b>aj</b></span><span style="color:#f5f3d5"><b>ɾ</b></span>əɹ]</td>
+  </tr>
+</table>
+
+
+---
+## **Rule Ordering: Canadian English Vowel Raising**
+<br>
+<div style="width:100%; text-align:center; display: flex; justify-content: space-between;">
+<div style="width:15%; background:blue; text-align:center;">
+<h3 style="color:white;">rule A: </h3>
+</div>
+
+<div style="width:53%; background:#efefef; text-align:center;">
+<h3>/aj, aʊ/ → [ʌj, ʌʊ] / _ voiceless C</h3>
+</div>
+
+<div style="width:32%; background:green; text-align:center;">
+<h3 style="color:white;">(Canadian Raising)</h3>
+</div>
+</div><br>
+
+<div style="width:100%; text-align:center; display: flex; justify-content: space-between;">
+<div style="width:15%; background:deeppink; text-align:center;">
+<h3 style="color:white;">rule B: </h3>
+</div>
+
+<div style="width:53%; background:#efefef; text-align:center;">
+<h3>/t, d/ → [ɾ] / V́_</h3>
+</div>
+
+<div style="width:32%; background:green; text-align:center;">
+<h3 style="color:white;">(Flapping)</h3>
+</div>
+</div><br>
+
+<table style="width:90%; margin:auto; text-align:center; font-size:24px; background:#efefef">
+  <tr>
+    <td colspan="3"; style="background:green; color:white"><b>ordering 1</b></td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td colspan="3"; style="background:#cc0033; color:white"><b>ordering 2</b></td>
+  </tr>
+  <tr>
+    <td style="padding:10px; width:22%; background:#f5f3d5"><b>word</b></td>
+    <td style="width:15%; background:#f5f3d5"><i>< writer ></i></td>
+    <td style="width:15%; background:#f5f3d5"><i>< rider ></i></td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td style="padding:10px; width:22%; background:#f5f3d5"><b>word</b></td>
+    <td style="width:15%; background:#f5f3d5"><i>< writer ></i></td>
+    <td style="width:15%; background:#f5f3d5"><i>< rider ></i></td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>UR</b></td>
+    <td>/ɹajt-əɹ/</td>
+    <td>/ɹajd-əɹ/</td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td><b>UR</b></td>
+    <td>/ɹajt-əɹ/</td>
+    <td>/ɹajd-əɹ/</td>
+  </tr>
+  <tr>
+    <td style="background:blue; color:white; padding:10px"><b>rule A (CR)</b></td>
+    <td>ɹ<span style="color:blue"><b>ʌj</b></span>təɹ</td>
+    <td><span style="color:blue"><b>--</b></span></td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td style="background:deeppink; color:white"><b>rule B (flapping)</b></td>
+    <td>ɹaj<span style="color:deeppink"><b>ɾ</b></span>əɹ</td>
+    <td>ɹaj<span style="color:deeppink"><b>ɾ</b></span>əɹ</td>
+  </tr>
+  <tr>
+    <td style="background:deeppink; color:white; padding:10px"><b>rule B (flapping)</b></td>
+    <td>ɹʌj<span style="color:deeppink"><b>ɾ</b></span>əɹ</td>
+    <td>ɹaj<span style="color:deeppink"><b>ɾ</b></span>əɹ</td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td style="background:blue; color:white"><b>rule A (CR)</b></td>
+    <td><span style="color:blue"><b>--</b></span></td>
+    <td><span style="color:blue"><b>--</b></span></td>
+  </tr>
+  <tr>
+    <td style="padding:10px"><b>SR</b></td>
+    <td style="background:#f5f3d5">[ɹ<span style="color:blue"><b>ʌj</b></span><span style="color:deeppink"><b>ɾ</b></span>əɹ]</td>
+    <td style="background:#f5f3d5">[ɹ<span style="color:orange"><b>aj</b></span><span style="color:deeppink"><b>ɾ</b></span>əɹ]</td>
+    <td style="background:#cfcfcf; color:#cfcfcf">-</td>
+    <td><b>SR</b></td>
+    <td style="background:#f5f3d5"><b>*</b> [ɹ<span style="color:orange"><b>aj</b></span><span style="color:deeppink"><b>ɾ</b></span>əɹ]</td>
+    <td style="background:#f5f3d5">[ɹ<span style="color:orange"><b>aj</b></span><span style="color:deeppink"><b>ɾ</b></span>əɹ]</td>
+  </tr>
+</table>
+
+---
+class:middle, center
+<div style="
+  background:#CC0033;
+  color:white;
+  font-size:48px;
+  font-weight:600;
+  padding:40px 0;
+  width:100%;
+  margin:200px auto;
+  text-align:center;
+">
+Phonology Exercises
+</div>
+
+---
+## **Exercise II: Minimal Pairs**
+<br>
+.pull-left[
+- are the following word pairs **minimal pairs**?
+- if they are, what **phonemic contrast** do they illustrate?<br><br>
+1. wait, date<br><br>
+2. top, tap<br><br>
+3. fine, line<br><br>
+4. frog, log<br><br>
+5. boot, lute<br><br>
+6. might, fright<br><br>
+7. jeep, peace
+]
+.pull-right[
+<div style="text-align:center; font-size:30px">
+focus on the <span style="color:blue"><b>sounds</b></span><br>
+not the <span style="color:green"><b>spelling</b></span>
+<br><br>
+<img src="../pic/0427/rhyme.jpg" width="85%">
+</div>
+]
+
+---
+## **Exercise II: Minimal Pairs**
+<br>
+.pull-left[
+- are the following word pairs **minimal pairs**?
+- if they are, what **phonemic contrast** do they illustrate?<br><br>
+
+.pull-left[
+1. wait, date<br><br>
+2. top, tap<br><br>
+3. fine, line<br><br>
+4. frog, log<br><br>
+5. boot, lute<br><br>
+6. might, fright<br><br>
+7. jeep, peace
+]
+.pull-right[
+<span style="color:green"><b>yes</b></span> <span style="color:blue"><b>[w]</b></span> *and* <span style="color:blue"><b>[d]</b></span><br><br>
+<span style="color:green"><b>yes</b></span> <span style="color:blue"><b>[ɔ]</b></span> *and* <span style="color:blue"><b>[æ]</b></span><br><br>
+<span style="color:green"><b>yes</b></span> <span style="color:blue"><b>[f]</b></span> *and* <span style="color:blue"><b>[l]</b></span><br><br>
+<span style="color:green"><b>no</b></span>, <span style="color:blue"><b>near-minimal</b></span><br><br>
+<span style="color:green"><b>yes</b></span> <span style="color:blue"><b>[b]</b></span> *and* <span style="color:blue"><b>[l]</b></span><br><br>
+<span style="color:green"><b>yes</b></span> <span style="color:blue"><b>[ɔ]</b></span> *and* <span style="color:blue"><b>[æ]</b></span><br><br>
+<span style="color:green"><b>no</b></span>
+]
+]
+.pull-right[
+<div style="text-align:center; font-size:30px">
+focus on the <span style="color:blue"><b>sounds</b></span><br>
+not the <span style="color:green"><b>spelling</b></span>
+<br><br><br><br>
+<img src="../pic/0427/rose.png" width="85%">
+</div>
+]
+
+---
+## **Exercise III: Find Minimal Pairs in English**
+<br>
+find a **minimal pair** to illustrate the following contrasts (the phonemes do not have to be at the beginning): <br><br>
+.pull-left[
+1. /f/ – /v/ <br><br>
+2. /b/ – /p/ <br><br>
+3. /θ/ – /ð/ <br><br>
+4. /n/ – /ŋ/ <br><br>
+5. /a/ – /u/ <br><br>
+6. /ʃ/ – /t͡ʃ/<br><br>
+7. /t/ - /θ/ <br><br>
+8. /h/ - /ð/
+]
+.pull-right[
+<div style="text-align:center">
+<img src="../pic/0427/schwa.png" width="85%">
+</div>
+]
+
+---
+## **Step-by-Step Phonemic Analysis**
+<br>
+.pull-left[
+1. write the preceding and following segment (<span style="color:green"><b>environment</b></span>) for **the sound you're testing**<br><br>
+2. do they occur in the same or different environments?
+  - **same**: *contrastive* → separate phonemes
+  - **different**: *complementary* → allophones<br><br>
+3. consider the  <span style="color:blue"><b>commonality</b></span> of environments of allophones<br><br>
+4. <span style="color:orange"><b>simplify</b></span> the environments (*V_V*, *#_C*, etc.) <br><br>
+5. rewrite simplified environments as <span style="color:deeppink"><b>phonological rules</b></span>
+]
+.pull-right[<br>
+<table style="width:70%; border-collapse: collapse; margin:auto; font-size:24px;">
+  <tr>
+    <th style="border: 1px solid #555; padding:10px; text-align:center;"><span style="color:orange"><b>d</b></span></th>
+    <th style="border: 1px solid #555; padding:10px; text-align:center;"><span style="color:blue"><b>ð</b></span></th>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #555; padding:20px; text-align:center; vertical-align:top;">
+      [#_a]<br>
+      [#_e]<br>
+      [#_a]<br>
+      [#_u]<br>
+      [#_e]<br>
+      [#_e]<br>
+    </td>
+    <td style="border: 1px solid #555; padding:20px; text-align:center; vertical-align:top;">
+      [o_o]<br>
+      [i_a]<br>
+      [o_o]<br>
+      [u_a]<br>
+      [a_o]<br>
+      [e_o]<br>
+    </td>
+  </tr>
+</table>
+<br>
+<div style="text-align:center">
+<h3><b><span style="color:green">/ð/ → [d] / #__</span></b></h3>
+<h3><b><span style="color:blue">/d/ → [ð] / V__V</span></b></h3>
+</div>
+]
+
+---
+## **Exercise IV: Sindhi**
+<br>
+- examine the distribution of the sounds **[p]**, **[p<sup>h</sup>]**, **[b]** in these words from <span style="color:green"><b>Sindhi</b></span>, an Indo-European language spoken in Pakistan and India and do you notice any **minimal pairs**? <br><br>
+- if so, what does that mean for these sounds – are they in **contrastive** or **complementary** distribution? are they separate **phonemes** or are they **allophones** of the same phoneme?<br><br>
+
+.pull-left[
+1. [pənu] 'leaf' <br><br>
+2. [vədʒu] 'opportunity' <br><br>
+3. [ʃeki] 'suspicious' <br><br>
+4. [gədo] 'dull' <br><br>
+5. [dəru] 'door' <br><br>
+6. [p<sup>h</sup>ənu] 'hood of snake'
+]
+.pull-right[
+<ol start="7">
+  <li>[təru] 'bottom'</li> <br>
+  <li>[k<sup>h</sup>əto] 'sour'</li> <br>
+  <li>[bədʒu] 'run'</li> <br>
+  <li>[bənu] 'forest'</li> <br>
+  <li>[bətʃu] 'be safe'</li> <br>
+  <li>[dʒədʒu] 'judge'</li>
+</ol>
+]
+
+---
+## **Exercise IV: Sindhi**
+<br>
+- examine the distribution of the sounds **[p]**, **[p<sup>h</sup>]**, **[b]** in these words from <span style="color:green"><b>Sindhi</b></span>, an Indo-European language spoken in Pakistan and India and do you notice any **minimal pairs**? <br><br>
+- if so, what does that mean for these sounds – are they in **contrastive** or **complementary** distribution? are they separate **phonemes** or are they **allophones** of the same phoneme?<br><br>
+
+.pull-left[
+1. <span style="color:green"><b>[pənu]</b></span> 'leaf' <br><br>
+2. [vədʒu] 'opportunity' <br><br>
+3. [ʃeki] 'suspicious' <br><br>
+4. [gədo] 'dull' <br><br>
+5. [dəru] 'door' <br><br>
+6. <span style="color:green"><b>[p<sup>h</sup>ənu]</b></span> 'hood of snake'
+]
+.pull-right[
+<ol start="7">
+  <li>[təru] 'bottom'</li> <br>
+  <li>[k<sup>h</sup>əto] 'sour'</li> <br>
+  <li>[bədʒu] 'run'</li> <br>
+  <li><span style="color:green"><b>[bənu]</b></span> 'forest'</li> <br>
+  <li>[bətʃu] 'be safe'</li> <br>
+  <li>[dʒədʒu] 'judge'</li>
+</ol>
+]
+
+---
+## **Exercise IV: Sindhi**
+<br>
+- examine the distribution of the sounds **[p]**, **[p<sup>h</sup>]**, **[b]** in these words from <span style="color:green"><b>Sindhi</b></span>, an Indo-European language spoken in Pakistan and India and do you notice any **minimal pairs**? <br><br>
+- if so, what does that mean for these sounds – are they in **contrastive** or **complementary** distribution? are they separate **phonemes** or are they **allophones** of the same phoneme?<br><br>
+
+.pull-left[
+1. [pənu] 'leaf' <br><br>
+2. <span style="color:blue"><b>[vədʒu]</b></span> 'opportunity' <br><br>
+3. [ʃeki] 'suspicious' <br><br>
+4. [gədo] 'dull' <br><br>
+5. [dəru] 'door' <br><br>
+6. [p<sup>h</sup>ənu] 'hood of snake'
+]
+.pull-right[
+<ol start="7">
+  <li>[təru] 'bottom'</li> <br>
+  <li>[k<sup>h</sup>əto] 'sour'</li> <br>
+  <li><span style="color:blue"><b>[bədʒu]</b></span> 'run'</li> <br>
+  <li>[bənu] 'forest'</li> <br>
+  <li>[bətʃu] 'be safe'</li> <br>
+  <li><span style="color:blue"><b>[dʒədʒu]</b></span> 'judge'</li>
+</ol>
+]
+
+---
+## **Exercise IV: Sindhi**
+<br>
+- examine the distribution of the sounds **[p]**, **[p<sup>h</sup>]**, **[b]** in these words from <span style="color:green"><b>Sindhi</b></span>, an Indo-European language spoken in Pakistan and India and do you notice any **minimal pairs**? <br><br>
+- if so, what does that mean for these sounds – are they in **contrastive** or **complementary** distribution? are they separate **phonemes** or are they **allophones** of the same phoneme?<br><br>
+
+.pull-left[
+1. [pənu] 'leaf' <br><br>
+2. [vədʒu] 'opportunity' <br><br>
+3. [ʃeki] 'suspicious' <br><br>
+4. [gədo] 'dull' <br><br>
+5. [dəru] 'door' <br><br>
+6. [p<sup>h</sup>ənu] 'hood of snake'
+]
+.pull-right[
+<ol start="7">
+  <li>[təru] 'bottom'</li> <br>
+  <li>[k<sup>h</sup>əto] 'sour'</li> <br>
+  <li><span style="color:orange"><b>[bədʒu]</b></span> 'run'</li> <br>
+  <li><span style="color:orange"><b>[bənu]</b></span> 'forest'</li> <br>
+  <li><span style="color:orange"><b>[bətʃu]</b></span> 'be safe'</li> <br>
+  <li>[dʒədʒu] 'judge'</li>
+</ol>
+]
+
+---
+## **Exercise IV: Sindhi**
+<br>
+- examine the distribution of the sounds **[p]**, **[p<sup>h</sup>]**, **[b]** in these words from <span style="color:green"><b>Sindhi</b></span>, an Indo-European language spoken in Pakistan and India and do you notice any **minimal pairs**? <br><br>
+- if so, what does that mean for these sounds – are they in **contrastive** or **complementary** distribution? are they separate **phonemes** or are they **allophones** of the same phoneme?<br><br>
+
+.pull-left[
+1. [pənu] 'leaf' <br><br>
+2. [vədʒu] 'opportunity' <br><br>
+3. [ʃeki] 'suspicious' <br><br>
+4. [gədo] 'dull' <br><br>
+5. <span style="color:red"><b>[dəru]</b></span> 'door' <br><br>
+6. [p<sup>h</sup>ənu] 'hood of snake'
+]
+.pull-right[
+<ol start="7">
+  <li><span style="color:red"><b>[təru]</b></span> 'bottom'</li> <br>
+  <li>[k<sup>h</sup>əto] 'sour'</li> <br>
+  <li>[bədʒu] 'run'</li> <br>
+  <li>[bənu] 'forest'</li> <br>
+  <li>[bətʃu] 'be safe'</li> <br>
+  <li>[dʒədʒu] 'judge'</li>
+</ol>
+]
+
+---
+## **Exercise IV: Sindhi**
+<br>
+- examine the distribution of the sounds **[p]**, **[p<sup>h</sup>]**, **[b]** in these words from <span style="color:green"><b>Sindhi</b></span>, an Indo-European language spoken in Pakistan and India and do you notice any **minimal pairs**? <br><br>
+- if so, what does that mean for these sounds – are they in **contrastive** or **complementary** distribution? are they separate **phonemes** or are they **allophones** of the same phoneme?<br><br>
+
+.pull-left[
+1. [pənu] 'leaf' <br><br>
+2. [vədʒu] 'opportunity' <br><br>
+3. [ʃeki] 'suspicious' <br><br>
+4. <span style="color:deeppink"><b>[gədo]</b></span> 'dull' <br><br>
+5. [dəru] 'door' <br><br>
+6. [p<sup>h</sup>ənu] 'hood of snake'
+]
+.pull-right[
+<ol start="7">
+  <li>[təru] 'bottom'</li> <br>
+  <li><span style="color:deeppink"><b>[k<sup>h</sup>əto]</b></span> 'sour'</li> <br>
+  <li>[bədʒu] 'run'</li> <br>
+  <li>[bənu] 'forest'</li> <br>
+  <li>[bətʃu] 'be safe'</li> <br>
+  <li>[dʒədʒu] 'judge'</li>
+</ol>
+]
+
+
+
+
+---
+.pull-left[
+## **Exercise V: Italian**
+<br>
+consider this data from Italian, and do a phonemic analysis on **two** pairs of sounds <span style="color:orange">[i]</span>-<span style="color:blue">[ɛ]</span> and <span style="color:green">[n]</span>-<span style="color:deeppink">[ŋ]</span>: <br><br>
+- are the two sounds in complementary or contrastive **distribution**?<br>
+- are the two sounds separate **phonemes** or **allophones** of the same phoneme in Italian?<br>
+- if they are **allophones**, what is the phonological rule for the change?
+]
+
+
+.pull-right[
+<br>
+.pull-left[
+.pull-left[
+[t<span style="color:orange"><b>i</b></span><span style="color:green"><b>n</b></span>ta]<br><br>
+[t<span style="color:blue"><b>ɛ</b></span><span style="color:green"><b>n</b></span>da]<br><br>
+[<span style="color:green"><b>n</b></span>eɾo]<br><br>
+[da<span style="color:green"><b>n</b></span>tsa]<br><br>
+[dʒ<span style="color:blue"><b>ɛ</b></span><span style="color:green"><b>n</b></span>te]<br><br>
+[sapo<span style="color:green"><b>n</b></span>e]
+]
+.pull-right[
+'*dye*'<br><br>
+'*tent*'<br><br>
+'*black*'<br><br>
+'*dance*'<br><br>
+'*people*'<br><br>
+'*soap*'
+]
+]
+.pull-right[
+.pull-left[
+[t<span style="color:orange"><b>i</b></span><span style="color:deeppink"><b>ŋ</b></span>go]<br><br>
+[t<span style="color:blue"><b>ɛ</b></span><span style="color:deeppink"><b>ŋ</b></span>go]<br><br>
+[fu<span style="color:deeppink"><b>ŋ</b></span>go]<br><br>
+[bja<span style="color:deeppink"><b>ŋ</b></span>ka]<br><br>
+[a<span style="color:deeppink"><b>ŋ</b></span>ke]<br><br>
+[fa<span style="color:deeppink"><b>ŋ</b></span>go]
+]
+'*I dye*'<br><br>
+'*I keep*'<br><br>
+'*mushroom*'<br><br>
+'*white*'<br><br>
+'*also*'<br><br>
+'*mud*'
+]
+]<br><br>
+
+--
+<div style="text-align:center; font-size:30px">
+<span style="color:orange">[i]</span> and <span style="color:blue">[ɛ]</span> are in <span style="color:#cc0033"><b>contrastive</b></span> distribution
+</div><br>
+
+--
+<div style="text-align:center; font-size:30px">
+<span style="color:green">[n]</span> and <span style="color:deeppink">[ŋ]</span> are in <span style="color:#cc0033"><b>complementary</b></span> distribution<br>
+<span style="color:purple"><b>/n/ → [ŋ] / _ a velar consonant</b></span><br>
+what kind of <span style="color:blue"><b>phonological process</b></span> is this?
+</div>
+
+
+---
+## **Exercise VI: Icelandic (Handout)** 
+<br>
+.pull-left[
+Icelandic has four types of stops <br><br>
+1. <span style="color:#cc0033"><b>plain</b></span> (such as <span style="color:#cc0033"><b>[t]</b></span>)
+2. <span style="color:green"><b>post-aspirated</b></span> (such as <span style="color:green"><b>tʰ</b></span>)
+3. <span style="color:blue"><b>pre-aspirated</b></span> (such as <span style="color:blue"><b>ʰt</b></span>), and
+4. <span style="color:deeppink"><b>lengthened</b></span> (such as <span style="color:deeppink"><b>[t:]</b></span>)]
+.pull-right[
+are <span style="color:#cc0033"><b>plain</b></span>, <span style="color:green"><b>post-aspirated</b></span>, <span style="color:blue"><b>pre-aspirated</b></span>, and <span style="color:deeppink"><b>lengthened</b></span> stops contrastive in Icelandic?<br><br>
+- <b>note</b>: the transcription has been simplified<br>
+- ignore any IPA symbols you do not know since they are not relevant for this question
+]<br><br>
+
+<div style="text-align:center">
+<img src="../pic/0427/icelandic.png" width="70%">
+</div>
+
+
+---
+## **Exercise VII: Kazakh**
+<br>
+- consider data from Kazakh and do phonemic analyses on: <span style="color:orange"><b>[k]</b></span>, <span style="color:purple"><b>[g]</b></span>, <span style="color:#cc0033"><b>[q]</b></span>, <span style="color:blue"><b>[ʁ]</b></span>, <span style="color:deeppink"><b>[ŋ]</b></span>, and <span style="color:green"><b>[ɴ]</b></span> in <span style="color:blue"><b>[ɑ]</b></span>-<span style="color:blue"><b>[æ]</b></span> environments<br><br>
+- <span style="color:#cc0033"><b>notes</b></span>: there is no <span style="color:green"><b>[χ]</b></span> (uvular voiceless fricative) or <span style="color:green"><b>[ɢ]</b></span> (uvular voiced stop) in Kazakh consonant inventory<br><br>
+- <span style="color:#cc0033"><b>hint</b></span>: at this point, the hardest step will be <span style="color:blue"><b>pairing sounds</b></span><br><br>
+
+<table style="width:100%; text-align:center; border-right:solid 1px black; border-left:solid 1px black">
+  <tr style="border-bottom:solid 1px black; border-top:solid 1px black">
+    <td style="padding:5px"></td>
+    <td><b>word</b></td>
+    <td style="border-right:solid 1px black"><b>meaning</b></td>
+    <td style="padding:5px"></td>
+    <td><b>word</b></td>
+    <td style="border-right:solid 1px black"><b>meaning</b></td>
+    <td style="padding:5px"></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+  </tr>
+  <tr>
+    <td><span style="color:white">-</span></td>
+    <td></td>
+    <td style="border-right:solid 1px black"></td>
+    <td></td>
+    <td></td>
+    <td style="border-right:solid 1px black"></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td style="text-align:right; padding:5px">(01)</td>
+    <td>[<span style="color:#cc0033"><b>q</b></span>ɑr]</td>
+    <td style="border-right:solid 1px black">'snow'</td>
+    <td style="padding:5px">(07)</td>
+    <td>[<span style="color:orange"><b>k</b></span>ærɨ]</td>
+    <td style="border-right:solid 1px black">'old'</td>
+    <td style="padding:5px">(13)</td>
+    <td>[ɑ<span style="color:#cc0033"><b>q</b></span>]</td>
+    <td>'snow'</td>
+  </tr>
+  <tr>
+    <td style="text-align:right; padding:5px">(02)</td>
+    <td>[zɑ<span style="color:green"><b>ɴ</b></span><span style="color:blue"><b>ʁ</b></span>ɑr]</td>
+    <td style="border-right:solid 1px black">'towering'</td>
+    <td style="padding:5px">(08)</td>
+    <td>[æ<span style="color:orange"><b>k</b></span>elu]</td>
+    <td style="border-right:solid 1px black">'to bring'</td>
+    <td style="padding:5px">(14)</td>
+    <td>[<span style="color:purple"><b>g</b></span>æzet]</td>
+    <td>'newspaper'</td>
+  </tr>
+  <tr>
+    <td style="text-align:right; padding:5px">(03)</td>
+    <td>[ɨŋ<span style="color:orange"><b>k</b></span>ær]</td>
+    <td style="border-right:solid 1px black">'anticipation'</td>
+    <td style="padding:5px">(09)</td>
+    <td>[ɑ<span style="color:blue"><b>ʁ</b></span>ɑ]</td>
+    <td style="border-right:solid 1px black">'elder brother'</td>
+    <td style="padding:5px">(15)</td>
+    <td>[mæ<span style="color:deeppink"><b>ŋ</b></span>gɨ]</td>
+    <td>'forever'</td>
+  </tr>
+  <tr>
+    <td style="text-align:right; padding:5px">(04)</td>
+    <td>[<span style="color:blue"><b>ʁ</b></span>ɑlɯm]</td>
+    <td style="border-right:solid 1px black">'scholar'</td>
+    <td style="padding:5px">(10)</td>
+    <td>[<span style="color:purple"><b>g</b></span>ælon]</td>
+    <td style="border-right:solid 1px black">'gallon'</td>
+    <td style="padding:5px">(16)</td>
+    <td>[<span style="color:#cc0033"><b>q</b></span>ɑzɯ]</td>
+    <td>'horse intestines'</td>
+  </tr>
+  <tr>
+    <td style="text-align:right; padding:5px">(05)</td>
+    <td>[æ<span style="color:deeppink"><b>ŋ</b></span>gɨme]</td>
+    <td style="border-right:solid 1px black">'story'</td>
+    <td style="padding:5px">(11)</td>
+    <td>[ɑ<span style="color:green"><b>ɴ</b></span>sɑu]</td>
+    <td style="border-right:solid 1px black">'to aspire'</td>
+    <td style="padding:5px">(17)</td>
+    <td>[tor<span style="color:blue"><b>ʁ</b></span>ɑj]</td>
+    <td>'sparrow'</td>
+  </tr>
+  <tr>
+    <td style="text-align:right; padding:5px">(06)</td>
+    <td>[<span style="color:purple"><b>g</b></span>æz]</td>
+    <td style="border-right:solid 1px black">'gas'</td>
+    <td style="padding:5px">(12)</td>
+    <td>[tæ<span style="color:deeppink"><b>ŋ</b></span>erteŋ]</td>
+    <td style="border-right:solid 1px black">'morning'</td>
+    <td style="padding:5px">(18)</td>
+    <td>[tɑ<span style="color:green"><b>ɴ</b></span>]</td>
+    <td>'dusk'</td>
+  </tr>
+  <tr style="border-bottom:solid 1px black">
+    <td><span style="color:white">-</span></td>
+    <td></td>
+    <td style="border-right:solid 1px black"></td>
+    <td></td>
+    <td></td>
+    <td style="border-right:solid 1px black"></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
+
+
+---
+## **Exercise VII: Kazakh**
+<br>
+- consider data from Kazakh and do phonemic analyses on: <span style="color:orange"><b>[k]</b></span>, <span style="color:purple"><b>[g]</b></span>, <span style="color:#cc0033"><b>[q]</b></span>, <span style="color:blue"><b>[ʁ]</b></span>, <span style="color:deeppink"><b>[ŋ]</b></span>, and <span style="color:green"><b>[ɴ]</b></span> in <span style="color:blue"><b>[ɑ]</b></span>-<span style="color:blue"><b>[æ]</b></span> environments<br><br>
+
+<table style="width:100%; text-align:center; border-right:solid 1px black; border-left:solid 1px black">
+  <tr style="border-bottom:solid 1px black; border-top:solid 1px black">
+    <td style="padding:5px"></td>
+    <td><b>word</b></td>
+    <td style="border-right:solid 1px black"><b>meaning</b></td>
+    <td style="padding:5px"></td>
+    <td><b>word</b></td>
+    <td style="border-right:solid 1px black"><b>meaning</b></td>
+    <td style="padding:5px"></td>
+    <td><b>word</b></td>
+    <td><b>meaning</b></td>
+  </tr>
+  <tr>
+    <td><span style="color:white">-</span></td>
+    <td></td>
+    <td style="border-right:solid 1px black"></td>
+    <td></td>
+    <td></td>
+    <td style="border-right:solid 1px black"></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td style="text-align:right; padding:5px">(01)</td>
+    <td>[<span style="color:#cc0033"><b>q</b></span>ɑr]</td>
+    <td style="border-right:solid 1px black">'snow'</td>
+    <td style="padding:5px">(07)</td>
+    <td>[<span style="color:orange"><b>k</b></span>ærɨ]</td>
+    <td style="border-right:solid 1px black">'old'</td>
+    <td style="padding:5px">(13)</td>
+    <td>[ɑ<span style="color:#cc0033"><b>q</b></span>]</td>
+    <td>'snow'</td>
+  </tr>
+  <tr>
+    <td style="text-align:right; padding:5px">(02)</td>
+    <td>[zɑ<span style="color:green"><b>ɴ</b></span><span style="color:blue"><b>ʁ</b></span>ɑr]</td>
+    <td style="border-right:solid 1px black">'towering'</td>
+    <td style="padding:5px">(08)</td>
+    <td>[æ<span style="color:orange"><b>k</b></span>elu]</td>
+    <td style="border-right:solid 1px black">'to bring'</td>
+    <td style="padding:5px">(14)</td>
+    <td>[<span style="color:purple"><b>g</b></span>æzet]</td>
+    <td>'newspaper'</td>
+  </tr>
+  <tr>
+    <td style="text-align:right; padding:5px">(03)</td>
+    <td>[ɨŋ<span style="color:orange"><b>k</b></span>ær]</td>
+    <td style="border-right:solid 1px black">'anticipation'</td>
+    <td style="padding:5px">(09)</td>
+    <td>[ɑ<span style="color:blue"><b>ʁ</b></span>ɑ]</td>
+    <td style="border-right:solid 1px black">'elder brother'</td>
+    <td style="padding:5px">(15)</td>
+    <td>[mæ<span style="color:deeppink"><b>ŋ</b></span>gɨ]</td>
+    <td>'forever'</td>
+  </tr>
+  <tr>
+    <td style="text-align:right; padding:5px">(04)</td>
+    <td>[<span style="color:blue"><b>ʁ</b></span>ɑlɯm]</td>
+    <td style="border-right:solid 1px black">'scholar'</td>
+    <td style="padding:5px">(10)</td>
+    <td>[<span style="color:purple"><b>g</b></span>ælon]</td>
+    <td style="border-right:solid 1px black">'gallon'</td>
+    <td style="padding:5px">(16)</td>
+    <td>[<span style="color:#cc0033"><b>q</b></span>ɑzɯ]</td>
+    <td>'horse intestines'</td>
+  </tr>
+  <tr>
+    <td style="text-align:right; padding:5px">(05)</td>
+    <td>[æ<span style="color:deeppink"><b>ŋ</b></span>gɨme]</td>
+    <td style="border-right:solid 1px black">'story'</td>
+    <td style="padding:5px">(11)</td>
+    <td>[ɑ<span style="color:green"><b>ɴ</b></span>sɑu]</td>
+    <td style="border-right:solid 1px black">'to aspire'</td>
+    <td style="padding:5px">(17)</td>
+    <td>[tor<span style="color:blue"><b>ʁ</b></span>ɑj]</td>
+    <td>'sparrow'</td>
+  </tr>
+  <tr>
+    <td style="text-align:right; padding:5px">(06)</td>
+    <td>[<span style="color:purple"><b>g</b></span>æz]</td>
+    <td style="border-right:solid 1px black">'gas'</td>
+    <td style="padding:5px">(12)</td>
+    <td>[tæ<span style="color:deeppink"><b>ŋ</b></span>erteŋ]</td>
+    <td style="border-right:solid 1px black">'morning'</td>
+    <td style="padding:5px">(18)</td>
+    <td>[tɑ<span style="color:green"><b>ɴ</b></span>]</td>
+    <td>'dusk'</td>
+  </tr>
+  <tr style="border-bottom:solid 1px black">
+    <td><span style="color:white">-</span></td>
+    <td></td>
+    <td style="border-right:solid 1px black"></td>
+    <td></td>
+    <td></td>
+    <td style="border-right:solid 1px black"></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table><br>
+
+<div style="text-align:center">
+<h3><span style="color:green"><b>/k, g, ŋ/</b></span> (velars) become <span style="color:blue"><b>[q, ʁ, ɴ]</b></span> (uvulars)<br>before or after the (back) vowel <span style="color:#cc0033"><b>[ɑ]</b></span> (or the opposite)</h3>
+</div>
+
+
+---
+class: center, middle
+### I am really <b><span style="color:deeppink">sorry</span></b><br><br>
+### if your language has not shown up<br><br>
+### they are <b><span style="color:#cc0033">either</span></b> too hard for this class (<b><span style="color:green">Yoruba</span></b>, <b><span style="color:green">Mandarin</span></b>)<br><br>
+### <b><span style="color:#cc0033">or</span></b> with too less documented materials (<b><span style="color:blue">Tamil</span></b>, <b><span style="color:blue">Creole</span></b>, <b><span style="color:blue">Tamil</span></b>)<br><br><br>
+### we will have <b><span style="color:purple">Greek</span></b> for the final exam
+
+---
+class: center, middle
+**Homework VIII** is due this Sunday (**May 3rd**)<br><br>
+<img src="../pic/0427/fine.jpg" width="65%"><br><br>
+Slides created via the R package [**xaringan**](https://github.com/yihui/xaringan).
+
+---
+## **How do we acquire sounds in a language?**
+<br>
+What do babies hear?
+Child-directed speech (https://www.youtube.com/watch?v=O8ETEajtfUs)
+
+---
+## **How do we acquire sounds in a language?**
+<br>
+The may hear something like this...<br><br>
+youwanttoseethebooklookthere'saboywithhishatandadoggie<br>
+youwanttolookatthislookatthishaveadrinkokaynowwhat'sthisw<br>
+hat'sthatwhatisitlookcanyoutakeitouttakeitoutyouwantitinpu<br>
+tthatonthatyesokayopenituptakethedoggieoutithinkitwilcom<br>
+eoutlet'sseeyeahpullitoutwhat'sitlooklookwhat'sthatgetit<br>
+getitisthatforthedoggiecanyoufeedittothedoggiefeeitputitino<br>
+kayokaywhatareyougonnadoi'llletherplaywiththisforawhilewh<br>
+atwhatwhat'sthisasmileithasasmilegivehimakissokaycomeony<br>
+eahwhatisitaballlookatthebooklookwhat'sthiswhat'sthiswhat's<br>
+thatwhat'sthatthatwhatanicedoggieyeahyeahthisabutterflywh<br>
+at'sthatwhat'sthatformilkformilkyoudon'tknowwhatthesethin<br>
+gsarewhat'sthataballooncanyousayballoonwhatdoyousaywha<br>
+t'sthatwhatisitcanyousaykittythat'sakittywannalookatanother<br>
+bookthisisatouchingbookaboyit'sabunnybunnyfeelbunnylook
+
+---
+## **Infant Speech Perception**
+<br>
+how can we determine the sounds that infants are able to discriminate?
+< baby pic >
+
+---
+## **How Can We Do Experiments with Babies?**
+- High amplitude sucking experiments
+- Conditioned head turn experiments
+- Preferential looking experiments
+
+---
+## **How Do We Test on Babies?**
+<br>
+High-amplitude sucking 
+Technique for babies that are very young 
+– 2-4 months old 
+– Stronger sucking indicates novelty—a new sound for the baby 
+(https://www.youtube.com/watch?v=psgv41HVdaE)
+
+
+
+---
+## **How Do We Test on Babies?**
+<br>
+Conditioned head turn 
+Range of ages: 4 months to 2 years 
+
+A two part procedure: training, then testing 
+
+Conditioning: infant is “trained” to turn its head when it hears a new sound 
+– The baby is “rewarded” by seeing a creepy moving puppet 
+
+Testing: play a sound over and over and mix in new one; the baby will turn its head if it perceives the sound as different 
+https://www.youtube.com/watch?v=WvM5bqUsbu8 
+
+---
+## **Babies as universal listeners**
+<br>
+Babies can discriminate and recognize speech sounds well before they can make them 
+
+They are ready to learn any language 
+
+Infants can hear differences between speech sounds 
+of that are not present in their caregivers’ language 
+– They tune in to differences in voicing, place, and manner of articulation that are not present the language(s) spoken around them 
+– They do not react to properties such as loudness, gender-based pitch differences, etc. 
+
+... Until about some time in the second half of their first year 
+
+
+
+---
+## **Babies as universal listeners**
+<br>
+Kikuyu infants can distinguish /ba/ vs. /pa/, even though this contrast not present in Kikuyu 
+• Canadian (English) infants can pick out non- English contrasts in Polish and Czech 
+• Japanese/ and Korean infants can distinguish /r/ vs. /l/ 
+• But by 6 months of age they start to focus in on their target language 
+– They gradually lose the ability to discriminate between sounds that are not phonemic in their target language over the next 4-6 months 
+
+
+---
+## **How do we test on babies?**
+Conditioned head turnPreferential looking 
+	–  Babies older than 6 months old 
+
+	–  Can be used to test word knowledge 
+
+	–  Test to see if the child looks at the image that matches the word that they hear 
+
+
+---
+## **A Big Language Learning Challenge**
+<br>
+The segmentation problem• Language is a flow of sounds or gestures 
+– How do infants pick out words? 
+< waveform png >
+
+---
+## **The Segmentation Problem**
+<br>
+Anareaofactiveresearch 
+
+A cue for English-acquiring children: syllable 
+stress 
+
+Infants may be able to use stress as a cue for word boundaries 
+– Prosodic bootstrapping 
+– Every content word in English has stress 
+– Most 2-syllable English content words have stress on the first syllable 
+• Experimental finding: English-acquiring babies rely on this cue 
+
+
+---
+## **Phonotactics and the Segmentation Problem**
+<br>
+How children acquire the phonotactics of their language: 
+	–  Children keep track of and statistically analyze the combinations of sounds that they hear at the beginnings and ends of utterances (which co- incide with the beginning and end of some word). 
+
+	–  Things that don’t occur in the input, but would be expected to occur with some frequency all else held equal, are inferred to be impossible- this is how phonotactic constraints are acquired. 
+
+
+
+
+---
+## **Phonotactics and the Segmentation Problem**
+<br>
+Once a child has enough data on what is possible at the beginnings and ends of words and what is not, s/he can employ that knowledge to identify where phonological words begin and end in the speech stream. 
